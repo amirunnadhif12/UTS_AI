@@ -397,7 +397,7 @@
         <!-- ─── ABSTRACT ─── -->
         <div class="abstract">
             <span class="abstract-label">Abstract—</span>
-            <span class="abstract-text">Penjadwalan petugas keamanan (satpam) di pusat perbelanjaan merupakan masalah kombinatorial kompleks yang melibatkan banyak variabel dan kendala operasional. Proses manual sering menghasilkan jadwal yang tidak adil, menyebabkan kelelahan petugas, dan meninggalkan celah keamanan. Penelitian ini mengembangkan sistem penjadwalan otomatis menggunakan metode Constraint Programming (CP) dengan teknik Backtracking Search, Forward Checking, dan heuristic Minimum Remaining Values (MRV). Sistem menerima data 25 satpam dan 8 area jaga mall, kemudian menghasilkan jadwal mingguan optimal yang memenuhi 8 hard constraint meliputi batas jam kerja, periode istirahat, hari kerja berturut-turut, hari libur, kebutuhan minimum personel, kesesuaian keahlian, ketersediaan, dan larangan double shift. Hasil pengujian menunjukkan solver berhasil mengisi 126 dari 126 slot jadwal (coverage 100%) dengan 0 pelanggaran constraint dalam waktu 0,14 detik, serta skor keadilan distribusi 89,5%. Sistem ini membuktikan efektivitas Constraint Programming sebagai metode kecerdasan buatan untuk menyelesaikan masalah penjadwalan sumber daya manusia di lingkungan pusat perbelanjaan.</span>
+            <span class="abstract-text">Penjadwalan petugas keamanan (satpam) di pusat perbelanjaan merupakan masalah kombinatorial kompleks yang melibatkan banyak variabel dan kendala operasional. Proses manual sering menghasilkan jadwal yang tidak adil, menyebabkan kelelahan petugas, dan meninggalkan celah keamanan. Penelitian ini merancang sistem penjadwalan otomatis menggunakan metode Constraint Programming (CP) dengan teknik Backtracking Search dan Forward Checking. Masalah diformulasikan sebagai Constraint Satisfaction Problem (CSP) dengan 126 variabel slot jadwal untuk 25 satpam di 8 area jaga mall, yang harus memenuhi 8 hard constraint meliputi batas jam kerja, periode istirahat, hari kerja berturut-turut, hari libur, kebutuhan minimum personel, kesesuaian keahlian, ketersediaan, dan larangan double shift. Pada tahap ini, telah diselesaikan formulasi CSP, perancangan arsitektur pipeline sistem, definisi constraint, desain algoritma solver, serta analisis feasibility yang menunjukkan kapasitas mencukupi (slack 19%). Tahap selanjutnya akan meliputi implementasi penuh, pengujian dengan tiga skenario evaluasi, dan pengembangan dashboard visualisasi. Penelitian ini diharapkan membuktikan efektivitas Constraint Programming sebagai metode kecerdasan buatan untuk menyelesaikan masalah penjadwalan sumber daya manusia di lingkungan pusat perbelanjaan.</span>
         </div>
 
         <div class="keywords">
@@ -611,90 +611,63 @@
         <p>Khusus constraint C2 (Rest Period), pemeriksaan dilakukan secara bidirectional mengikuti konsep arc consistency [9]: saat assign shift PAGI, diperiksa apakah hari sebelumnya terdapat assignment MALAM; dan saat assign shift MALAM, diperiksa apakah hari berikutnya sudah ada assignment PAGI. Constraint serupa juga diterapkan pada masalah penjadwalan perawat [5][11].</p>
 
         <!-- ═══════════════════════════════════════════════════ -->
-        <!-- V. HASIL DAN PEMBAHASAN -->
+        <!-- V. RENCANA EVALUASI -->
         <!-- ═══════════════════════════════════════════════════ -->
-        <h1 class="section-head"><span class="section-num">V.</span>Hasil dan Pembahasan</h1>
+        <h1 class="section-head"><span class="section-num">V.</span>Rencana Evaluasi</h1>
 
-        <h2 class="subsection-head">A. Hasil Eksekusi Solver</h2>
+        <h2 class="subsection-head">A. Metrik Evaluasi</h2>
 
-        <p>CP Solver berhasil menghasilkan jadwal valid yang memenuhi seluruh 8 hard constraint. Tabel III menyajikan ringkasan hasil eksekusi.</p>
+        <p>Untuk mengukur keberhasilan sistem penjadwalan yang dirancang, akan digunakan beberapa metrik evaluasi sebagaimana disajikan pada Tabel III. Metrik-metrik ini dipilih berdasarkan aspek-aspek kritis yang diidentifikasi oleh Ernst et al. [1] dan Van den Bergh et al. [13] dalam literatur penjadwalan personel.</p>
 
         <!-- TABLE III -->
         <div class="table-wrapper">
-            <div class="table-title">Tabel III. <span>Hasil Eksekusi CP Solver</span></div>
-            <table class="ieee-table">
-                <thead>
-                    <tr>
-                        <th>Metrik</th>
-                        <th>Nilai</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>Waktu Eksekusi</td><td>0,14 detik</td></tr>
-                    <tr><td>Total Assignments</td><td>126</td></tr>
-                    <tr><td>Backtracks</td><td>0</td></tr>
-                    <tr><td>Constraint Checks</td><td>3.150</td></tr>
-                    <tr><td>Slot Terisi / Total</td><td>126 / 126 (100%)</td></tr>
-                    <tr><td>Total Pelanggaran</td><td>0</td></tr>
-                    <tr><td>Skor Coverage</td><td>100,0%</td></tr>
-                    <tr><td>Skor Fairness</td><td>89,5%</td></tr>
-                </tbody>
-            </table>
-        </div>
-
-        <h2 class="subsection-head">B. Validasi Constraint</h2>
-
-        <p>Seluruh 8 hard constraint terpenuhi sempurna dengan 0 pelanggaran. Tabel IV menunjukkan hasil validasi detail per constraint.</p>
-
-        <!-- TABLE IV -->
-        <div class="table-wrapper">
-            <div class="table-title">Tabel IV. <span>Hasil Validasi 8 Constraint</span></div>
+            <div class="table-title">Tabel III. <span>Metrik Evaluasi yang Direncanakan</span></div>
             <table class="ieee-table">
                 <thead>
                     <tr>
                         <th>No</th>
-                        <th>Constraint</th>
-                        <th>Pelanggaran</th>
-                        <th>Status</th>
+                        <th>Metrik</th>
+                        <th>Deskripsi</th>
+                        <th>Target</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td class="center">C1</td><td>Maks Jam Kerja (48 jam/minggu)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C2</td><td>Periode Istirahat (8 jam)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C3</td><td>Hari Kerja Berturut-turut (maks 5)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C4</td><td>Hari Libur Minimum (1 hari)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C5</td><td>Satpam Minimum per Pos</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C6</td><td>Kesesuaian Keahlian</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C7</td><td>Ketersediaan Satpam</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
-                    <tr><td class="center">C8</td><td>Tidak Double Shift</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">1</td><td>Coverage Rate</td><td>Persentase slot jadwal yang berhasil terisi</td><td class="center">100%</td></tr>
+                    <tr><td class="center">2</td><td>Constraint Violations</td><td>Jumlah pelanggaran dari 8 hard constraint</td><td class="center">0</td></tr>
+                    <tr><td class="center">3</td><td>Fairness Score</td><td>Keadilan distribusi shift (1 − σ/μ)</td><td class="center">≥ 85%</td></tr>
+                    <tr><td class="center">4</td><td>Waktu Eksekusi</td><td>Waktu solver menghasilkan jadwal</td><td class="center">&lt; 5 detik</td></tr>
+                    <tr><td class="center">5</td><td>Jumlah Backtracks</td><td>Frekuensi solver melakukan backtrack</td><td class="center">Minimal</td></tr>
+                    <tr><td class="center">6</td><td>Constraint Checks</td><td>Total pemeriksaan constraint</td><td class="center">Efisien</td></tr>
                 </tbody>
             </table>
         </div>
 
-        <h2 class="subsection-head">C. Analisis Performa Solver</h2>
+        <h2 class="subsection-head">B. Skenario Pengujian</h2>
 
-        <p>Capaian 0 backtrack menunjukkan bahwa kombinasi Forward Checking [4] dan value ordering berbasis fairness sangat efektif. Hasil ini sesuai dengan temuan Haralick dan Elliott [4] bahwa FC secara signifikan mengurangi jumlah backtrack dibandingkan simple backtracking. FC berhasil mem-prune domain secara dini sehingga setiap assignment yang dilakukan langsung konsisten, sesuai dengan prinsip arc consistency Mackworth [9]. Dari 3.150 constraint checks, rata-rata 25 checks dilakukan per slot jadwal (25 satpam dievaluasi per slot), menunjukkan efisiensi proses yang sebanding dengan solver CP modern [15].</p>
+        <p>Pengujian akan dilakukan dalam beberapa skenario untuk memvalidasi robustness sistem [8]. Skenario pertama adalah pengujian dasar dengan data lengkap 25 satpam dan 8 area mall, untuk memastikan solver dapat menghasilkan jadwal yang memenuhi semua 8 hard constraint. Skenario kedua adalah pengujian dengan satpam terbatas (mengurangi jumlah satpam menjadi 20) untuk menguji kemampuan solver dalam kondisi kapasitas ketat. Skenario ketiga adalah pengujian perubahan mendadak, di mana beberapa satpam dibuat tidak tersedia secara tiba-tiba untuk mensimulasikan kebutuhan re-scheduling.</p>
 
-        <p>Waktu eksekusi 0,14 detik jauh lebih cepat dibandingkan penjadwalan manual yang biasanya memerlukan waktu berjam-jam [13]. Kecepatan ini memungkinkan sistem digunakan untuk re-scheduling cepat ketika terjadi perubahan mendadak seperti satpam yang tidak hadir, sebuah keunggulan yang juga ditekankan oleh Van den Bergh et al. [13] sebagai faktor kritis dalam sistem penjadwalan modern.</p>
+        <h2 class="subsection-head">C. Validasi Constraint</h2>
 
-        <h2 class="subsection-head">D. Analisis Fairness</h2>
+        <p>Setiap jadwal yang dihasilkan oleh solver akan divalidasi secara independen dengan memeriksa ke-8 hard constraint satu per satu [3][14]. Proses validasi ini terpisah dari proses solving, sehingga berfungsi sebagai verifikasi ganda (double-check). Hasil validasi akan dicatat dalam format tabel yang menunjukkan jumlah pelanggaran per constraint.</p>
 
-        <p>Skor fairness 89,5% menunjukkan distribusi shift yang cukup merata di antara 25 satpam. Variasi kecil disebabkan oleh perbedaan ketersediaan individu (5-7 hari/minggu) dan kesesuaian skill, yang membuat beberapa satpam lebih sering eligible untuk area tertentu. Pendekatan LCV berhasil meminimalkan ketimpangan dengan selalu memprioritaskan satpam yang belum banyak bertugas. Aspek keadilan distribusi ini merupakan isu kritis dalam penjadwalan personel sebagaimana diidentifikasi oleh Ernst et al. [1] dan Burke et al. [5].</p>
+        <h2 class="subsection-head">D. Rencana Dashboard</h2>
 
-        <h2 class="subsection-head">E. Dashboard Visualisasi</h2>
+        <p>Dashboard web interaktif akan dikembangkan menggunakan HTML, CSS, JavaScript, dan Chart.js untuk memvisualisasikan hasil penjadwalan. Dashboard direncanakan memiliki 4 tab: (1) Ringkasan — menampilkan KPI cards dan status constraint; (2) Jadwal Mingguan — tabel interaktif penempatan satpam per area per hari; (3) Statistik Satpam — grafik distribusi shift per individu; dan (4) Analisis CP — visualisasi performa solver meliputi constraint checks dan backtracks.</p>
 
-        <p>Dashboard web interaktif dikembangkan dengan 4 tab utama: (1) Ringkasan — menampilkan KPI cards, status constraint, dan grafik distribusi shift; (2) Jadwal Mingguan — tabel interaktif per shift yang menunjukkan penempatan satpam per area per hari; (3) Statistik Satpam — chart distribusi shift dan detail jam kerja per individu; dan (4) Analisis CP — visualisasi jumlah constraint checks dan domain pruning per jenis constraint.</p>
+        <h2 class="subsection-head">E. Hasil yang Diharapkan</h2>
+
+        <p>Berdasarkan analisis feasibility yang telah dilakukan (kapasitas 150 > kebutuhan 126, slack 19%), diharapkan solver dapat menghasilkan jadwal dengan coverage 100% dan 0 pelanggaran constraint. Efektivitas Forward Checking [4] dalam mempercepat pencarian telah terbukti secara empiris pada berbagai masalah CSP [9][10], sehingga diharapkan waktu eksekusi berada di bawah 5 detik. Fairness score diharapkan mencapai minimal 85% melalui penerapan pendekatan Least Constraining Value yang memprioritaskan satpam dengan jumlah shift terendah.</p>
 
         <!-- ═══════════════════════════════════════════════════ -->
         <!-- VI. KESIMPULAN -->
         <!-- ═══════════════════════════════════════════════════ -->
         <h1 class="section-head"><span class="section-num">VI.</span>Kesimpulan</h1>
 
-        <p>Penelitian ini berhasil mengembangkan sistem penjadwalan satpam mall otomatis menggunakan metode Constraint Programming [3][14] dengan teknik Backtracking Search, Forward Checking [4], dan heuristic MRV [2]. Sistem terbukti mampu menghasilkan jadwal mingguan untuk 25 satpam di 8 area mall yang memenuhi seluruh 8 hard constraint dengan 0 pelanggaran.</p>
+        <p>Penelitian ini merancang sistem penjadwalan petugas keamanan mall otomatis menggunakan metode Constraint Programming [3][14] dengan teknik Backtracking Search dan Forward Checking [4]. Sistem diformulasikan sebagai Constraint Satisfaction Problem (CSP) dengan 126 variabel slot jadwal, domain berupa 25 satpam eligible, dan 8 hard constraint yang mencakup batas jam kerja, periode istirahat, hari berturut-turut, hari libur, kebutuhan minimum personel, kesesuaian keahlian, ketersediaan, dan larangan double shift.</p>
 
-        <p>Capaian utama meliputi: coverage 100% (semua 126 slot terisi), 0 backtrack (solver efisien), waktu eksekusi 0,14 detik (sangat cepat), dan skor fairness 89,5% (distribusi merata). Hasil ini menunjukkan bahwa Constraint Programming merupakan metode yang sangat efektif untuk masalah penjadwalan sumber daya manusia di lingkungan pusat perbelanjaan, sesuai dengan temuan-temuan serupa pada domain penjadwalan perawat [5][11] dan penjadwalan karyawan [7][13].</p>
+        <p>Pada tahap UTS ini, telah diselesaikan: (1) formulasi masalah sebagai CSP [2][10]; (2) perancangan arsitektur sistem pipeline 4 tahap; (3) identifikasi dan definisi 8 hard constraint spesifik keamanan mall; (4) desain algoritma CP solver dengan Forward Checking dan value ordering berbasis fairness; serta (5) analisis feasibility yang menunjukkan kapasitas mencukupi (slack 19%). Tahap selanjutnya (Final) akan meliputi implementasi penuh solver, pengujian dengan skenario yang telah dirancang, pengembangan dashboard visualisasi, serta analisis hasil evaluasi.</p>
 
-        <p>Untuk pengembangan selanjutnya, disarankan penambahan soft constraint seperti preferensi satpam dan rotasi area sebagaimana direkomendasikan oleh Meisels dan Schaerf [7], integrasi dengan data insiden historis untuk penjadwalan berbasis risiko, penggunaan teknik optimasi lanjutan seperti yang diterapkan pada CP Optimizer [15], serta pengembangan antarmuka manajemen untuk kepala keamanan.</p>
+        <p>Untuk pengembangan jangka panjang, disarankan penambahan soft constraint seperti preferensi satpam dan rotasi area sebagaimana direkomendasikan oleh Meisels dan Schaerf [7], integrasi dengan data insiden historis untuk penjadwalan berbasis risiko [1][13], serta pengembangan antarmuka manajemen untuk kepala keamanan.</p>
 
         <!-- ═══════════════════════════════════════════════════ -->
         <!-- ACKNOWLEDGMENT -->

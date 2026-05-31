@@ -519,54 +519,49 @@ dashboard/
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!-- SLIDE 8: HASIL EVALUASI -->
+<!-- SLIDE 8: RENCANA EVALUASI -->
 <!-- ══════════════════════════════════════════════════════════════ -->
 <div class="slide" id="s8">
-    <h2 class="slide-heading">🏆 Hasil Evaluasi</h2>
-    <div class="grid-4" style="margin-bottom:14px">
-        <div class="card" style="text-align:center">
-            <div class="card-label">Coverage</div>
-            <div class="card-value" style="font-size:30px">100%</div>
-            <div class="card-desc">126/126 slot terisi</div>
+    <h2 class="slide-heading">📐 Rencana Evaluasi</h2>
+    <div class="grid-2" style="margin-bottom:14px">
+        <div class="card">
+            <h4>📊 Metrik Evaluasi</h4>
+            <table class="slide-table">
+                <thead><tr><th>Metrik</th><th>Target</th></tr></thead>
+                <tbody>
+                    <tr><td>Coverage Rate</td><td><strong>100%</strong> (126/126 slot)</td></tr>
+                    <tr><td>Constraint Violations</td><td><strong>0</strong> pelanggaran</td></tr>
+                    <tr><td>Fairness Score</td><td><strong>≥ 85%</strong></td></tr>
+                    <tr><td>Waktu Eksekusi</td><td><strong>&lt; 5 detik</strong></td></tr>
+                    <tr><td>Jumlah Backtracks</td><td><strong>Minimal</strong></td></tr>
+                </tbody>
+            </table>
         </div>
-        <div class="card" style="text-align:center">
-            <div class="card-label">Violations</div>
-            <div class="card-value" style="font-size:30px">0</div>
-            <div class="card-desc">8/8 constraint ✅</div>
-        </div>
-        <div class="card" style="text-align:center">
-            <div class="card-label">Fairness</div>
-            <div class="card-value" style="font-size:30px">89.5%</div>
-            <div class="card-desc">Distribusi merata</div>
-        </div>
-        <div class="card" style="text-align:center">
-            <div class="card-label">Waktu</div>
-            <div class="card-value" style="font-size:30px">0.14s</div>
-            <div class="card-desc">vs berjam-jam manual</div>
+        <div class="card">
+            <h4>🧪 Skenario Pengujian</h4>
+            <ul class="slide-list">
+                <li>📌 <strong>Skenario 1:</strong> Data lengkap (25 satpam, 8 area) — uji keberhasilan dasar</li>
+                <li>📌 <strong>Skenario 2:</strong> Satpam terbatas (20 orang) — uji kapasitas ketat</li>
+                <li>📌 <strong>Skenario 3:</strong> Perubahan mendadak — uji re-scheduling</li>
+            </ul>
         </div>
     </div>
     <div class="grid-2">
         <div class="card">
-            <h4>📊 Solver Statistics</h4>
-            <table class="slide-table">
-                <tr><td>Total Assignments</td><td><strong>126</strong></td></tr>
-                <tr><td>Backtracks</td><td><strong style="color:#10b981">0</strong> (langsung solusi!)</td></tr>
-                <tr><td>Constraint Checks</td><td><strong>3.150</strong></td></tr>
-                <tr><td>Avg Checks/Slot</td><td><strong>25</strong></td></tr>
-            </table>
+            <h4>✅ Validasi Constraint</h4>
+            <p class="card-desc">
+                Jadwal divalidasi <strong>independen</strong> dari solver (double-check). Setiap constraint diperiksa satu per satu. Hasil dicatat dalam tabel pelanggaran per constraint.
+            </p>
         </div>
         <div class="card">
-            <h4>✅ Validasi 8 Constraint</h4>
-            <table class="slide-table small-table">
-                <tr><td>C1 Max Hours</td><td><span class="badge badge-green">✅ 0</span></td><td>C5 Min Officers</td><td><span class="badge badge-green">✅ 0</span></td></tr>
-                <tr><td>C2 Rest Period</td><td><span class="badge badge-green">✅ 0</span></td><td>C6 Skill Match</td><td><span class="badge badge-green">✅ 0</span></td></tr>
-                <tr><td>C3 Consecutive</td><td><span class="badge badge-green">✅ 0</span></td><td>C7 Availability</td><td><span class="badge badge-green">✅ 0</span></td></tr>
-                <tr><td>C4 Day Off</td><td><span class="badge badge-green">✅ 0</span></td><td>C8 No Double</td><td><span class="badge badge-green">✅ 0</span></td></tr>
-            </table>
+            <h4>📈 Rencana Dashboard</h4>
+            <p class="card-desc">
+                4 tab: <strong>Ringkasan</strong> (KPI), <strong>Jadwal</strong> (tabel interaktif), <strong>Statistik</strong> (grafik distribusi), <strong>Analisis CP</strong> (performa solver). Dibangun dengan HTML + Chart.js.
+            </p>
         </div>
     </div>
     <div class="slide-number">Slide 8/10</div>
-    <div class="slide-label">Hasil Evaluasi</div>
+    <div class="slide-label">Rencana Evaluasi</div>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════ -->

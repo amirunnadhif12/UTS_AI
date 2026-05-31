@@ -1,0 +1,1906 @@
+{
+  "Senin": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1326,
+          "low": 0.3867,
+          "medium": 0.4807
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0669,
+          "low": 0.6208,
+          "medium": 0.3122
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0509,
+          "low": 0.6199,
+          "medium": 0.3293
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0917,
+          "low": 0.3553,
+          "medium": 0.553
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0507,
+          "low": 0.5842,
+          "medium": 0.3651
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0868,
+          "low": 0.4261,
+          "medium": 0.4872
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0224,
+          "low": 0.6928,
+          "medium": 0.2848
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0204,
+          "low": 0.7148,
+          "medium": 0.2648
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2021,
+          "low": 0.3333,
+          "medium": 0.4646
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0709,
+          "low": 0.5751,
+          "medium": 0.354
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0549,
+          "low": 0.4937,
+          "medium": 0.4514
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1579,
+          "low": 0.2586,
+          "medium": 0.5835
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.054,
+          "low": 0.462,
+          "medium": 0.484
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1525,
+          "low": 0.3601,
+          "medium": 0.4874
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0204,
+          "low": 0.6532,
+          "medium": 0.3263
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0204,
+          "low": 0.6555,
+          "medium": 0.3241
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4214,
+          "low": 0.0194,
+          "medium": 0.5592
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2733,
+          "low": 0.0142,
+          "medium": 0.7125
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2495,
+          "low": 0.0009,
+          "medium": 0.7496
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4286,
+          "low": 0.0118,
+          "medium": 0.5596
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.272,
+          "low": 0.0034,
+          "medium": 0.7246
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4215,
+          "low": 0.0211,
+          "medium": 0.5574
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1222,
+          "low": 0.2112,
+          "medium": 0.6666
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1064,
+          "low": 0.1475,
+          "medium": 0.7461
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  },
+  "Selasa": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1186,
+          "low": 0.372,
+          "medium": 0.5094
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0664,
+          "low": 0.5996,
+          "medium": 0.334
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0542,
+          "low": 0.5972,
+          "medium": 0.3486
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0853,
+          "low": 0.3406,
+          "medium": 0.5741
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0452,
+          "low": 0.5532,
+          "medium": 0.4016
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0788,
+          "low": 0.4109,
+          "medium": 0.5103
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0224,
+          "low": 0.6682,
+          "medium": 0.3093
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0204,
+          "low": 0.7074,
+          "medium": 0.2722
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1962,
+          "low": 0.3169,
+          "medium": 0.4869
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0679,
+          "low": 0.5731,
+          "medium": 0.359
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0557,
+          "low": 0.4666,
+          "medium": 0.4777
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1564,
+          "low": 0.2441,
+          "medium": 0.5995
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0452,
+          "low": 0.4315,
+          "medium": 0.5232
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1552,
+          "low": 0.3475,
+          "medium": 0.4973
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0204,
+          "low": 0.6346,
+          "medium": 0.345
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0204,
+          "low": 0.6494,
+          "medium": 0.3302
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4425,
+          "low": 0.0169,
+          "medium": 0.5405
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2867,
+          "low": 0.0142,
+          "medium": 0.699
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3017,
+          "low": 0.0009,
+          "medium": 0.6974
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4768,
+          "low": 0.0093,
+          "medium": 0.5138
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2981,
+          "low": 0.0009,
+          "medium": 0.7009
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4416,
+          "low": 0.0186,
+          "medium": 0.5398
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1344,
+          "low": 0.1997,
+          "medium": 0.6659
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1213,
+          "low": 0.1259,
+          "medium": 0.7528
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  },
+  "Rabu": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1012,
+          "low": 0.3477,
+          "medium": 0.5511
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0862,
+          "low": 0.5754,
+          "medium": 0.3384
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0521,
+          "low": 0.5835,
+          "medium": 0.3644
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0764,
+          "low": 0.3411,
+          "medium": 0.5825
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0402,
+          "low": 0.5505,
+          "medium": 0.4093
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0658,
+          "low": 0.3813,
+          "medium": 0.5529
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0137,
+          "low": 0.6414,
+          "medium": 0.3449
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0117,
+          "low": 0.6806,
+          "medium": 0.3077
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.163,
+          "low": 0.3153,
+          "medium": 0.5217
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0837,
+          "low": 0.5673,
+          "medium": 0.349
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0496,
+          "low": 0.4787,
+          "medium": 0.4717
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1183,
+          "low": 0.2794,
+          "medium": 0.6023
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0402,
+          "low": 0.4813,
+          "medium": 0.4785
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1144,
+          "low": 0.3401,
+          "medium": 0.5454
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0117,
+          "low": 0.6287,
+          "medium": 0.3596
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0117,
+          "low": 0.6439,
+          "medium": 0.3444
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.49,
+          "low": 0.0136,
+          "medium": 0.4963
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3838,
+          "low": 0.0142,
+          "medium": 0.6019
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2959,
+          "low": 0.0009,
+          "medium": 0.7032
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.46,
+          "low": 0.006,
+          "medium": 0.534
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2579,
+          "low": 0.0009,
+          "medium": 0.7412
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4696,
+          "low": 0.0152,
+          "medium": 0.5151
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1301,
+          "low": 0.1874,
+          "medium": 0.6825
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1057,
+          "low": 0.1178,
+          "medium": 0.7765
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  },
+  "Kamis": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1525,
+          "low": 0.3623,
+          "medium": 0.4852
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0798,
+          "low": 0.5714,
+          "medium": 0.3488
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0489,
+          "low": 0.5754,
+          "medium": 0.3757
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1017,
+          "low": 0.3642,
+          "medium": 0.534
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0291,
+          "low": 0.5727,
+          "medium": 0.3982
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.08,
+          "low": 0.3973,
+          "medium": 0.5227
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0045,
+          "low": 0.6541,
+          "medium": 0.3414
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0,
+          "low": 0.6766,
+          "medium": 0.3234
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2353,
+          "low": 0.3287,
+          "medium": 0.436
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0908,
+          "low": 0.5423,
+          "medium": 0.3669
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0599,
+          "low": 0.4855,
+          "medium": 0.4546
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.146,
+          "low": 0.3127,
+          "medium": 0.5412
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0366,
+          "low": 0.5166,
+          "medium": 0.4468
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1371,
+          "low": 0.3589,
+          "medium": 0.5041
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.01,
+          "low": 0.6706,
+          "medium": 0.3194
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0075,
+          "low": 0.6778,
+          "medium": 0.3147
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4491,
+          "low": 0.0136,
+          "medium": 0.5373
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3604,
+          "low": 0.0133,
+          "medium": 0.6263
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2611,
+          "low": 0.0,
+          "medium": 0.7389
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.434,
+          "low": 0.006,
+          "medium": 0.56
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1745,
+          "low": 0.0,
+          "medium": 0.8255
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4265,
+          "low": 0.0143,
+          "medium": 0.5591
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1077,
+          "low": 0.1919,
+          "medium": 0.7004
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0871,
+          "low": 0.1543,
+          "medium": 0.7586
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  },
+  "Jumat": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1422,
+          "low": 0.4033,
+          "medium": 0.4545
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.1033,
+          "low": 0.6894,
+          "medium": 0.2072
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0646,
+          "low": 0.703,
+          "medium": 0.2324
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1057,
+          "low": 0.4063,
+          "medium": 0.4879
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0516,
+          "low": 0.6686,
+          "medium": 0.2797
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.0958,
+          "low": 0.4475,
+          "medium": 0.4567
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0316,
+          "low": 0.7538,
+          "medium": 0.2146
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0133,
+          "low": 0.7817,
+          "medium": 0.205
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2033,
+          "low": 0.3684,
+          "medium": 0.4283
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.1143,
+          "low": 0.6571,
+          "medium": 0.2285
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0756,
+          "low": 0.6486,
+          "medium": 0.2757
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1234,
+          "low": 0.3669,
+          "medium": 0.5098
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0591,
+          "low": 0.6532,
+          "medium": 0.2877
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1462,
+          "low": 0.4103,
+          "medium": 0.4435
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0371,
+          "low": 0.7791,
+          "medium": 0.1838
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "low",
+        "risk_score": 1,
+        "probabilities": {
+          "high": 0.0208,
+          "low": 0.8005,
+          "medium": 0.1787
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.477,
+          "low": 0.0136,
+          "medium": 0.5094
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 2
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.413,
+          "low": 0.0133,
+          "medium": 0.5737
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3389,
+          "low": 0.0,
+          "medium": 0.6611
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4714,
+          "low": 0.006,
+          "medium": 0.5226
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2696,
+          "low": 0.005,
+          "medium": 0.7254
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4573,
+          "low": 0.0193,
+          "medium": 0.5234
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1804,
+          "low": 0.222,
+          "medium": 0.5977
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1359,
+          "low": 0.2041,
+          "medium": 0.66
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  },
+  "Sabtu": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.5666,
+          "low": 0.0067,
+          "medium": 0.4267
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 3
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2932,
+          "low": 0.0261,
+          "medium": 0.6807
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2525,
+          "low": 0.0238,
+          "medium": 0.7237
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4179,
+          "low": 0.0067,
+          "medium": 0.5754
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2068,
+          "low": 0.0238,
+          "medium": 0.7695
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4132,
+          "low": 0.0107,
+          "medium": 0.5761
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2381,
+          "low": 0.2775,
+          "medium": 0.4845
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1622,
+          "low": 0.3477,
+          "medium": 0.4902
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.6146,
+          "low": 0.0,
+          "medium": 0.3854
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 3
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3177,
+          "low": 0.0194,
+          "medium": 0.6629
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2669,
+          "low": 0.0171,
+          "medium": 0.716
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4574,
+          "low": 0.0,
+          "medium": 0.5426
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2197,
+          "low": 0.0171,
+          "medium": 0.7632
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4698,
+          "low": 0.0,
+          "medium": 0.5302
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2461,
+          "low": 0.2262,
+          "medium": 0.5276
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1722,
+          "low": 0.291,
+          "medium": 0.5368
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7665,
+          "low": 0.0,
+          "medium": 0.2335
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 3
+      },
+      "LOC-002": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.6325,
+          "low": 0.0,
+          "medium": 0.3675
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 2
+      },
+      "LOC-003": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7089,
+          "low": 0.0,
+          "medium": 0.2911
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 2
+      },
+      "LOC-004": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7486,
+          "low": 0.0,
+          "medium": 0.2514
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 2
+      },
+      "LOC-005": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.5848,
+          "low": 0.0,
+          "medium": 0.4152
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 2
+      },
+      "LOC-006": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7252,
+          "low": 0.0,
+          "medium": 0.2748
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 2
+      },
+      "LOC-007": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.5345,
+          "low": 0.0606,
+          "medium": 0.4049
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 2
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3947,
+          "low": 0.0438,
+          "medium": 0.5614
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  },
+  "Minggu": {
+    "PAGI": {
+      "LOC-001": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.5645,
+          "low": 0.0067,
+          "medium": 0.4288
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 3
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3178,
+          "low": 0.0236,
+          "medium": 0.6586
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.274,
+          "low": 0.0213,
+          "medium": 0.7048
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4439,
+          "low": 0.0067,
+          "medium": 0.5494
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2361,
+          "low": 0.0213,
+          "medium": 0.7426
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4477,
+          "low": 0.0067,
+          "medium": 0.5456
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 1
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2581,
+          "low": 0.269,
+          "medium": 0.4729
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1872,
+          "low": 0.3253,
+          "medium": 0.4875
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "SIANG": {
+      "LOC-001": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.6085,
+          "low": 0.0,
+          "medium": 0.3915
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 3
+      },
+      "LOC-002": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.3436,
+          "low": 0.0169,
+          "medium": 0.6395
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 1
+      },
+      "LOC-003": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2856,
+          "low": 0.0146,
+          "medium": 0.6998
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 1
+      },
+      "LOC-004": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4854,
+          "low": 0.0,
+          "medium": 0.5146
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 1
+      },
+      "LOC-005": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2463,
+          "low": 0.0146,
+          "medium": 0.7391
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 1
+      },
+      "LOC-006": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.5123,
+          "low": 0.0,
+          "medium": 0.4877
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 2
+      },
+      "LOC-007": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.2684,
+          "low": 0.2,
+          "medium": 0.5316
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 1
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.1945,
+          "low": 0.2553,
+          "medium": 0.5501
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    },
+    "MALAM": {
+      "LOC-001": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7717,
+          "low": 0.0,
+          "medium": 0.2283
+        },
+        "location_name": "Gerbang Utama",
+        "recommended_officers": 3
+      },
+      "LOC-002": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.6549,
+          "low": 0.0,
+          "medium": 0.3451
+        },
+        "location_name": "Gedung A - Kantor Pusat",
+        "recommended_officers": 2
+      },
+      "LOC-003": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7349,
+          "low": 0.0,
+          "medium": 0.2651
+        },
+        "location_name": "Parkiran Utara",
+        "recommended_officers": 2
+      },
+      "LOC-004": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7805,
+          "low": 0.0,
+          "medium": 0.2195
+        },
+        "location_name": "Gudang Logistik",
+        "recommended_officers": 2
+      },
+      "LOC-005": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.6159,
+          "low": 0.0,
+          "medium": 0.3841
+        },
+        "location_name": "Area Perimeter Selatan",
+        "recommended_officers": 2
+      },
+      "LOC-006": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.7412,
+          "low": 0.0,
+          "medium": 0.2588
+        },
+        "location_name": "Gedung B - Laboratorium",
+        "recommended_officers": 2
+      },
+      "LOC-007": {
+        "risk_level": "high",
+        "risk_score": 0,
+        "probabilities": {
+          "high": 0.5937,
+          "low": 0.0556,
+          "medium": 0.3507
+        },
+        "location_name": "Gerbang Belakang",
+        "recommended_officers": 2
+      },
+      "LOC-008": {
+        "risk_level": "medium",
+        "risk_score": 2,
+        "probabilities": {
+          "high": 0.4629,
+          "low": 0.045,
+          "medium": 0.4921
+        },
+        "location_name": "Parkiran Selatan",
+        "recommended_officers": 1
+      }
+    }
+  }
+}

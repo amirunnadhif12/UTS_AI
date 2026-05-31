@@ -1,0 +1,108 @@
+{
+  "accuracy": 0.79,
+  "cv_mean": 0.73,
+  "cv_std": 0.0415,
+  "cv_scores": [
+    0.75,
+    0.76,
+    0.73,
+    0.65,
+    0.76
+  ],
+  "classification_report": {
+    "high": {
+      "precision": 0.8181818181818182,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.8674698795180723,
+      "support": 39.0
+    },
+    "low": {
+      "precision": 0.7368421052631579,
+      "recall": 0.7368421052631579,
+      "f1-score": 0.7368421052631579,
+      "support": 19.0
+    },
+    "medium": {
+      "precision": 0.7837837837837838,
+      "recall": 0.6904761904761905,
+      "f1-score": 0.7341772151898734,
+      "support": 42.0
+    },
+    "accuracy": 0.79,
+    "macro avg": {
+      "precision": 0.7796025690762534,
+      "recall": 0.7834650729387572,
+      "f1-score": 0.7794963999903679,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.7882800982800983,
+      "recall": 0.79,
+      "f1-score": 0.7866676833917949,
+      "support": 100.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      36,
+      0,
+      3
+    ],
+    [
+      0,
+      14,
+      5
+    ],
+    [
+      8,
+      5,
+      29
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "avg_severity_loc_shift",
+      "importance": 0.2318
+    },
+    {
+      "feature": "shift_encoded",
+      "importance": 0.1846
+    },
+    {
+      "feature": "month",
+      "importance": 0.1362
+    },
+    {
+      "feature": "day_encoded",
+      "importance": 0.1356
+    },
+    {
+      "feature": "historical_incident_count",
+      "importance": 0.1006
+    },
+    {
+      "feature": "base_risk_encoded",
+      "importance": 0.0834
+    },
+    {
+      "feature": "is_weekend_int",
+      "importance": 0.052
+    },
+    {
+      "feature": "location_id_encoded",
+      "importance": 0.0508
+    },
+    {
+      "feature": "location_type_encoded",
+      "importance": 0.0248
+    }
+  ],
+  "target_names": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "n_estimators": 100,
+  "train_size": 400,
+  "test_size": 100
+}

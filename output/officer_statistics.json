@@ -1,0 +1,418 @@
+[
+  {
+    "officer_id": "OFC-001",
+    "name": "Dedi Prasetyo",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 6,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gudang Logistik": 5,
+      "Gedung A - Kantor Pusat": 4,
+      "Parkiran Utara": 2,
+      "Gedung B - Laboratorium": 4,
+      "Gerbang Utama": 1,
+      "Gerbang Belakang": 1
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.51,
+    "skills": [
+      "emergency_response",
+      "patrol",
+      "crowd_control",
+      "surveillance"
+    ],
+    "max_hours": 40
+  },
+  {
+    "officer_id": "OFC-002",
+    "name": "Umar Prasetyo",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 6,
+      "SIANG": 6,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Area Perimeter Selatan": 1,
+      "Parkiran Utara": 2,
+      "Gudang Logistik": 6,
+      "Gerbang Belakang": 1,
+      "Gedung A - Kantor Pusat": 2,
+      "Gerbang Utama": 3,
+      "Gedung B - Laboratorium": 1,
+      "Parkiran Selatan": 1
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.67,
+    "skills": [
+      "surveillance",
+      "emergency_response",
+      "crowd_control",
+      "patrol"
+    ],
+    "max_hours": 40
+  },
+  {
+    "officer_id": "OFC-003",
+    "name": "Kurniawan Hidayat",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 6,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gerbang Utama": 4,
+      "Area Perimeter Selatan": 2,
+      "Gedung A - Kantor Pusat": 7,
+      "Parkiran Utara": 4
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.77,
+    "skills": [
+      "crowd_control",
+      "patrol"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-004",
+    "name": "Joko Maulana",
+    "total_shifts": 15,
+    "total_hours": 120,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 5,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Gudang Logistik": 3,
+      "Area Perimeter Selatan": 2,
+      "Gedung A - Kantor Pusat": 6,
+      "Gedung B - Laboratorium": 1,
+      "Parkiran Utara": 3
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.93,
+    "skills": [
+      "surveillance",
+      "emergency_response",
+      "patrol"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-005",
+    "name": "Lukman Santoso",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 6,
+      "SIANG": 6,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Gedung B - Laboratorium": 5,
+      "Gudang Logistik": 6,
+      "Gerbang Belakang": 2,
+      "Parkiran Selatan": 1,
+      "Parkiran Utara": 2,
+      "Area Perimeter Selatan": 1
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.73,
+    "skills": [
+      "emergency_response",
+      "patrol",
+      "surveillance"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-006",
+    "name": "Kurniawan Wijaya",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 6,
+      "SIANG": 5,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Parkiran Utara": 3,
+      "Gedung B - Laboratorium": 1,
+      "Gudang Logistik": 3,
+      "Gerbang Utama": 3,
+      "Gedung A - Kantor Pusat": 7
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.7,
+    "skills": [
+      "patrol",
+      "surveillance"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "OFC-007",
+    "name": "Irfan Nugroho",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 4,
+      "SIANG": 7,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gerbang Utama": 4,
+      "Gudang Logistik": 6,
+      "Gedung B - Laboratorium": 6,
+      "Gerbang Belakang": 1
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.55,
+    "skills": [
+      "emergency_response",
+      "crowd_control"
+    ],
+    "max_hours": 40
+  },
+  {
+    "officer_id": "OFC-008",
+    "name": "Fajar Wibowo",
+    "total_shifts": 16,
+    "total_hours": 128,
+    "shift_distribution": {
+      "PAGI": 6,
+      "SIANG": 5,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Gerbang Utama": 2,
+      "Gedung B - Laboratorium": 4,
+      "Parkiran Utara": 1,
+      "Area Perimeter Selatan": 6,
+      "Gedung A - Kantor Pusat": 1,
+      "Gerbang Belakang": 1,
+      "Parkiran Selatan": 1
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.56,
+    "skills": [
+      "patrol",
+      "surveillance",
+      "emergency_response",
+      "crowd_control"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-009",
+    "name": "Ahmad Purnama",
+    "total_shifts": 18,
+    "total_hours": 144,
+    "shift_distribution": {
+      "PAGI": 7,
+      "SIANG": 5,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gedung B - Laboratorium": 8,
+      "Parkiran Selatan": 3,
+      "Gudang Logistik": 4,
+      "Gerbang Utama": 1,
+      "Area Perimeter Selatan": 1,
+      "Gerbang Belakang": 1
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.8,
+    "skills": [
+      "surveillance",
+      "emergency_response",
+      "patrol",
+      "crowd_control"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-010",
+    "name": "Lukman Ramadhan",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 6,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gerbang Utama": 5,
+      "Gedung A - Kantor Pusat": 1,
+      "Area Perimeter Selatan": 6,
+      "Parkiran Utara": 1,
+      "Gerbang Belakang": 3,
+      "Parkiran Selatan": 1
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.83,
+    "skills": [
+      "patrol",
+      "crowd_control"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "OFC-011",
+    "name": "Rizky Maulana",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 7,
+      "SIANG": 5,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Parkiran Selatan": 2,
+      "Gerbang Belakang": 4,
+      "Gerbang Utama": 1,
+      "Gedung A - Kantor Pusat": 2,
+      "Gudang Logistik": 2,
+      "Gedung B - Laboratorium": 6
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.62,
+    "skills": [
+      "surveillance",
+      "emergency_response",
+      "patrol"
+    ],
+    "max_hours": 40
+  },
+  {
+    "officer_id": "OFC-012",
+    "name": "Taufik Pratama",
+    "total_shifts": 15,
+    "total_hours": 120,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 5,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Gedung A - Kantor Pusat": 3,
+      "Gerbang Utama": 10,
+      "Parkiran Utara": 1,
+      "Gedung B - Laboratorium": 1
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.95,
+    "skills": [
+      "surveillance",
+      "patrol"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-013",
+    "name": "Haris Purnama",
+    "total_shifts": 15,
+    "total_hours": 120,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 5,
+      "MALAM": 5
+    },
+    "location_distribution": {
+      "Gedung A - Kantor Pusat": 1,
+      "Parkiran Selatan": 2,
+      "Gerbang Belakang": 2,
+      "Gedung B - Laboratorium": 2,
+      "Gudang Logistik": 1,
+      "Gerbang Utama": 7
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.55,
+    "skills": [
+      "crowd_control",
+      "patrol",
+      "emergency_response",
+      "surveillance"
+    ],
+    "max_hours": 44
+  },
+  {
+    "officer_id": "OFC-014",
+    "name": "Nando Susanto",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 6,
+      "SIANG": 5,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gerbang Belakang": 3,
+      "Gedung A - Kantor Pusat": 6,
+      "Parkiran Utara": 2,
+      "Area Perimeter Selatan": 1,
+      "Parkiran Selatan": 2,
+      "Gudang Logistik": 3
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.77,
+    "skills": [
+      "patrol",
+      "emergency_response",
+      "crowd_control",
+      "surveillance"
+    ],
+    "max_hours": 40
+  },
+  {
+    "officer_id": "OFC-015",
+    "name": "Irfan Susanto",
+    "total_shifts": 17,
+    "total_hours": 136,
+    "shift_distribution": {
+      "PAGI": 5,
+      "SIANG": 6,
+      "MALAM": 6
+    },
+    "location_distribution": {
+      "Gedung A - Kantor Pusat": 2,
+      "Gedung B - Laboratorium": 3,
+      "Parkiran Selatan": 5,
+      "Gudang Logistik": 3,
+      "Gerbang Belakang": 2,
+      "Gerbang Utama": 1,
+      "Area Perimeter Selatan": 1
+    },
+    "working_days": 7,
+    "days_off": 0,
+    "performance_score": 0.7,
+    "skills": [
+      "patrol",
+      "surveillance"
+    ],
+    "max_hours": 44
+  }
+]

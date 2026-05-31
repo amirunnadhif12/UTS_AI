@@ -1,0 +1,35 @@
+{
+  "shifts": [
+    {
+      "id": "PAGI",
+      "name": "Shift Pagi",
+      "start_time": "06:00",
+      "end_time": "14:00",
+      "duration_hours": 8
+    },
+    {
+      "id": "SIANG",
+      "name": "Shift Siang",
+      "start_time": "14:00",
+      "end_time": "22:00",
+      "duration_hours": 8
+    },
+    {
+      "id": "MALAM",
+      "name": "Shift Malam",
+      "start_time": "22:00",
+      "end_time": "06:00",
+      "duration_hours": 8
+    }
+  ],
+  "days": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Kamis",
+    "Jumat",
+    "Sabtu",
+    "Minggu"
+  ],
+  "planning_horizon_days": 7
+}

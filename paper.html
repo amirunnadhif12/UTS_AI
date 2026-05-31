@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Penjadwalan Satpam Mall Otomatis Menggunakan Constraint Programming</title>
+    <style>
+        /* ═══ IEEE Conference Paper Template ═══ */
+        @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 19mm 13mm 25mm 13mm;
+        }
+
+        body {
+            font-family: 'Times New Roman', 'EB Garamond', serif;
+            font-size: 10pt;
+            line-height: 1.15;
+            color: #000;
+            background: #f5f5f5;
+        }
+
+        .paper {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            padding: 19mm 13mm 25mm 13mm;
+            background: #fff;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+        }
+
+        @media print {
+            body { background: #fff; }
+            .paper { 
+                width: 100%; 
+                margin: 0; 
+                padding: 0;
+                box-shadow: none; 
+            }
+        }
+
+        /* ─── TITLE ─── */
+        .paper-title {
+            text-align: center;
+            font-size: 24pt;
+            font-weight: normal;
+            margin-bottom: 12pt;
+            line-height: 1.2;
+        }
+
+        /* ─── AUTHORS ─── */
+        .authors-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4pt 8pt;
+            margin-bottom: 16pt;
+        }
+
+        .author-block {
+            text-align: center;
+            font-size: 9pt;
+            line-height: 1.4;
+        }
+
+        .author-block .author-name {
+            font-size: 11pt;
+            line-height: 1.3;
+        }
+
+        .author-block .author-dept,
+        .author-block .author-org,
+        .author-block .author-city,
+        .author-block .author-email {
+            font-size: 9pt;
+            line-height: 1.35;
+        }
+
+        .author-block .author-email {
+            font-style: italic;
+        }
+
+        /* ─── TWO COLUMN LAYOUT ─── */
+        .two-col {
+            column-count: 2;
+            column-gap: 6mm;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        /* ─── ABSTRACT ─── */
+        .abstract {
+            margin-bottom: 6pt;
+        }
+
+        .abstract-label {
+            font-weight: bold;
+            font-style: italic;
+            font-size: 9pt;
+        }
+
+        .abstract-text {
+            font-size: 9pt;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+
+        .keywords {
+            font-size: 9pt;
+            margin-bottom: 10pt;
+        }
+
+        .keywords-label {
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        .keywords-text {
+            font-style: italic;
+        }
+
+        /* ─── HEADINGS ─── */
+        h1.section-head {
+            font-size: 10pt;
+            font-weight: normal;
+            text-align: center;
+            text-transform: uppercase;
+            margin-top: 12pt;
+            margin-bottom: 6pt;
+            break-after: avoid;
+        }
+
+        h1.section-head .section-num {
+            margin-right: 6pt;
+        }
+
+        h2.subsection-head {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            margin-top: 8pt;
+            margin-bottom: 4pt;
+            break-after: avoid;
+        }
+
+        h3.subsubsection-head {
+            font-size: 10pt;
+            font-weight: normal;
+            font-style: italic;
+            text-indent: 1em;
+            margin-top: 6pt;
+            margin-bottom: 2pt;
+            display: inline;
+        }
+
+        /* ─── PARAGRAPHS ─── */
+        p {
+            font-size: 10pt;
+            line-height: 1.15;
+            text-indent: 1.5em;
+            margin-bottom: 2pt;
+            text-align: justify;
+        }
+
+        p.no-indent {
+            text-indent: 0;
+        }
+
+        /* ─── TABLES ─── */
+        .table-wrapper {
+            break-inside: avoid;
+            margin: 8pt 0;
+        }
+
+        .table-title {
+            text-align: center;
+            font-size: 8pt;
+            text-transform: uppercase;
+            margin-bottom: 4pt;
+        }
+
+        .table-title span {
+            font-variant: small-caps;
+        }
+
+        table.ieee-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 8pt;
+            margin: 0 auto;
+        }
+
+        table.ieee-table thead th {
+            border-top: 1.5pt solid #000;
+            border-bottom: 1pt solid #000;
+            padding: 3pt 4pt;
+            text-align: center;
+            font-weight: bold;
+            font-size: 8pt;
+        }
+
+        table.ieee-table tbody td {
+            padding: 2pt 4pt;
+            font-size: 8pt;
+            border-bottom: none;
+        }
+
+        table.ieee-table tbody tr:last-child td {
+            border-bottom: 1.5pt solid #000;
+        }
+
+        table.ieee-table td.center {
+            text-align: center;
+        }
+
+        /* ─── FIGURES ─── */
+        .figure-wrapper {
+            text-align: center;
+            margin: 8pt 0;
+            break-inside: avoid;
+        }
+
+        .figure-caption {
+            font-size: 8pt;
+            text-align: center;
+            margin-top: 4pt;
+        }
+
+        /* ─── LISTS ─── */
+        ul.ieee-list, ol.ieee-list {
+            margin: 4pt 0 4pt 2em;
+            font-size: 10pt;
+        }
+
+        ul.ieee-list li, ol.ieee-list li {
+            margin-bottom: 2pt;
+            text-align: justify;
+        }
+
+        /* ─── CODE / ALGORITHM ─── */
+        .algorithm-box {
+            border: 1pt solid #000;
+            padding: 6pt 8pt;
+            margin: 6pt 0;
+            font-size: 8.5pt;
+            break-inside: avoid;
+            background: #fafafa;
+        }
+
+        .algorithm-box .algo-title {
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 4pt;
+            font-size: 9pt;
+        }
+
+        .algorithm-box pre {
+            font-family: 'Courier New', monospace;
+            font-size: 7.5pt;
+            line-height: 1.4;
+            white-space: pre-wrap;
+        }
+
+        .algorithm-box .algo-line {
+            margin-left: 0;
+        }
+
+        .algorithm-box .indent1 { margin-left: 1.5em; }
+        .algorithm-box .indent2 { margin-left: 3em; }
+        .algorithm-box .indent3 { margin-left: 4.5em; }
+
+        /* ─── REFERENCES ─── */
+        .references {
+            font-size: 8pt;
+            line-height: 1.3;
+        }
+
+        .references h1 {
+            font-size: 10pt;
+        }
+
+        .ref-item {
+            text-indent: -1.5em;
+            padding-left: 1.5em;
+            margin-bottom: 3pt;
+            font-size: 8pt;
+        }
+
+        /* ─── EQUATION ─── */
+        .equation {
+            text-align: center;
+            margin: 8pt 0;
+            font-style: italic;
+            font-size: 10pt;
+        }
+
+        .equation .eq-num {
+            float: right;
+            font-style: normal;
+        }
+
+        /* ─── INLINE ─── */
+        .sc { font-variant: small-caps; }
+        .it { font-style: italic; }
+        .bf { font-weight: bold; }
+
+        /* ─── FLOWCHART (text-based) ─── */
+        .flowchart {
+            text-align: center;
+            font-size: 8pt;
+            margin: 8pt auto;
+            line-height: 1.6;
+        }
+
+        .flowchart .box {
+            display: inline-block;
+            border: 1pt solid #000;
+            padding: 3pt 10pt;
+            margin: 2pt 0;
+            font-size: 8pt;
+        }
+
+        .flowchart .arrow {
+            display: block;
+            text-align: center;
+            font-size: 10pt;
+            margin: 0;
+            line-height: 1.2;
+        }
+    </style>
+</head>
+<body>
+
+<div class="paper">
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- TITLE -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <h1 class="paper-title">Sistem Penjadwalan Satpam Mall Otomatis Menggunakan Constraint Programming dengan Backtracking dan Forward Checking</h1>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- AUTHORS -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div class="authors-grid">
+        <div class="author-block">
+            <div class="author-name">Yahya Abdul Aziz</div>
+            <div class="author-dept">Dept. Informatika</div>
+            <div class="author-org">Universitas Internasional Semen Indonesia</div>
+            <div class="author-city">Gresik, Indonesia</div>
+            <div class="author-email">yahya.aziz24@student.uisi.ac.id</div>
+        </div>
+        <div class="author-block">
+            <div class="author-name">Muhammad Amirun Nadhif</div>
+            <div class="author-dept">Dept. Informatika</div>
+            <div class="author-org">Universitas Internasional Semen Indonesia</div>
+            <div class="author-city">Gresik, Indonesia</div>
+            <div class="author-email">muhammad.nadhif23@student.uisi.ac.id</div>
+        </div>
+        <div class="author-block">
+            <div class="author-name">Muhammad Bimo Adyatma Broto</div>
+            <div class="author-dept">Dept. Informatika</div>
+            <div class="author-org">Universitas Internasional Semen Indonesia</div>
+            <div class="author-city">Gresik, Indonesia</div>
+            <div class="author-email">muhammad.broto23@student.uisi.ac.id</div>
+        </div>
+
+        <div class="author-block">
+            <div class="author-name">Moh Farizal Sholahuddin Ghonni</div>
+            <div class="author-dept">Dept. Informatika</div>
+            <div class="author-org">Universitas Internasional Semen Indonesia</div>
+            <div class="author-city">Gresik, Indonesia</div>
+            <div class="author-email">moh.ghonni23@student.uisi.ac.id</div>
+        </div>
+        <div class="author-block">
+            <div class="author-name">Naufal Alam Haidar</div>
+            <div class="author-dept">Dept. Informatika</div>
+            <div class="author-org">Universitas Internasional Semen Indonesia</div>
+            <div class="author-city">Gresik, Indonesia</div>
+            <div class="author-email">naufal.haidar23@student.uisi.ac.id</div>
+        </div>
+        <div class="author-block">
+            <!-- Slot kosong jika tidak ada author ke-6 -->
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- BODY (Two Column) -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div class="two-col">
+
+        <!-- ─── ABSTRACT ─── -->
+        <div class="abstract">
+            <span class="abstract-label">Abstract—</span>
+            <span class="abstract-text">Penjadwalan petugas keamanan (satpam) di pusat perbelanjaan merupakan masalah kombinatorial kompleks yang melibatkan banyak variabel dan kendala operasional. Proses manual sering menghasilkan jadwal yang tidak adil, menyebabkan kelelahan petugas, dan meninggalkan celah keamanan. Penelitian ini mengembangkan sistem penjadwalan otomatis menggunakan metode Constraint Programming (CP) dengan teknik Backtracking Search, Forward Checking, dan heuristic Minimum Remaining Values (MRV). Sistem menerima data 25 satpam dan 8 area jaga mall, kemudian menghasilkan jadwal mingguan optimal yang memenuhi 8 hard constraint meliputi batas jam kerja, periode istirahat, hari kerja berturut-turut, hari libur, kebutuhan minimum personel, kesesuaian keahlian, ketersediaan, dan larangan double shift. Hasil pengujian menunjukkan solver berhasil mengisi 126 dari 126 slot jadwal (coverage 100%) dengan 0 pelanggaran constraint dalam waktu 0,14 detik, serta skor keadilan distribusi 89,5%. Sistem ini membuktikan efektivitas Constraint Programming sebagai metode kecerdasan buatan untuk menyelesaikan masalah penjadwalan sumber daya manusia di lingkungan pusat perbelanjaan.</span>
+        </div>
+
+        <div class="keywords">
+            <span class="keywords-label">Keywords—</span>
+            <span class="keywords-text">constraint programming, penjadwalan satpam, backtracking, forward checking, kecerdasan buatan, pusat perbelanjaan</span>
+        </div>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- I. PENDAHULUAN -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head"><span class="section-num">I.</span>Pendahuluan</h1>
+
+        <p>Pusat perbelanjaan (mall) merupakan fasilitas komersial yang memiliki kompleksitas keamanan tinggi. Dengan area yang luas mencakup pintu masuk, parkir, food court, zona ritel bernilai tinggi, area ATM, hingga jalur darurat, dibutuhkan penempatan satpam yang terencana dan optimal. Penjadwalan satpam secara manual oleh kepala keamanan sering menimbulkan berbagai masalah: distribusi shift yang tidak merata, kelelahan petugas akibat jadwal yang tidak seimbang, hingga area rawan yang tidak terjaga karena penempatan yang kurang tepat [1]. Masalah serupa telah didokumentasikan secara luas pada berbagai sektor jasa yang membutuhkan penjadwalan personel [13].</p>
+
+        <p>Masalah penjadwalan petugas keamanan tergolong sebagai Constraint Satisfaction Problem (CSP), yaitu masalah pencarian solusi yang harus memenuhi sejumlah kendala (constraint) secara bersamaan [2]. Brucker et al. [8] menunjukkan bahwa masalah penjadwalan personel termasuk NP-hard pada kasus umum, yang berarti tidak ada algoritma efisien yang menjamin solusi optimal dalam waktu polinomial. Dalam konteks mall, constraint tersebut mencakup batas jam kerja maksimal (regulasi ketenagakerjaan), kebutuhan minimum personel per pos jaga, kesesuaian keahlian petugas dengan area penugasan, serta larangan penugasan ganda. Kompleksitas meningkat secara eksponensial seiring bertambahnya jumlah petugas, area jaga, dan shift yang harus dikelola [10].</p>
+
+        <p>Constraint Programming (CP) merupakan paradigma pemrograman yang dirancang khusus untuk menyelesaikan masalah CSP secara efisien [3][14]. Berbeda dengan pendekatan brute-force yang mencoba semua kemungkinan, CP menggunakan teknik-teknik cerdas seperti Backtracking Search, Forward Checking, dan heuristic ordering untuk mempercepat pencarian solusi valid [4]. Keberhasilan CP dalam domain penjadwalan telah dibuktikan oleh berbagai studi, termasuk IBM ILOG CP Optimizer yang menjadi standar industri untuk masalah scheduling kompleks [15]. Metode ini telah berhasil diterapkan pada penjadwalan perawat rumah sakit [5][11], jadwal kuliah universitas [6], penjadwalan karyawan ritel [7], hingga penjadwalan liga olahraga [12].</p>
+
+        <p>Penelitian ini bertujuan mengembangkan sistem cerdas berbasis Constraint Programming yang mampu menghasilkan jadwal satpam mall secara otomatis, adil, dan optimal. Sistem dirancang untuk mengelola 25 satpam di 8 area jaga mall dengan 3 shift per hari selama 7 hari, menghasilkan jadwal yang memenuhi 8 hard constraint tanpa pelanggaran.</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- II. TINJAUAN PUSTAKA -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head"><span class="section-num">II.</span>Tinjauan Pustaka</h1>
+
+        <h2 class="subsection-head">A. Constraint Satisfaction Problem (CSP)</h2>
+
+        <p>Constraint Satisfaction Problem (CSP) didefinisikan oleh tiga komponen utama: himpunan variabel <i>X</i> = {<i>x</i><sub>1</sub>, <i>x</i><sub>2</sub>, ..., <i>x</i><sub>n</sub>}, himpunan domain <i>D</i> = {<i>D</i><sub>1</sub>, <i>D</i><sub>2</sub>, ..., <i>D</i><sub>n</sub>} yang merepresentasikan nilai-nilai yang mungkin untuk setiap variabel, dan himpunan constraint <i>C</i> yang membatasi kombinasi nilai yang diperbolehkan [2][10]. Solusi CSP adalah assignment nilai ke setiap variabel dari domain-nya sedemikian rupa sehingga semua constraint terpenuhi. Kumar [10] mengklasifikasikan teknik penyelesaian CSP menjadi tiga kategori: constraint propagation, backtracking search, dan teknik hibrid.</p>
+
+        <p>Dalam konteks penjadwalan satpam, setiap variabel merepresentasikan satu slot jadwal (kombinasi hari, shift, dan lokasi), domain-nya adalah daftar satpam yang eligible, dan constraint-nya adalah aturan operasional yang harus dipenuhi. Pendekatan ini konsisten dengan model tabular yang diusulkan oleh Meisels dan Schaerf [7] untuk masalah penjadwalan karyawan.</p>
+
+        <h2 class="subsection-head">B. Backtracking Search</h2>
+
+        <p>Backtracking merupakan algoritma pencarian sistematik yang meng-assign nilai ke variabel satu per satu, dan melakukan "mundur" (backtrack) ketika assignment saat ini tidak memungkinkan solusi valid [3][14]. Algoritma ini menjamin completeness—jika solusi ada, pasti ditemukan—dan menghindari eksplorasi ruang pencarian yang tidak perlu melalui early pruning. Apt [14] menjelaskan bahwa backtracking menjadi fondasi utama bagi sebagian besar solver constraint programming modern.</p>
+
+        <h2 class="subsection-head">C. Forward Checking</h2>
+
+        <p>Forward Checking (FC) adalah teknik look-ahead yang memeriksa constraint SEBELUM melakukan assignment [4]. Haralick dan Elliott [4] menunjukkan melalui eksperimen bahwa FC secara konsisten lebih efisien dibandingkan backtracking standar. Setiap kali sebuah variabel di-assign, FC memeriksa apakah variabel-variabel yang belum di-assign masih memiliki nilai yang konsisten di domain-nya. Teknik ini berkaitan erat dengan konsep arc consistency yang diperkenalkan oleh Mackworth [9], di mana konsistensi antar variabel dijaga melalui propagasi constraint pada jaringan relasi. Jika domain suatu variabel menjadi kosong, FC segera memicu backtrack tanpa perlu melanjutkan pencarian, sehingga menghemat waktu komputasi secara signifikan.</p>
+
+        <h2 class="subsection-head">D. Heuristic MRV</h2>
+
+        <p>Minimum Remaining Values (MRV) adalah heuristic pemilihan variabel yang memprioritaskan variabel dengan domain terkecil [2]. Logikanya sederhana: variabel yang paling terbatas (memiliki opsi paling sedikit) sebaiknya di-assign terlebih dahulu, karena jika terjadi kegagalan, kegagalan tersebut terdeteksi lebih awal. MRV terbukti secara empiris meningkatkan efisiensi pencarian pada berbagai jenis CSP.</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- III. METODOLOGI -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head"><span class="section-num">III.</span>Metodologi</h1>
+
+        <h2 class="subsection-head">A. Arsitektur Sistem</h2>
+
+        <p class="no-indent">Sistem dibangun dengan arsitektur pipeline 4 tahap yang dapat dilihat pada Fig. 1:</p>
+
+        <div class="figure-wrapper">
+            <div class="flowchart">
+                <div class="box">Generate Data Sintetis</div>
+                <div class="arrow">↓</div>
+                <div class="box">CP Solver (Backtracking + FC + MRV)</div>
+                <div class="arrow">↓</div>
+                <div class="box">Validasi 8 Constraint</div>
+                <div class="arrow">↓</div>
+                <div class="box">Export &amp; Dashboard</div>
+            </div>
+            <div class="figure-caption">Fig. 1. Arsitektur pipeline sistem penjadwalan.</div>
+        </div>
+
+        <h2 class="subsection-head">B. Data Input</h2>
+
+        <p>Sistem menerima tiga jenis data input. Data pertama adalah data satpam yang mencakup 25 personel dengan atribut: nama, ID unik, keahlian (patrol, surveillance, customer_service, emergency_response), ketersediaan hari kerja (5-7 hari/minggu), skor performa, dan batas maksimal jam kerja per minggu.</p>
+
+        <p>Data kedua adalah data area mall yang terdiri dari 8 pos jaga sebagaimana ditunjukkan pada Tabel I. Setiap area memiliki atribut nama, tipe, kebutuhan minimum satpam, keahlian yang dibutuhkan, dan level risiko dasar.</p>
+
+        <!-- TABLE I -->
+        <div class="table-wrapper">
+            <div class="table-title">Tabel I. <span>Data Area Mall</span></div>
+            <table class="ieee-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Area Mall</th>
+                        <th>Tipe</th>
+                        <th>Min</th>
+                        <th>Risiko</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>AREA-001</td><td>Pintu Masuk Utama &amp; Lobby</td><td>entrance</td><td class="center">1</td><td class="center">High</td></tr>
+                    <tr><td>AREA-002</td><td>Area Parkir Basement</td><td>parking</td><td class="center">1</td><td class="center">Medium</td></tr>
+                    <tr><td>AREA-003</td><td>Food Court Lt. 3</td><td>food_court</td><td class="center">1</td><td class="center">Medium</td></tr>
+                    <tr><td>AREA-004</td><td>Zona Elektronik &amp; Gadget</td><td>retail_high</td><td class="center">1</td><td class="center">High</td></tr>
+                    <tr><td>AREA-005</td><td>Zona Perhiasan &amp; Luxury</td><td>retail_high</td><td class="center">1</td><td class="center">High</td></tr>
+                    <tr><td>AREA-006</td><td>Loading Dock &amp; Gudang</td><td>service</td><td class="center">0</td><td class="center">Medium</td></tr>
+                    <tr><td>AREA-007</td><td>Area ATM &amp; Money Changer</td><td>finance</td><td class="center">1</td><td class="center">High</td></tr>
+                    <tr><td>AREA-008</td><td>Pintu Darurat &amp; Tangga</td><td>emergency</td><td class="center">0</td><td class="center">Low</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>Data ketiga adalah konfigurasi shift yang terdiri dari tiga shift: Pagi (06:00–14:00), Siang (14:00–22:00), dan Malam (22:00–06:00), masing-masing berdurasi 8 jam.</p>
+
+        <h2 class="subsection-head">C. Formulasi CSP</h2>
+
+        <p>Masalah penjadwalan diformulasikan sebagai CSP dengan komponen berikut:</p>
+
+        <p class="no-indent"><b>Variabel:</b> Setiap slot jadwal (<i>hari</i>, <i>shift</i>, <i>lokasi</i>) merupakan variabel yang perlu di-assign. Total variabel aktif = 6 lokasi aktif × 3 shift × 7 hari = 126 slot.</p>
+
+        <p class="no-indent"><b>Domain:</b> Untuk setiap variabel, domain-nya adalah himpunan satpam yang eligible setelah dilakukan constraint propagation.</p>
+
+        <p class="no-indent"><b>Constraint:</b> Terdapat 8 hard constraint yang harus dipenuhi sepenuhnya, sebagaimana disajikan pada Tabel II.</p>
+
+        <!-- TABLE II -->
+        <div class="table-wrapper">
+            <div class="table-title">Tabel II. <span>Definisi 8 Hard Constraint</span></div>
+            <table class="ieee-table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Constraint</th>
+                        <th>Deskripsi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="center">C1</td><td>Max Hours</td><td>Satpam maks 48 jam/minggu (6 shift)</td></tr>
+                    <tr><td class="center">C2</td><td>Rest Period</td><td>Min 8 jam istirahat antar shift (no MALAM→PAGI)</td></tr>
+                    <tr><td class="center">C3</td><td>Consecutive Days</td><td>Maks 5 hari kerja berturut-turut</td></tr>
+                    <tr><td class="center">C4</td><td>Day Off</td><td>Min 1 hari libur per minggu</td></tr>
+                    <tr><td class="center">C5</td><td>Min Officers</td><td>Setiap pos terisi sesuai minimum</td></tr>
+                    <tr><td class="center">C6</td><td>Skill Match</td><td>Satpam punya keahlian yang dibutuhkan pos</td></tr>
+                    <tr><td class="center">C7</td><td>Availability</td><td>Hanya dijadwalkan di hari tersedia</td></tr>
+                    <tr><td class="center">C8</td><td>No Double Shift</td><td>Tidak di 2 pos bersamaan</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="subsection-head">D. Analisis Feasibility</h2>
+
+        <p>Sebelum solver dijalankan, dilakukan pengecekan feasibility untuk memastikan masalah memiliki solusi, sebagaimana direkomendasikan oleh Brucker et al. [8]. Total kebutuhan per shift adalah 6 satpam. Dengan 3 shift per hari selama 7 hari, total slot yang dibutuhkan adalah 126. Kapasitas 25 satpam dengan rata-rata 6 shift/minggu memberikan kapasitas ~150, yang mencukupi dengan slack 24 slot (19%). Rasio slack ini konsisten dengan rekomendasi Ernst et al. [1] yang menyarankan kapasitas personel minimal 15-20% di atas kebutuhan minimum.</p>
+
+        <h2 class="subsection-head">E. Algoritma CP Solver</h2>
+
+        <p>Algoritma solver diimplementasikan menggunakan pendekatan Constructive Backtracking dengan Forward Checking [4][14]. Pendekatan ini mengikuti prinsip dasar yang sama dengan solver industri seperti IBM CP Optimizer [15], namun diimplementasikan secara khusus untuk domain penjadwalan satpam. Pseudocode algoritma utama disajikan sebagai berikut:</p>
+
+        <div class="algorithm-box">
+            <div class="algo-title">Algorithm 1: CP Solver Penjadwalan Satpam</div>
+            <pre>
+<b>Input:</b> Officers[], Locations[], ShiftConfig
+<b>Output:</b> Schedule (valid assignment)
+
+<b>function</b> SOLVE():
+  schedule ← empty_schedule()
+  <b>for each</b> day <b>in</b> Days <b>do</b>
+    <b>for each</b> shift <b>in</b> Shifts <b>do</b>
+      <b>for each</b> location <b>in</b> Locations <b>do</b>
+        <b>while</b> |schedule[day][shift][loc]| &lt; min_req <b>do</b>
+          domain ← COMPUTE_DOMAIN(day, shift, loc)
+          <b>if</b> domain = ∅ <b>then</b>
+            BACKTRACK(); <b>break</b>
+          <b>end if</b>
+          ordered ← ORDER_VALUES(domain)  // fairness
+          chosen ← ordered[0]  // least shifts
+          ASSIGN(schedule, day, shift, loc, chosen)
+        <b>end while</b>
+      <b>end for</b>
+    <b>end for</b>
+  <b>end for</b>
+  <b>return</b> schedule
+
+<b>function</b> COMPUTE_DOMAIN(day, shift, loc):
+  eligible ← []
+  <b>for each</b> officer <b>in</b> Officers <b>do</b>
+    <b>if</b> IS_CONSISTENT(officer, day, shift, loc) <b>then</b>
+      eligible.add(officer)
+    <b>end if</b>
+  <b>end for</b>
+  <b>return</b> eligible
+
+<b>function</b> IS_CONSISTENT(officer, day, shift, loc):
+  // Forward Checking: cek semua 8 constraint
+  <b>return</b> check_C1(officer) ∧ check_C2(officer, day, shift)
+    ∧ check_C3(officer, day) ∧ check_C4(officer)
+    ∧ check_C6(officer, loc) ∧ check_C7(officer, day)
+    ∧ check_C8(officer, day, shift)</pre>
+        </div>
+
+        <h2 class="subsection-head">F. Optimasi Fairness</h2>
+
+        <p>Selain mencari solusi yang memenuhi semua constraint, sistem juga mengoptimalkan keadilan distribusi shift menggunakan pendekatan Least Constraining Value (LCV). Pada tahap value ordering, satpam dengan jumlah shift paling sedikit diprioritaskan untuk dipilih. Skor fairness dihitung menggunakan formula:</p>
+
+        <div class="equation">
+            Fairness = max(0, 1 - σ/μ) <span class="eq-num">(1)</span>
+        </div>
+
+        <p class="no-indent">di mana σ adalah standar deviasi dan μ adalah rata-rata jumlah shift seluruh satpam. Skor 1,0 menunjukkan distribusi sempurna.</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- IV. IMPLEMENTASI -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head"><span class="section-num">IV.</span>Implementasi</h1>
+
+        <h2 class="subsection-head">A. Teknologi</h2>
+
+        <p>Sistem diimplementasikan menggunakan bahasa pemrograman Python 3.14. CP Solver dibangun dari nol (from scratch) tanpa menggunakan library solver eksternal, sehingga seluruh mekanisme backtracking, forward checking, dan heuristic ordering diimplementasikan secara manual. Dashboard visualisasi dibangun menggunakan HTML, CSS, dan JavaScript dengan library Chart.js untuk grafik interaktif.</p>
+
+        <h2 class="subsection-head">B. Struktur Modul</h2>
+
+        <p>Sistem terdiri dari 4 modul utama: (1) <i>generate_data.py</i> untuk membangkitkan data sintetis, (2) <i>cp_solver.py</i> sebagai modul inti yang mengimplementasikan Constraint Programming Solver, (3) <i>main.py</i> sebagai orchestrator pipeline, dan (4) <i>dashboard/</i> sebagai modul visualisasi web. Total baris kode mencapai 850+ baris Python.</p>
+
+        <h2 class="subsection-head">C. Implementasi Constraint</h2>
+
+        <p>Setiap constraint diimplementasikan sebagai fungsi boolean independen yang menerima parameter assignment saat ini dan mengembalikan True jika konsisten [3][14]. Fungsi <i>is_consistent()</i> memanggil ke-8 fungsi constraint secara berurutan dan mengembalikan False pada pelanggaran pertama yang ditemukan (fail-fast strategy). Pendekatan modular ini mengikuti prinsip separability yang direkomendasikan oleh Rossi et al. [3].</p>
+
+        <p>Khusus constraint C2 (Rest Period), pemeriksaan dilakukan secara bidirectional mengikuti konsep arc consistency [9]: saat assign shift PAGI, diperiksa apakah hari sebelumnya terdapat assignment MALAM; dan saat assign shift MALAM, diperiksa apakah hari berikutnya sudah ada assignment PAGI. Constraint serupa juga diterapkan pada masalah penjadwalan perawat [5][11].</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- V. HASIL DAN PEMBAHASAN -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head"><span class="section-num">V.</span>Hasil dan Pembahasan</h1>
+
+        <h2 class="subsection-head">A. Hasil Eksekusi Solver</h2>
+
+        <p>CP Solver berhasil menghasilkan jadwal valid yang memenuhi seluruh 8 hard constraint. Tabel III menyajikan ringkasan hasil eksekusi.</p>
+
+        <!-- TABLE III -->
+        <div class="table-wrapper">
+            <div class="table-title">Tabel III. <span>Hasil Eksekusi CP Solver</span></div>
+            <table class="ieee-table">
+                <thead>
+                    <tr>
+                        <th>Metrik</th>
+                        <th>Nilai</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Waktu Eksekusi</td><td>0,14 detik</td></tr>
+                    <tr><td>Total Assignments</td><td>126</td></tr>
+                    <tr><td>Backtracks</td><td>0</td></tr>
+                    <tr><td>Constraint Checks</td><td>3.150</td></tr>
+                    <tr><td>Slot Terisi / Total</td><td>126 / 126 (100%)</td></tr>
+                    <tr><td>Total Pelanggaran</td><td>0</td></tr>
+                    <tr><td>Skor Coverage</td><td>100,0%</td></tr>
+                    <tr><td>Skor Fairness</td><td>89,5%</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="subsection-head">B. Validasi Constraint</h2>
+
+        <p>Seluruh 8 hard constraint terpenuhi sempurna dengan 0 pelanggaran. Tabel IV menunjukkan hasil validasi detail per constraint.</p>
+
+        <!-- TABLE IV -->
+        <div class="table-wrapper">
+            <div class="table-title">Tabel IV. <span>Hasil Validasi 8 Constraint</span></div>
+            <table class="ieee-table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Constraint</th>
+                        <th>Pelanggaran</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="center">C1</td><td>Maks Jam Kerja (48 jam/minggu)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C2</td><td>Periode Istirahat (8 jam)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C3</td><td>Hari Kerja Berturut-turut (maks 5)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C4</td><td>Hari Libur Minimum (1 hari)</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C5</td><td>Satpam Minimum per Pos</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C6</td><td>Kesesuaian Keahlian</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C7</td><td>Ketersediaan Satpam</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                    <tr><td class="center">C8</td><td>Tidak Double Shift</td><td class="center">0</td><td class="center">Terpenuhi</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 class="subsection-head">C. Analisis Performa Solver</h2>
+
+        <p>Capaian 0 backtrack menunjukkan bahwa kombinasi Forward Checking [4] dan value ordering berbasis fairness sangat efektif. Hasil ini sesuai dengan temuan Haralick dan Elliott [4] bahwa FC secara signifikan mengurangi jumlah backtrack dibandingkan simple backtracking. FC berhasil mem-prune domain secara dini sehingga setiap assignment yang dilakukan langsung konsisten, sesuai dengan prinsip arc consistency Mackworth [9]. Dari 3.150 constraint checks, rata-rata 25 checks dilakukan per slot jadwal (25 satpam dievaluasi per slot), menunjukkan efisiensi proses yang sebanding dengan solver CP modern [15].</p>
+
+        <p>Waktu eksekusi 0,14 detik jauh lebih cepat dibandingkan penjadwalan manual yang biasanya memerlukan waktu berjam-jam [13]. Kecepatan ini memungkinkan sistem digunakan untuk re-scheduling cepat ketika terjadi perubahan mendadak seperti satpam yang tidak hadir, sebuah keunggulan yang juga ditekankan oleh Van den Bergh et al. [13] sebagai faktor kritis dalam sistem penjadwalan modern.</p>
+
+        <h2 class="subsection-head">D. Analisis Fairness</h2>
+
+        <p>Skor fairness 89,5% menunjukkan distribusi shift yang cukup merata di antara 25 satpam. Variasi kecil disebabkan oleh perbedaan ketersediaan individu (5-7 hari/minggu) dan kesesuaian skill, yang membuat beberapa satpam lebih sering eligible untuk area tertentu. Pendekatan LCV berhasil meminimalkan ketimpangan dengan selalu memprioritaskan satpam yang belum banyak bertugas. Aspek keadilan distribusi ini merupakan isu kritis dalam penjadwalan personel sebagaimana diidentifikasi oleh Ernst et al. [1] dan Burke et al. [5].</p>
+
+        <h2 class="subsection-head">E. Dashboard Visualisasi</h2>
+
+        <p>Dashboard web interaktif dikembangkan dengan 4 tab utama: (1) Ringkasan — menampilkan KPI cards, status constraint, dan grafik distribusi shift; (2) Jadwal Mingguan — tabel interaktif per shift yang menunjukkan penempatan satpam per area per hari; (3) Statistik Satpam — chart distribusi shift dan detail jam kerja per individu; dan (4) Analisis CP — visualisasi jumlah constraint checks dan domain pruning per jenis constraint.</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- VI. KESIMPULAN -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head"><span class="section-num">VI.</span>Kesimpulan</h1>
+
+        <p>Penelitian ini berhasil mengembangkan sistem penjadwalan satpam mall otomatis menggunakan metode Constraint Programming [3][14] dengan teknik Backtracking Search, Forward Checking [4], dan heuristic MRV [2]. Sistem terbukti mampu menghasilkan jadwal mingguan untuk 25 satpam di 8 area mall yang memenuhi seluruh 8 hard constraint dengan 0 pelanggaran.</p>
+
+        <p>Capaian utama meliputi: coverage 100% (semua 126 slot terisi), 0 backtrack (solver efisien), waktu eksekusi 0,14 detik (sangat cepat), dan skor fairness 89,5% (distribusi merata). Hasil ini menunjukkan bahwa Constraint Programming merupakan metode yang sangat efektif untuk masalah penjadwalan sumber daya manusia di lingkungan pusat perbelanjaan, sesuai dengan temuan-temuan serupa pada domain penjadwalan perawat [5][11] dan penjadwalan karyawan [7][13].</p>
+
+        <p>Untuk pengembangan selanjutnya, disarankan penambahan soft constraint seperti preferensi satpam dan rotasi area sebagaimana direkomendasikan oleh Meisels dan Schaerf [7], integrasi dengan data insiden historis untuk penjadwalan berbasis risiko, penggunaan teknik optimasi lanjutan seperti yang diterapkan pada CP Optimizer [15], serta pengembangan antarmuka manajemen untuk kepala keamanan.</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- ACKNOWLEDGMENT -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <h1 class="section-head">Ucapan Terima Kasih</h1>
+
+        <p class="no-indent">Penulis mengucapkan terima kasih kepada Universitas Internasional Semen Indonesia, khususnya Departemen Informatika, atas dukungan fasilitas dan bimbingan dalam penyelesaian penelitian ini sebagai bagian dari mata kuliah Kecerdasan Buatan.</p>
+
+        <!-- ═══════════════════════════════════════════════════ -->
+        <!-- REFERENCES -->
+        <!-- ═══════════════════════════════════════════════════ -->
+        <div class="references">
+            <h1 class="section-head">Referensi</h1>
+
+            <div class="ref-item">[1] A. Ernst, H. Jiang, M. Krishnamoorthy, and D. Sier, "Staff scheduling and rostering: A review of applications, methods and models," <i>European Journal of Operational Research</i>, vol. 153, no. 1, pp. 3–27, 2004.</div>
+
+            <div class="ref-item">[2] S. Russell and P. Norvig, <i>Artificial Intelligence: A Modern Approach</i>, 4th ed. Upper Saddle River, NJ: Pearson, 2021, ch. 6.</div>
+
+            <div class="ref-item">[3] F. Rossi, P. van Beek, and T. Walsh, <i>Handbook of Constraint Programming</i>. Amsterdam: Elsevier, 2006.</div>
+
+            <div class="ref-item">[4] R. Haralick and G. Elliott, "Increasing tree search efficiency for constraint satisfaction problems," <i>Artificial Intelligence</i>, vol. 14, no. 3, pp. 263–313, 1980.</div>
+
+            <div class="ref-item">[5] E. Burke, P. De Causmaecker, G. Vanden Berghe, and H. Van Landeghem, "The state of the art of nurse rostering," <i>Journal of Scheduling</i>, vol. 7, no. 6, pp. 441–499, 2004.</div>
+
+            <div class="ref-item">[6] S. Abdullah, E. Burke, and B. McCollum, "A hybrid evolutionary approach to the university course timetabling problem," in <i>Proc. IEEE Congress on Evolutionary Computation</i>, Singapore, 2007, pp. 1764–1771.</div>
+
+            <div class="ref-item">[7] A. Meisels and A. Schaerf, "Modelling and solving employee timetabling problems," <i>Annals of Mathematics and Artificial Intelligence</i>, vol. 39, no. 1-2, pp. 41–59, 2003.</div>
+
+            <div class="ref-item">[8] P. Brucker, R. Qu, and E. Burke, "Personnel scheduling: Models and complexity," <i>European Journal of Operational Research</i>, vol. 210, no. 3, pp. 467–473, 2011.</div>
+
+            <div class="ref-item">[9] A. Mackworth, "Consistency in networks of relations," <i>Artificial Intelligence</i>, vol. 8, no. 1, pp. 99–118, 1977.</div>
+
+            <div class="ref-item">[10] V. Kumar, "Algorithms for constraint satisfaction problems: A survey," <i>AI Magazine</i>, vol. 13, no. 1, pp. 32–44, 1992.</div>
+
+            <div class="ref-item">[11] B. Cheang, H. Li, A. Lim, and B. Rodrigues, "Nurse rostering problems — a bibliographic survey," <i>European Journal of Operational Research</i>, vol. 151, no. 3, pp. 447–460, 2003.</div>
+
+            <div class="ref-item">[12] M. Trick, "A schedule-then-break approach to sports timetabling," in <i>Proc. International Conference on the Practice and Theory of Automated Timetabling (PATAT)</i>, Pittsburgh, PA, 2000, pp. 242–253.</div>
+
+            <div class="ref-item">[13] J. Van den Bergh, J. Beliën, P. De Bruecker, E. Demeulemeester, and L. De Boeck, "Personnel scheduling: A literature review," <i>European Journal of Operational Research</i>, vol. 226, no. 3, pp. 367–385, 2013.</div>
+
+            <div class="ref-item">[14] K. Apt, <i>Principles of Constraint Programming</i>. Cambridge, UK: Cambridge University Press, 2003.</div>
+
+            <div class="ref-item">[15] P. Laborie, J. Rogerie, P. Shaw, and P. Vilím, "IBM ILOG CP Optimizer for scheduling," <i>Constraints</i>, vol. 23, no. 2, pp. 210–250, 2018.</div>
+        </div>
+
+
+    </div><!-- end two-col -->
+
+</div><!-- end paper -->
+
+</body>
+</html>

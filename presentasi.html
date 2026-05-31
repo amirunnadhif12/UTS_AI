@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Presentasi — Sistem Penjadwalan Satpam Mall Otomatis</title>
+    <title>Presentasi — Sistem Penjadwalan Otomatis Petugas Keamanan Mall</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -37,11 +37,7 @@
         }
 
         /* ─── SLIDE CONTAINER ─── */
-        .deck {
-            width: 100vw;
-            height: 100vh;
-            position: relative;
-        }
+        .deck { width: 100vw; height: 100vh; position: relative; }
 
         .slide {
             position: absolute;
@@ -51,397 +47,136 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            padding: 60px 80px;
+            padding: 50px 70px 70px;
             opacity: 0;
             transition: opacity 0.4s ease;
         }
+        .slide.active { display: flex; opacity: 1; }
 
-        .slide.active {
-            display: flex;
-            opacity: 1;
-        }
-
-        /* ─── NAVIGATION ─── */
+        /* ─── NAV ─── */
         .nav-bar {
-            position: fixed;
-            bottom: 0;
-            left: 0; right: 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            position: fixed; bottom: 0; left: 0; right: 0;
+            display: flex; justify-content: space-between; align-items: center;
             padding: 12px 30px;
-            background: rgba(10, 14, 26, 0.9);
+            background: rgba(10,14,26,0.92);
             border-top: 1px solid var(--border);
-            z-index: 100;
-            backdrop-filter: blur(10px);
+            z-index: 100; backdrop-filter: blur(10px);
         }
-
         .nav-btn {
-            padding: 8px 20px;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            background: var(--card);
-            color: var(--text2);
-            cursor: pointer;
-            font-family: 'Inter', sans-serif;
-            font-size: 13px;
-            transition: all 0.2s;
+            padding: 8px 20px; border: 1px solid var(--border); border-radius: 8px;
+            background: var(--card); color: var(--text2); cursor: pointer;
+            font-family: 'Inter', sans-serif; font-size: 13px; transition: all 0.2s;
         }
-
-        .nav-btn:hover {
-            background: var(--accent);
-            color: #fff;
-            border-color: var(--accent);
-        }
-
-        .nav-btn:disabled {
-            opacity: 0.3;
-            cursor: not-allowed;
-        }
-
-        .slide-counter {
-            color: var(--text3);
-            font-size: 13px;
-            font-weight: 500;
-        }
-
+        .nav-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+        .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+        .slide-counter { color: var(--text3); font-size: 13px; font-weight: 500; }
         .progress-bar {
-            position: fixed;
-            top: 0; left: 0;
-            height: 3px;
-            background: var(--grad);
-            transition: width 0.3s ease;
-            z-index: 100;
+            position: fixed; top: 0; left: 0; height: 3px;
+            background: var(--grad); transition: width 0.3s; z-index: 100;
         }
 
         /* ─── TYPOGRAPHY ─── */
         .slide-title {
-            font-size: 42px;
-            font-weight: 800;
-            background: var(--grad);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            margin-bottom: 20px;
-            text-align: center;
-            line-height: 1.2;
+            font-size: 38px; font-weight: 800; background: var(--grad);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text; margin-bottom: 16px; text-align: center; line-height: 1.2;
         }
-
         .slide-subtitle {
-            font-size: 20px;
-            color: var(--text2);
-            text-align: center;
-            margin-bottom: 40px;
-            font-weight: 400;
+            font-size: 18px; color: var(--text2); text-align: center;
+            margin-bottom: 30px; font-weight: 400;
         }
-
         .slide-heading {
-            font-size: 36px;
-            font-weight: 800;
-            background: var(--grad);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            margin-bottom: 30px;
-            text-align: left;
-            width: 100%;
+            font-size: 32px; font-weight: 800; background: var(--grad);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text; margin-bottom: 24px; text-align: left; width: 100%;
         }
-
         .slide-number {
-            position: absolute;
-            top: 25px; right: 35px;
-            font-size: 13px;
-            color: var(--text3);
-            font-weight: 500;
+            position: absolute; top: 20px; right: 30px;
+            font-size: 12px; color: var(--text3); font-weight: 500;
         }
-
-        .emoji-big {
-            font-size: 60px;
-            margin-bottom: 20px;
+        .slide-label {
+            position: absolute; top: 20px; left: 30px;
+            font-size: 11px; color: var(--text3); font-weight: 600;
+            text-transform: uppercase; letter-spacing: 0.08em;
         }
+        .emoji-big { font-size: 50px; margin-bottom: 16px; }
 
-        /* ─── CONTENT BLOCKS ─── */
-        .content-full {
-            width: 100%;
-            max-width: 1100px;
-        }
+        /* ─── LAYOUT ─── */
+        .content-full { width: 100%; max-width: 1100px; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; width: 100%; max-width: 1100px; }
+        .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; width: 100%; max-width: 1100px; }
+        .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; width: 100%; max-width: 1100px; }
 
-        .grid-2 {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-            width: 100%;
-            max-width: 1100px;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            gap: 16px;
-            width: 100%;
-            max-width: 1100px;
-        }
-
-        .grid-4 {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr 1fr;
-            gap: 14px;
-            width: 100%;
-            max-width: 1100px;
-        }
-
+        /* ─── CARD ─── */
         .card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 24px;
-            backdrop-filter: blur(10px);
+            background: var(--card); border: 1px solid var(--border);
+            border-radius: 12px; padding: 20px; backdrop-filter: blur(10px);
         }
-
-        .card-icon {
-            font-size: 28px;
-            margin-bottom: 10px;
-        }
-
-        .card-label {
-            font-size: 12px;
-            color: var(--text3);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 6px;
-        }
-
-        .card-value {
-            font-size: 28px;
-            font-weight: 800;
-            background: var(--grad);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .card-desc {
-            font-size: 13px;
-            color: var(--text2);
-            margin-top: 4px;
-            line-height: 1.5;
-        }
-
-        .card h4 {
-            font-size: 16px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: var(--text);
-        }
-
-        p.body-text {
-            font-size: 18px;
-            color: var(--text2);
-            line-height: 1.7;
-            text-align: left;
-            max-width: 900px;
-        }
-
-        /* ─── LISTS ─── */
-        ul.slide-list {
-            list-style: none;
-            text-align: left;
-            width: 100%;
-            max-width: 900px;
-        }
-
-        ul.slide-list li {
-            padding: 10px 0;
-            border-bottom: 1px solid rgba(99,102,241,0.08);
-            font-size: 17px;
-            color: var(--text2);
-            line-height: 1.5;
-        }
-
-        ul.slide-list li strong {
-            color: var(--text);
-        }
-
-        ul.slide-list li .li-icon {
-            margin-right: 10px;
-            font-size: 18px;
-        }
+        .card-icon { font-size: 24px; margin-bottom: 8px; }
+        .card-label { font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+        .card-value { font-size: 26px; font-weight: 800; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .card-desc { font-size: 13px; color: var(--text2); margin-top: 4px; line-height: 1.6; }
+        .card h4 { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: var(--text); }
 
         /* ─── TABLE ─── */
-        table.slide-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14px;
-        }
-
+        table.slide-table { width: 100%; border-collapse: collapse; font-size: 13px; }
         table.slide-table th {
-            background: rgba(99,102,241,0.12);
-            padding: 10px 14px;
-            text-align: left;
-            font-weight: 600;
-            color: var(--text2);
-            border-bottom: 1px solid var(--border);
-            font-size: 13px;
+            background: rgba(99,102,241,0.12); padding: 8px 12px; text-align: left;
+            font-weight: 600; color: var(--text2); border-bottom: 1px solid var(--border); font-size: 12px;
         }
+        table.slide-table td { padding: 7px 12px; border-bottom: 1px solid rgba(99,102,241,0.06); color: var(--text2); }
+        table.slide-table tr:hover { background: rgba(99,102,241,0.04); }
+        table.small-table { font-size: 12px; }
+        table.small-table td, table.small-table th { padding: 5px 8px; }
 
-        table.slide-table td {
-            padding: 8px 14px;
-            border-bottom: 1px solid rgba(99,102,241,0.06);
-            color: var(--text2);
-        }
-
-        table.slide-table tr:hover {
-            background: rgba(99,102,241,0.04);
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
+        .badge { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 10px; font-weight: 600; }
         .badge-green { background: rgba(16,185,129,0.15); color: #10b981; }
         .badge-red { background: rgba(239,68,68,0.15); color: #ef4444; }
         .badge-blue { background: rgba(99,102,241,0.15); color: #818cf8; }
         .badge-yellow { background: rgba(245,158,11,0.15); color: #f59e0b; }
 
-        /* ─── FLOWCHART ─── */
-        .flow {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            justify-content: center;
+        /* ─── LIST ─── */
+        ul.slide-list { list-style: none; text-align: left; width: 100%; max-width: 1000px; }
+        ul.slide-list li {
+            padding: 8px 0; border-bottom: 1px solid rgba(99,102,241,0.08);
+            font-size: 15px; color: var(--text2); line-height: 1.5;
         }
+        ul.slide-list li strong { color: var(--text); }
+
+        /* ─── FLOW ─── */
+        .flow { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: center; }
         .flow-box {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 14px 22px;
-            font-size: 14px;
-            font-weight: 600;
-            text-align: center;
+            background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+            padding: 12px 18px; font-size: 13px; font-weight: 600; text-align: center;
         }
-        .flow-arrow {
-            font-size: 22px;
-            color: var(--accent);
-        }
+        .flow-arrow { font-size: 20px; color: var(--accent); }
 
-        /* ─── CODE BLOCK ─── */
+        /* ─── HIGHLIGHT ─── */
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1));
+            border: 1px solid rgba(99,102,241,0.3); border-radius: 12px;
+            padding: 20px 24px; width: 100%; max-width: 1000px; margin-top: 16px;
+        }
+        .highlight-box p { font-size: 15px; color: var(--text2); line-height: 1.6; }
+
+        /* ─── CODE ─── */
         .code-block {
-            background: rgba(0,0,0,0.4);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 20px 24px;
-            font-family: 'Courier New', monospace;
-            font-size: 13px;
-            line-height: 1.6;
-            color: #a5b4fc;
-            overflow-x: auto;
-            width: 100%;
+            background: rgba(0,0,0,0.4); border: 1px solid var(--border); border-radius: 10px;
+            padding: 16px 20px; font-family: 'Courier New', monospace; font-size: 12px;
+            line-height: 1.5; color: #a5b4fc; overflow-x: auto; width: 100%;
         }
-
         .code-block .kw { color: #c084fc; font-weight: 600; }
         .code-block .fn { color: #67e8f9; }
         .code-block .cm { color: #64748b; }
-        .code-block .str { color: #86efac; }
 
-        /* ─── AUTHOR GRID ─── */
-        .author-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 14px;
-            width: 100%;
-            max-width: 900px;
-        }
+        /* ─── AUTHOR ─── */
+        .author-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; max-width: 900px; }
+        .author-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 12px; text-align: center; }
+        .author-card .name { font-weight: 700; font-size: 13px; margin-bottom: 2px; }
+        .author-card .email { font-size: 10px; color: var(--text3); }
 
-        .author-card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 16px;
-            text-align: center;
-        }
-
-        .author-card .author-name {
-            font-weight: 700;
-            font-size: 14px;
-            margin-bottom: 4px;
-        }
-
-        .author-card .author-id {
-            font-size: 11px;
-            color: var(--text3);
-        }
-
-        /* ─── STEP INDICATOR ─── */
-        .steps {
-            display: flex;
-            gap: 0;
-            width: 100%;
-            max-width: 1000px;
-            margin-bottom: 30px;
-        }
-
-        .step {
-            flex: 1;
-            padding: 14px 10px;
-            text-align: center;
-            border-bottom: 3px solid var(--border);
-            font-size: 14px;
-            color: var(--text3);
-            font-weight: 500;
-            position: relative;
-        }
-
-        .step.active-step {
-            border-bottom-color: var(--accent);
-            color: var(--text);
-        }
-
-        .step .step-num {
-            display: block;
-            font-size: 11px;
-            color: var(--text3);
-            margin-bottom: 2px;
-        }
-
-        /* ─── HIGHLIGHT BOX ─── */
-        .highlight-box {
-            background: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(139,92,246,0.1));
-            border: 1px solid rgba(99,102,241,0.3);
-            border-radius: 12px;
-            padding: 24px 30px;
-            width: 100%;
-            max-width: 900px;
-            margin-top: 20px;
-        }
-
-        .highlight-box p {
-            font-size: 16px;
-            color: var(--text2);
-            line-height: 1.7;
-        }
-
-        /* ─── KEYBOARD HINT ─── */
-        .key-hint {
-            position: fixed;
-            bottom: 55px;
-            right: 30px;
-            font-size: 11px;
-            color: var(--text3);
-            z-index: 99;
-        }
-
-        kbd {
-            background: rgba(99,102,241,0.12);
-            border: 1px solid var(--border);
-            border-radius: 4px;
-            padding: 1px 6px;
-            font-family: 'Inter', sans-serif;
-            font-size: 11px;
-        }
+        .key-hint { position: fixed; bottom: 52px; right: 30px; font-size: 11px; color: var(--text3); z-index: 99; }
+        kbd { background: rgba(99,102,241,0.12); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-family: 'Inter'; font-size: 10px; }
     </style>
 </head>
 <body>
@@ -450,570 +185,480 @@
 
 <div class="deck" id="deck">
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 1: COVER -->
-<!-- ══════════════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 1: JUDUL, ANGGOTA, KELAS, DOSEN -->
+<!-- ══════════════════════════════════════════════════════════════ -->
 <div class="slide active" id="s1">
     <div class="emoji-big">🏬🔒</div>
-    <h1 class="slide-title">Sistem Penjadwalan Satpam Mall<br>Otomatis</h1>
-    <p class="slide-subtitle">Menggunakan Constraint Programming<br>dengan Backtracking, Forward Checking & MRV Heuristic</p>
-    <div style="margin-top:30px;color:var(--text3);font-size:14px;text-align:center;line-height:1.8">
-        UTS Kecerdasan Buatan — Dept. Informatika<br>
-        Universitas Internasional Semen Indonesia<br>
-        2025/2026
+    <h1 class="slide-title">Sistem Penjadwalan Otomatis<br>Petugas Keamanan Mall</h1>
+    <p class="slide-subtitle">Menggunakan Constraint Programming<br>dengan Backtracking dan Forward Checking</p>
+
+    <div class="author-grid" style="margin-top:20px;">
+        <div class="author-card"><div class="name">Yahya Abdul Aziz</div><div class="email">yahya.aziz24@student.uisi.ac.id</div></div>
+        <div class="author-card"><div class="name">Muhammad Amirun Nadhif</div><div class="email">muhammad.nadhif23@student.uisi.ac.id</div></div>
+        <div class="author-card"><div class="name">Muhammad Bimo A. Broto</div><div class="email">muhammad.broto23@student.uisi.ac.id</div></div>
+        <div class="author-card"><div class="name">Moh Farizal S. Ghonni</div><div class="email">moh.ghonni23@student.uisi.ac.id</div></div>
+        <div class="author-card"><div class="name">Naufal Alam Haidar</div><div class="email">naufal.haidar23@student.uisi.ac.id</div></div>
+        <div class="author-card" style="border-style:dashed;opacity:0.3"><div class="name">—</div><div class="email">slot kosong</div></div>
     </div>
-    <div class="slide-number">1</div>
+
+    <div style="margin-top:20px;color:var(--text3);font-size:13px;text-align:center;line-height:2">
+        Kelas: <strong style="color:var(--text2)">Kecerdasan Buatan</strong> — Dept. Informatika<br>
+        Universitas Internasional Semen Indonesia, Gresik<br>
+        Dosen Pengampu: <strong style="color:var(--text2)">[Nama Dosen Pengampu]</strong>
+    </div>
+    <div class="slide-number">Slide 1/10</div>
+    <div class="slide-label">Judul & Anggota</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 2: ANGGOTA TIM -->
-<!-- ══════════════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 2: LATAR BELAKANG & MASALAH UTAMA -->
+<!-- ══════════════════════════════════════════════════════════════ -->
 <div class="slide" id="s2">
-    <h2 class="slide-heading">👥 Anggota Tim</h2>
-    <div class="author-grid">
-        <div class="author-card">
-            <div class="author-name">Yahya Abdul Aziz</div>
-            <div class="author-id">yahya.aziz24@student.uisi.ac.id</div>
-        </div>
-        <div class="author-card">
-            <div class="author-name">Muhammad Amirun Nadhif</div>
-            <div class="author-id">muhammad.nadhif23@student.uisi.ac.id</div>
-        </div>
-        <div class="author-card">
-            <div class="author-name">Muhammad Bimo A. Broto</div>
-            <div class="author-id">muhammad.broto23@student.uisi.ac.id</div>
-        </div>
-        <div class="author-card">
-            <div class="author-name">Moh Farizal S. Ghonni</div>
-            <div class="author-id">moh.ghonni23@student.uisi.ac.id</div>
-        </div>
-        <div class="author-card">
-            <div class="author-name">Naufal Alam Haidar</div>
-            <div class="author-id">naufal.haidar23@student.uisi.ac.id</div>
-        </div>
-        <div class="author-card" style="border-style:dashed;opacity:0.4">
-            <div class="author-name">—</div>
-            <div class="author-id">slot kosong</div>
-        </div>
-    </div>
-    <div style="margin-top:24px;color:var(--text3);font-size:14px;">Dept. Informatika — Universitas Internasional Semen Indonesia, Gresik</div>
-    <div class="slide-number">2</div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 3: LATAR BELAKANG -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s3">
-    <h2 class="slide-heading">📋 Latar Belakang Masalah</h2>
+    <h2 class="slide-heading">📋 Latar Belakang & Masalah Utama</h2>
     <div class="grid-2">
         <div class="card">
             <div class="card-icon">⚠️</div>
             <h4>Masalah Penjadwalan Manual</h4>
             <p class="card-desc">
-                • Distribusi shift tidak merata<br>
-                • Kelelahan petugas (burn-out)<br>
-                • Area rawan tidak terjaga<br>
-                • Proses lambat (berjam-jam)<br>
-                • Sering terjadi konflik jadwal
+                • Distribusi shift <strong>tidak merata</strong> → ada yang overwork<br>
+                • <strong>Kelelahan</strong> petugas (burn-out) akibat jadwal beruntun<br>
+                • <strong>Area rawan tidak terjaga</strong> karena penempatan kurang tepat<br>
+                • Proses manual memakan waktu <strong>berjam-jam</strong><br>
+                • Sering terjadi <strong>konflik jadwal</strong> dan double-booking
             </p>
         </div>
         <div class="card">
             <div class="card-icon">🧩</div>
-            <h4>Kompleksitas Masalah</h4>
+            <h4>Mengapa Sulit? (NP-Hard)</h4>
             <p class="card-desc">
                 • 25 satpam × 8 area × 3 shift × 7 hari<br>
-                • = 168 slot jadwal per minggu<br>
-                • 8 aturan (constraint) yang harus dipenuhi<br>
-                • Tergolong masalah <strong>NP-Hard</strong><br>
-                • Tidak bisa diselesaikan brute-force
+                • = <strong>168 slot jadwal</strong> per minggu<br>
+                • 8 aturan keras yang <strong>harus dipenuhi semua</strong><br>
+                • Tergolong masalah <strong>NP-Hard</strong> [8]<br>
+                • Ruang pencarian terlalu besar untuk brute-force<br>
+                • Membutuhkan metode AI cerdas
             </p>
         </div>
     </div>
     <div class="highlight-box">
-        <p>💡 <strong>Solusi:</strong> Menggunakan metode <strong>Constraint Programming (CP)</strong> dari bidang Kecerdasan Buatan untuk mengotomatisasi proses penjadwalan secara cepat, adil, dan optimal.</p>
+        <p>💡 <strong>Rumusan Masalah:</strong> Bagaimana menghasilkan jadwal satpam mall yang memenuhi semua constraint operasional secara <strong>otomatis, adil, dan cepat</strong> menggunakan metode Constraint Programming?</p>
     </div>
-    <div class="slide-number">3</div>
+    <div class="slide-number">Slide 2/10</div>
+    <div class="slide-label">Latar Belakang</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 4: TUJUAN -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s4">
-    <h2 class="slide-heading">🎯 Tujuan Penelitian</h2>
-    <ul class="slide-list">
-        <li><span class="li-icon">1️⃣</span> Mengembangkan <strong>sistem penjadwalan otomatis</strong> untuk satpam mall menggunakan Constraint Programming</li>
-        <li><span class="li-icon">2️⃣</span> Menghasilkan jadwal yang memenuhi <strong>8 hard constraint</strong> tanpa pelanggaran</li>
-        <li><span class="li-icon">3️⃣</span> Menjamin <strong>keadilan distribusi</strong> shift antar satpam (fairness)</li>
-        <li><span class="li-icon">4️⃣</span> Mencapai <strong>coverage 100%</strong> — semua pos terjaga setiap shift</li>
-        <li><span class="li-icon">5️⃣</span> Membuat <strong>dashboard interaktif</strong> untuk visualisasi jadwal dan analisis</li>
-    </ul>
-    <div class="slide-number">4</div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 5: METODE — APA ITU CP? -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s5">
-    <h2 class="slide-heading">🧠 Apa itu Constraint Programming?</h2>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 3: STUDI KASUS & PENGGUNA SISTEM -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s3">
+    <h2 class="slide-heading">🏬 Studi Kasus & Pengguna Sistem</h2>
     <div class="grid-2">
         <div>
-            <p class="body-text">
-                <strong>Constraint Programming (CP)</strong> adalah metode AI yang menyelesaikan masalah dengan:
-            </p>
-            <ul class="slide-list" style="margin-top:16px">
-                <li><span class="li-icon">📌</span> <strong>Variabel</strong> — Slot jadwal yang perlu diisi</li>
-                <li><span class="li-icon">📌</span> <strong>Domain</strong> — Satpam yang bisa menempati slot</li>
-                <li><span class="li-icon">📌</span> <strong>Constraint</strong> — Aturan yang HARUS dipenuhi</li>
-            </ul>
-            <div class="highlight-box" style="margin-top:16px">
-                <p>Berbeda dari brute-force: CP menggunakan teknik cerdas untuk <strong>memotong ruang pencarian</strong> secara dini.</p>
+            <div class="card" style="margin-bottom:14px">
+                <div class="card-icon">🏢</div>
+                <h4>Studi Kasus: Mall/Pusat Perbelanjaan</h4>
+                <p class="card-desc">
+                    Mall dengan <strong>8 area jaga</strong> dan level risiko berbeda:<br><br>
+                    • 🔴 <strong>High Risk:</strong> Lobby, Elektronik, Perhiasan, ATM<br>
+                    • 🟡 <strong>Medium Risk:</strong> Parkir, Food Court, Loading Dock<br>
+                    • 🟢 <strong>Low Risk:</strong> Pintu Darurat & Tangga<br><br>
+                    Operasional <strong>24 jam</strong> (3 shift × 7 hari)
+                </p>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚖️</div>
+                <h4>Constraint Operasional</h4>
+                <p class="card-desc">
+                    • Regulasi max 48 jam kerja/minggu<br>
+                    • Min istirahat 8 jam antar shift<br>
+                    • Keahlian harus sesuai area<br>
+                    • Min 1 hari libur per minggu
+                </p>
             </div>
         </div>
-        <div class="card" style="display:flex;flex-direction:column;gap:14px;">
-            <h4>3 Teknik yang Digunakan</h4>
-            <div style="padding:12px;background:rgba(99,102,241,0.08);border-radius:8px;">
-                <strong style="color:#818cf8">🔄 Backtracking Search</strong>
-                <p class="card-desc">Coba assign → jika gagal → mundur & coba lain</p>
+        <div>
+            <div class="card" style="margin-bottom:14px">
+                <div class="card-icon">👤</div>
+                <h4>Pengguna Sistem</h4>
+                <table class="slide-table">
+                    <thead><tr><th>Pengguna</th><th>Peran</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Kepala Keamanan</strong></td><td>Input data, jalankan solver, review jadwal</td></tr>
+                        <tr><td><strong>Manajer Mall</strong></td><td>Monitor coverage & dashboard</td></tr>
+                        <tr><td><strong>Satpam</strong></td><td>Lihat jadwal personal & shift</td></tr>
+                        <tr><td><strong>HRD</strong></td><td>Pastikan fairness & regulasi</td></tr>
+                    </tbody>
+                </table>
             </div>
-            <div style="padding:12px;background:rgba(6,182,212,0.08);border-radius:8px;">
-                <strong style="color:#67e8f9">👁️ Forward Checking</strong>
-                <p class="card-desc">Cek constraint SEBELUM assign (cegah dead-end)</p>
-            </div>
-            <div style="padding:12px;background:rgba(139,92,246,0.08);border-radius:8px;">
-                <strong style="color:#c084fc">🎯 MRV Heuristic</strong>
-                <p class="card-desc">Prioritaskan slot dengan opsi paling sedikit</p>
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h4>Skala Masalah</h4>
+                <p class="card-desc">
+                    <strong>25</strong> satpam · <strong>8</strong> area · <strong>3</strong> shift · <strong>7</strong> hari<br>
+                    = <strong>126 slot</strong> yang harus diisi per minggu
+                </p>
             </div>
         </div>
     </div>
-    <div class="slide-number">5</div>
+    <div class="slide-number">Slide 3/10</div>
+    <div class="slide-label">Studi Kasus</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 6: ARSITEKTUR SISTEM -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s6">
-    <h2 class="slide-heading">⚙️ Arsitektur Pipeline</h2>
-    <div class="steps">
-        <div class="step active-step"><span class="step-num">TAHAP 1</span>Generate Data</div>
-        <div class="step active-step"><span class="step-num">TAHAP 2</span>CP Solver</div>
-        <div class="step active-step"><span class="step-num">TAHAP 3</span>Validasi</div>
-        <div class="step active-step"><span class="step-num">TAHAP 4</span>Export & Dashboard</div>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 4: RELATED WORKS, TABEL RINGKAS, RESEARCH GAP -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s4">
+    <h2 class="slide-heading">📚 Related Works & Research Gap</h2>
+    <div class="content-full">
+        <div class="card" style="margin-bottom:14px">
+            <table class="slide-table small-table">
+                <thead>
+                    <tr><th>No</th><th>Penelitian</th><th>Metode</th><th>Domain</th><th>Keterbatasan</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Ernst et al. (2004) [1]</td><td>Review berbagai metode</td><td>Staff scheduling umum</td><td>Tidak ada implementasi spesifik</td></tr>
+                    <tr><td>2</td><td>Burke et al. (2004) [5]</td><td>Heuristic + meta-heuristic</td><td>Nurse rostering</td><td>Fokus rumah sakit, bukan keamanan</td></tr>
+                    <tr><td>3</td><td>Meisels & Schaerf (2003) [7]</td><td>Local search + CSP</td><td>Employee timetabling</td><td>Tidak ada forward checking</td></tr>
+                    <tr><td>4</td><td>Cheang et al. (2003) [11]</td><td>Survey berbagai teknik</td><td>Nurse rostering</td><td>Tidak ada implementasi</td></tr>
+                    <tr><td>5</td><td>Laborie et al. (2018) [15]</td><td>IBM CP Optimizer</td><td>Industrial scheduling</td><td>Library komersial, black-box</td></tr>
+                    <tr><td>6</td><td>Van den Bergh et al. (2013) [13]</td><td>Literature review</td><td>Personnel scheduling</td><td>Tidak spesifik keamanan mall</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <h4>🔍 Research Gap</h4>
+                <p class="card-desc">
+                    • Belum ada penelitian CP khusus <strong>penjadwalan satpam mall</strong><br>
+                    • Kebanyakan studi fokus pada nurse rostering atau manufacturing<br>
+                    • Solver komersial bersifat <strong>black-box</strong> (tidak transparan)<br>
+                    • Aspek <strong>fairness distribution</strong> jarang dibahas
+                </p>
+            </div>
+            <div class="card">
+                <h4>✨ Kontribusi Kami</h4>
+                <p class="card-desc">
+                    • CP solver <strong>from scratch</strong> (transparan, bisa dijelaskan)<br>
+                    • Domain spesifik: <strong>keamanan pusat perbelanjaan</strong><br>
+                    • <strong>8 hard constraint</strong> mall-specific<br>
+                    • <strong>Fairness metric</strong> terintegrasi (LCV)
+                </p>
+            </div>
+        </div>
     </div>
-    <div class="grid-4">
-        <div class="card">
-            <div class="card-icon">📊</div>
-            <h4>generate_data.py</h4>
-            <p class="card-desc">Membangkitkan data sintetis: 25 satpam, 8 area mall, 3 shift</p>
-        </div>
-        <div class="card">
-            <div class="card-icon">🧠</div>
-            <h4>cp_solver.py</h4>
-            <p class="card-desc">Constraint Programming Solver dengan Backtracking + FC + MRV</p>
-        </div>
-        <div class="card">
-            <div class="card-icon">✅</div>
-            <h4>Validasi</h4>
-            <p class="card-desc">Cek 8 hard constraint, hitung skor coverage & fairness</p>
-        </div>
-        <div class="card">
-            <div class="card-icon">📈</div>
-            <h4>Dashboard</h4>
-            <p class="card-desc">Visualisasi web interaktif dengan Chart.js (4 tab)</p>
-        </div>
-    </div>
-    <div class="flow" style="margin-top:24px;">
-        <div class="flow-box">officers.json</div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-box">locations.json</div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-box" style="border-color:var(--accent);background:rgba(99,102,241,0.1)">CP Solver</div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-box">schedule.json</div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-box">Dashboard</div>
-    </div>
-    <div class="slide-number">6</div>
+    <div class="slide-number">Slide 4/10</div>
+    <div class="slide-label">Related Works</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 7: DATA -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s7">
-    <h2 class="slide-heading">📊 Data Input</h2>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 5: DATASET & PREPROCESSING -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s5">
+    <h2 class="slide-heading">📊 Dataset & Preprocessing</h2>
     <div class="grid-3">
         <div class="card">
             <div class="card-icon">👮</div>
-            <h4>25 Satpam</h4>
+            <h4>officers.json (25 satpam)</h4>
             <p class="card-desc">
-                • ID unik (SEC-001 s/d SEC-025)<br>
-                • Nama Indonesia<br>
-                • 2-4 keahlian per orang<br>
-                • Ketersediaan 5-7 hari/minggu<br>
-                • Skor performa (0.6-1.0)<br>
-                • Pengalaman (1-12 tahun)<br>
+                • ID unik: SEC-001 s/d SEC-025<br>
+                • Nama Indonesia (sintetis)<br>
+                • <strong>2-4 keahlian</strong>: patrol, surveillance, customer_service, emergency_response<br>
+                • Ketersediaan: <strong>5-7 hari/minggu</strong><br>
+                • Skor performa: 0.6 – 1.0<br>
                 • Max 48 jam/minggu
             </p>
         </div>
         <div class="card">
             <div class="card-icon">🏬</div>
-            <h4>8 Area Mall</h4>
-            <table class="slide-table" style="margin-top:8px;">
-                <tr><td>Pintu Masuk & Lobby</td><td><span class="badge badge-red">High</span></td></tr>
-                <tr><td>Parkir Basement</td><td><span class="badge badge-yellow">Med</span></td></tr>
-                <tr><td>Food Court Lt. 3</td><td><span class="badge badge-yellow">Med</span></td></tr>
-                <tr><td>Zona Elektronik</td><td><span class="badge badge-red">High</span></td></tr>
-                <tr><td>Zona Perhiasan</td><td><span class="badge badge-red">High</span></td></tr>
-                <tr><td>Loading Dock</td><td><span class="badge badge-yellow">Med</span></td></tr>
-                <tr><td>ATM & Money Changer</td><td><span class="badge badge-red">High</span></td></tr>
-                <tr><td>Pintu Darurat</td><td><span class="badge badge-green">Low</span></td></tr>
-            </table>
+            <h4>locations.json (8 area)</h4>
+            <p class="card-desc">
+                • ID: AREA-001 s/d AREA-008<br>
+                • Tipe: entrance, parking, food_court, retail_high, service, finance, emergency<br>
+                • <strong>Min officers:</strong> 0-1 per shift<br>
+                • <strong>Required skills</strong> per area<br>
+                • Risk level: high/medium/low
+            </p>
         </div>
         <div class="card">
             <div class="card-icon">🕐</div>
-            <h4>3 Shift / Hari</h4>
-            <div style="margin-top:10px">
-                <div style="padding:10px;background:rgba(251,191,36,0.08);border-radius:6px;margin-bottom:8px">
-                    <strong style="color:#fbbf24">🌅 PAGI</strong>
-                    <p class="card-desc">06:00 — 14:00 (8 jam)</p>
+            <h4>shift_config.json</h4>
+            <div style="margin-top:8px">
+                <div style="padding:8px;background:rgba(251,191,36,0.08);border-radius:6px;margin-bottom:6px">
+                    <strong style="color:#fbbf24;font-size:12px">🌅 PAGI 06:00–14:00</strong>
                 </div>
-                <div style="padding:10px;background:rgba(99,102,241,0.08);border-radius:6px;margin-bottom:8px">
-                    <strong style="color:#818cf8">☀️ SIANG</strong>
-                    <p class="card-desc">14:00 — 22:00 (8 jam)</p>
+                <div style="padding:8px;background:rgba(99,102,241,0.08);border-radius:6px;margin-bottom:6px">
+                    <strong style="color:#818cf8;font-size:12px">☀️ SIANG 14:00–22:00</strong>
                 </div>
-                <div style="padding:10px;background:rgba(139,92,246,0.08);border-radius:6px;">
-                    <strong style="color:#c084fc">🌙 MALAM</strong>
-                    <p class="card-desc">22:00 — 06:00 (8 jam)</p>
+                <div style="padding:8px;background:rgba(139,92,246,0.08);border-radius:6px;margin-bottom:6px">
+                    <strong style="color:#c084fc;font-size:12px">🌙 MALAM 22:00–06:00</strong>
                 </div>
             </div>
-        </div>
-    </div>
-    <div class="slide-number">7</div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 8: 8 CONSTRAINT -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s8">
-    <h2 class="slide-heading">🔒 8 Hard Constraint</h2>
-    <div class="grid-2" style="max-width:1000px">
-        <div class="card">
-            <table class="slide-table">
-                <tr><td><span class="badge badge-blue">C1</span></td><td><strong>Max Hours</strong></td><td>Maks 48 jam/minggu (6 shift)</td></tr>
-                <tr><td><span class="badge badge-blue">C2</span></td><td><strong>Rest Period</strong></td><td>Min 8 jam istirahat antar shift</td></tr>
-                <tr><td><span class="badge badge-blue">C3</span></td><td><strong>Consecutive</strong></td><td>Maks 5 hari kerja berturut-turut</td></tr>
-                <tr><td><span class="badge badge-blue">C4</span></td><td><strong>Day Off</strong></td><td>Min 1 hari libur per minggu</td></tr>
-            </table>
-        </div>
-        <div class="card">
-            <table class="slide-table">
-                <tr><td><span class="badge badge-blue">C5</span></td><td><strong>Min Officers</strong></td><td>Setiap pos terisi minimum</td></tr>
-                <tr><td><span class="badge badge-blue">C6</span></td><td><strong>Skill Match</strong></td><td>Keahlian sesuai kebutuhan pos</td></tr>
-                <tr><td><span class="badge badge-blue">C7</span></td><td><strong>Availability</strong></td><td>Hanya di hari tersedia</td></tr>
-                <tr><td><span class="badge badge-blue">C8</span></td><td><strong>No Double</strong></td><td>Tidak di 2 pos bersamaan</td></tr>
-            </table>
+            <p class="card-desc" style="margin-top:6px">7 hari: Senin–Minggu<br>Durasi: 8 jam/shift</p>
         </div>
     </div>
     <div class="highlight-box">
-        <p>Semua constraint bersifat <strong>HARD</strong> — harus terpenuhi 100%. Jika ada satu saja yang dilanggar, jadwal dianggap <strong>tidak valid</strong>.</p>
+        <p>🔄 <strong>Preprocessing:</strong> Data sintetis di-generate dengan <code>random.seed(42)</code> untuk reproducibility. Feasibility check dilakukan sebelum solver: kapasitas <strong>150 > 126 kebutuhan</strong> (slack 19%) → ✅ FEASIBLE</p>
     </div>
-    <div class="slide-number">8</div>
+    <div class="slide-number">Slide 5/10</div>
+    <div class="slide-label">Dataset & Preprocessing</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 9: ALGORITMA -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s9">
-    <h2 class="slide-heading">💻 Algoritma CP Solver</h2>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 6: METODE AI — CONSTRAINT PROGRAMMING -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s6">
+    <h2 class="slide-heading">🧠 Metode AI: Constraint Programming</h2>
     <div class="grid-2">
-        <div class="code-block">
-<span class="kw">function</span> <span class="fn">SOLVE</span>():
-  schedule ← empty
-  <span class="kw">for each</span> day <span class="kw">in</span> 7 hari:
-    <span class="kw">for each</span> shift <span class="kw">in</span> 3 shift:
-      <span class="kw">for each</span> location <span class="kw">in</span> 8 area:
-        <span class="cm">// Hitung domain (satpam eligible)</span>
-        domain ← <span class="fn">FORWARD_CHECK</span>(day, shift, loc)
-        <span class="kw">if</span> domain = ∅:
-          <span class="fn">BACKTRACK</span>() <span class="cm">// mundur</span>
-        <span class="kw">else</span>:
-          <span class="cm">// Pilih satpam paling sedikit shift (LCV)</span>
-          chosen ← <span class="fn">LEAST_SHIFTS</span>(domain)
-          <span class="fn">ASSIGN</span>(schedule, chosen)
-
-<span class="kw">function</span> <span class="fn">FORWARD_CHECK</span>(officer, d, s, l):
-  <span class="kw">return</span> C1 ∧ C2 ∧ C3 ∧ C4 ∧ C6 ∧ C7 ∧ C8
+        <div>
+            <div class="card" style="margin-bottom:14px">
+                <h4>Formulasi CSP</h4>
+                <p class="card-desc">
+                    <strong>Variabel:</strong> Setiap slot (hari, shift, lokasi) → 126 slot<br>
+                    <strong>Domain:</strong> Satpam eligible setelah constraint propagation<br>
+                    <strong>Constraint:</strong> 8 hard constraint yang harus dipenuhi 100%
+                </p>
+            </div>
+            <div class="card">
+                <h4>8 Hard Constraint</h4>
+                <table class="slide-table small-table">
+                    <tr><td><span class="badge badge-blue">C1</span></td><td>Max 48 jam/minggu</td></tr>
+                    <tr><td><span class="badge badge-blue">C2</span></td><td>Min 8 jam istirahat antar shift</td></tr>
+                    <tr><td><span class="badge badge-blue">C3</span></td><td>Max 5 hari berturut-turut</td></tr>
+                    <tr><td><span class="badge badge-blue">C4</span></td><td>Min 1 hari libur/minggu</td></tr>
+                    <tr><td><span class="badge badge-blue">C5</span></td><td>Min satpam per pos terpenuhi</td></tr>
+                    <tr><td><span class="badge badge-blue">C6</span></td><td>Skill match area</td></tr>
+                    <tr><td><span class="badge badge-blue">C7</span></td><td>Hanya di hari tersedia</td></tr>
+                    <tr><td><span class="badge badge-blue">C8</span></td><td>Tidak double shift</td></tr>
+                </table>
+            </div>
         </div>
         <div>
             <div class="card" style="margin-bottom:14px">
-                <h4>🔑 Fitur Utama Solver</h4>
-                <ul class="slide-list">
-                    <li><strong>Forward Checking</strong> — Cek 8 constraint sebelum assign → cegah dead-end</li>
-                    <li><strong>MRV Heuristic</strong> — Slot tersulit diisi duluan → deteksi gagal lebih awal</li>
-                    <li><strong>LCV (Fairness)</strong> — Pilih satpam paling sedikit shift → distribusi merata</li>
-                    <li><strong>Fail-fast</strong> — Return False pada pelanggaran pertama</li>
-                </ul>
+                <h4>3 Teknik Utama</h4>
+                <div style="padding:10px;background:rgba(99,102,241,0.08);border-radius:8px;margin-bottom:8px">
+                    <strong style="color:#818cf8">🔄 Backtracking Search</strong>
+                    <p class="card-desc">Assign satu-per-satu → jika gagal → mundur & coba lain. Menjamin completeness [3][14]</p>
+                </div>
+                <div style="padding:10px;background:rgba(6,182,212,0.08);border-radius:8px;margin-bottom:8px">
+                    <strong style="color:#67e8f9">👁️ Forward Checking</strong>
+                    <p class="card-desc">Cek 8 constraint SEBELUM assign → cegah dead-end. Berbasis arc consistency [4][9]</p>
+                </div>
+                <div style="padding:10px;background:rgba(139,92,246,0.08);border-radius:8px">
+                    <strong style="color:#c084fc">🎯 MRV Heuristic</strong>
+                    <p class="card-desc">Slot tersulit diisi duluan → deteksi gagal lebih awal [2]</p>
+                </div>
+            </div>
+            <div class="card">
+                <h4>⚖️ Fairness: Least Constraining Value</h4>
+                <p class="card-desc">Pilih satpam dengan <strong>shift paling sedikit</strong> → distribusi merata<br>Skor = max(0, 1 − σ/μ)</p>
             </div>
         </div>
     </div>
-    <div class="slide-number">9</div>
+    <div class="slide-number">Slide 6/10</div>
+    <div class="slide-label">Metode AI</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 10: FEASIBILITY -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s10">
-    <h2 class="slide-heading">📐 Analisis Feasibility</h2>
-    <div class="grid-3">
-        <div class="card" style="text-align:center">
-            <div class="card-label">Kebutuhan / Shift</div>
-            <div class="card-value">6</div>
-            <div class="card-desc">satpam minimum per shift</div>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 7: ARSITEKTUR SISTEM / FLOWCHART -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s7">
+    <h2 class="slide-heading">⚙️ Arsitektur Sistem & Flowchart</h2>
+    <div class="flow" style="margin-bottom:24px">
+        <div class="flow-box">📊 Generate Data<br><small style="color:var(--text3)">generate_data.py</small></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-box" style="border-color:var(--accent);background:rgba(99,102,241,0.12)">🧠 CP Solver<br><small style="color:var(--text3)">cp_solver.py</small></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-box">✅ Validasi<br><small style="color:var(--text3)">8 constraint check</small></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-box">📈 Export<br><small style="color:var(--text3)">JSON + Dashboard</small></div>
+    </div>
+    <div class="grid-2">
+        <div class="card">
+            <h4>📂 Struktur Modul</h4>
+            <div class="code-block" style="font-size:11px">
+<span class="fn">main.py</span>           <span class="cm"># Pipeline orchestrator (4 tahap)</span>
+<span class="fn">generate_data.py</span>  <span class="cm"># Data sintetis 25 satpam + 8 area</span>
+<span class="fn">cp_solver.py</span>      <span class="cm"># INTI: Backtracking + FC + MRV</span>
+data/
+  ├── officers.json      <span class="cm"># Input: data satpam</span>
+  ├── locations.json     <span class="cm"># Input: data area mall</span>
+  └── shift_config.json  <span class="cm"># Input: konfigurasi shift</span>
+output/
+  ├── optimal_schedule.json    <span class="cm"># Output: jadwal</span>
+  ├── officer_statistics.json  <span class="cm"># Output: statistik</span>
+  └── dashboard_data.json      <span class="cm"># Output: dashboard</span>
+dashboard/
+  ├── index.html  <span class="cm"># 4-tab dashboard</span>
+  ├── style.css   <span class="cm"># Dark mode premium</span>
+  └── app.js      <span class="cm"># Chart.js visualisasi</span>
+            </div>
         </div>
-        <div class="card" style="text-align:center">
-            <div class="card-label">Slot Dibutuhkan / Minggu</div>
-            <div class="card-value">126</div>
-            <div class="card-desc">6 × 3 shift × 7 hari</div>
-        </div>
-        <div class="card" style="text-align:center">
-            <div class="card-label">Kapasitas Satpam</div>
-            <div class="card-value">~150</div>
-            <div class="card-desc">25 satpam × ~6 shift/minggu</div>
+        <div class="card">
+            <h4>💻 Pseudocode Solver</h4>
+            <div class="code-block" style="font-size:11px">
+<span class="kw">for each</span> day <span class="kw">in</span> 7 hari:
+  <span class="kw">for each</span> shift <span class="kw">in</span> [Pagi, Siang, Malam]:
+    <span class="kw">for each</span> area <span class="kw">in</span> 8 area mall:
+      <span class="cm">// Forward Checking</span>
+      domain ← satpam yg lolos 8 constraint
+      <span class="kw">if</span> domain kosong:
+        <span class="fn">BACKTRACK()</span>  <span class="cm">// mundur</span>
+      <span class="kw">else</span>:
+        <span class="cm">// LCV: pilih yg paling sedikit shift</span>
+        chosen ← <span class="fn">min_shifts</span>(domain)
+        <span class="fn">ASSIGN</span>(jadwal, chosen)
+
+<span class="cm">// IS_CONSISTENT (Forward Check):</span>
+<span class="kw">return</span> C1∧C2∧C3∧C4∧C6∧C7∧C8
+            </div>
         </div>
     </div>
-    <div class="highlight-box" style="text-align:center;margin-top:20px">
-        <p style="font-size:22px"><strong>150 kapasitas > 126 kebutuhan</strong></p>
-        <p style="margin-top:8px">Slack = 24 slot (19%) → <span class="badge badge-green" style="font-size:14px;padding:4px 12px">✅ FEASIBLE</span></p>
-    </div>
-    <div class="slide-number">10</div>
+    <div class="slide-number">Slide 7/10</div>
+    <div class="slide-label">Arsitektur Sistem</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 11: HASIL — KPI -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s11">
-    <h2 class="slide-heading">🏆 Hasil Eksekusi</h2>
-    <div class="grid-4">
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 8: HASIL EVALUASI -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s8">
+    <h2 class="slide-heading">🏆 Hasil Evaluasi</h2>
+    <div class="grid-4" style="margin-bottom:14px">
         <div class="card" style="text-align:center">
             <div class="card-label">Coverage</div>
-            <div class="card-value" style="font-size:36px">100%</div>
+            <div class="card-value" style="font-size:30px">100%</div>
             <div class="card-desc">126/126 slot terisi</div>
         </div>
         <div class="card" style="text-align:center">
             <div class="card-label">Violations</div>
-            <div class="card-value" style="font-size:36px">0</div>
+            <div class="card-value" style="font-size:30px">0</div>
             <div class="card-desc">8/8 constraint ✅</div>
         </div>
         <div class="card" style="text-align:center">
             <div class="card-label">Fairness</div>
-            <div class="card-value" style="font-size:36px">89.5%</div>
+            <div class="card-value" style="font-size:30px">89.5%</div>
             <div class="card-desc">Distribusi merata</div>
         </div>
         <div class="card" style="text-align:center">
             <div class="card-label">Waktu</div>
-            <div class="card-value" style="font-size:36px">0.14s</div>
-            <div class="card-desc">Super cepat!</div>
+            <div class="card-value" style="font-size:30px">0.14s</div>
+            <div class="card-desc">vs berjam-jam manual</div>
         </div>
     </div>
-    <div class="grid-2" style="margin-top:16px">
+    <div class="grid-2">
         <div class="card">
-            <h4>📊 Solver Stats</h4>
+            <h4>📊 Solver Statistics</h4>
             <table class="slide-table">
                 <tr><td>Total Assignments</td><td><strong>126</strong></td></tr>
-                <tr><td>Backtracks</td><td><strong>0</strong> (langsung solusi!)</td></tr>
+                <tr><td>Backtracks</td><td><strong style="color:#10b981">0</strong> (langsung solusi!)</td></tr>
                 <tr><td>Constraint Checks</td><td><strong>3.150</strong></td></tr>
-                <tr><td>Avg Checks / Slot</td><td><strong>25</strong></td></tr>
+                <tr><td>Avg Checks/Slot</td><td><strong>25</strong></td></tr>
             </table>
         </div>
         <div class="card">
             <h4>✅ Validasi 8 Constraint</h4>
-            <table class="slide-table">
-                <tr><td>C1 Max Hours</td><td><span class="badge badge-green">0 pelanggaran</span></td></tr>
-                <tr><td>C2 Rest Period</td><td><span class="badge badge-green">0 pelanggaran</span></td></tr>
-                <tr><td>C3-C4 Days</td><td><span class="badge badge-green">0 pelanggaran</span></td></tr>
-                <tr><td>C5-C8 Lainnya</td><td><span class="badge badge-green">0 pelanggaran</span></td></tr>
+            <table class="slide-table small-table">
+                <tr><td>C1 Max Hours</td><td><span class="badge badge-green">✅ 0</span></td><td>C5 Min Officers</td><td><span class="badge badge-green">✅ 0</span></td></tr>
+                <tr><td>C2 Rest Period</td><td><span class="badge badge-green">✅ 0</span></td><td>C6 Skill Match</td><td><span class="badge badge-green">✅ 0</span></td></tr>
+                <tr><td>C3 Consecutive</td><td><span class="badge badge-green">✅ 0</span></td><td>C7 Availability</td><td><span class="badge badge-green">✅ 0</span></td></tr>
+                <tr><td>C4 Day Off</td><td><span class="badge badge-green">✅ 0</span></td><td>C8 No Double</td><td><span class="badge badge-green">✅ 0</span></td></tr>
             </table>
         </div>
     </div>
-    <div class="slide-number">11</div>
+    <div class="slide-number">Slide 8/10</div>
+    <div class="slide-label">Hasil Evaluasi</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 12: PEMBAHASAN -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s12">
-    <h2 class="slide-heading">💡 Pembahasan</h2>
-    <div class="grid-2">
-        <div class="card">
-            <div class="card-icon">⚡</div>
-            <h4>Mengapa 0 Backtrack?</h4>
-            <p class="card-desc">
-                Forward Checking berhasil mem-prune domain secara dini. Setiap assignment langsung konsisten karena constraint sudah dicek SEBELUM assign. Ini menunjukkan FC sangat efektif untuk masalah ini.
-            </p>
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 9: PERBANDINGAN METODE -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s9">
+    <h2 class="slide-heading">🔄 Perbandingan Metode</h2>
+    <div class="content-full">
+        <div class="card" style="margin-bottom:14px">
+            <table class="slide-table">
+                <thead>
+                    <tr><th>Aspek</th><th>Brute Force</th><th>Genetic Algorithm</th><th style="color:#818cf8">Constraint Programming ✅</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Cara Kerja</strong></td><td>Coba semua kombinasi</td><td>Evolusi populasi solusi</td><td style="color:var(--text)"><strong>Backtracking + FC + MRV</strong></td></tr>
+                    <tr><td><strong>Completeness</strong></td><td>Ya (tapi lambat)</td><td>Tidak (heuristic)</td><td><span class="badge badge-green">Ya (dijamin)</span></td></tr>
+                    <tr><td><strong>Constraint Handling</strong></td><td>Cek setelah generate</td><td>Penalty function</td><td><span class="badge badge-green">Cek sebelum assign (FC)</span></td></tr>
+                    <tr><td><strong>Kecepatan</strong></td><td><span class="badge badge-red">Sangat lambat</span></td><td><span class="badge badge-yellow">Sedang (~detik)</span></td><td><span class="badge badge-green">0.14 detik</span></td></tr>
+                    <tr><td><strong>Optimal?</strong></td><td>Ya (jika selesai)</td><td>Near-optimal</td><td><span class="badge badge-green">Ya (memenuhi semua)</span></td></tr>
+                    <tr><td><strong>Fairness</strong></td><td>Tidak ada mekanisme</td><td>Bisa via fitness</td><td><span class="badge badge-green">LCV terintegrasi</span></td></tr>
+                    <tr><td><strong>Implementasi</strong></td><td>Mudah tapi tidak praktis</td><td>Kompleks (tuning banyak)</td><td><span class="badge badge-green">Sedang, transparan</span></td></tr>
+                    <tr><td><strong>Skalabilitas</strong></td><td>Tidak</td><td>Cukup baik</td><td>Baik (50+ satpam OK)</td></tr>
+                </tbody>
+            </table>
         </div>
-        <div class="card">
-            <div class="card-icon">⚖️</div>
-            <h4>Fairness 89.5%</h4>
-            <p class="card-desc">
-                Variasi kecil disebabkan perbedaan ketersediaan individu (5-7 hari) dan kesesuaian skill. LCV meminimalkan ketimpangan dengan memprioritaskan satpam yang paling sedikit shift-nya.
-            </p>
-        </div>
-        <div class="card">
-            <div class="card-icon">🚀</div>
-            <h4>0.14 Detik vs Manual</h4>
-            <p class="card-desc">
-                Penjadwalan manual memerlukan berjam-jam. Sistem ini 100.000× lebih cepat dan bisa digunakan untuk re-scheduling real-time saat ada perubahan mendadak.
-            </p>
-        </div>
-        <div class="card">
-            <div class="card-icon">🔬</div>
-            <h4>Skalabilitas</h4>
-            <p class="card-desc">
-                Arsitektur modular memungkinkan penambahan constraint baru tanpa mengubah struktur solver. Sistem bisa di-scale ke 50+ satpam dan 15+ area.
-            </p>
+        <div class="highlight-box">
+            <p>🏆 <strong>Mengapa CP dipilih?</strong> Completeness (solusi pasti ditemukan jika ada), constraint handling bawaan, kecepatan tinggi, dan fairness terintegrasi — cocok untuk masalah scheduling dengan banyak aturan keras.</p>
         </div>
     </div>
-    <div class="slide-number">12</div>
+    <div class="slide-number">Slide 9/10</div>
+    <div class="slide-label">Perbandingan Metode</div>
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 13: DASHBOARD -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s13">
-    <h2 class="slide-heading">📈 Dashboard Interaktif</h2>
-    <div class="grid-2">
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SLIDE 10: KESIMPULAN, KONTRIBUSI, RENCANA PENGEMBANGAN -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="slide" id="s10">
+    <h2 class="slide-heading">📝 Kesimpulan & Kontribusi</h2>
+    <div class="grid-2" style="margin-bottom:14px">
         <div class="card">
-            <h4>📊 Tab 1: Ringkasan</h4>
-            <p class="card-desc">KPI cards (coverage, fairness, violations), status 8 constraint, grafik distribusi shift per satpam, dan jam kerja per satpam.</p>
-        </div>
-        <div class="card">
-            <h4>📅 Tab 2: Jadwal Mingguan</h4>
-            <p class="card-desc">Tabel interaktif per shift (Pagi/Siang/Malam) yang menunjukkan penempatan satpam per area per hari.</p>
-        </div>
-        <div class="card">
-            <h4>👮 Tab 3: Statistik Satpam</h4>
-            <p class="card-desc">Doughnut chart distribusi tipe shift, bar chart perbandingan jam kerja, dan tabel detail per individu.</p>
-        </div>
-        <div class="card">
-            <h4>⚙️ Tab 4: Analisis CP</h4>
-            <p class="card-desc">Statistik solver (assignments, backtracks, checks), chart constraint checks & pruning, detail tabel 8 constraint.</p>
-        </div>
-    </div>
-    <div class="highlight-box" style="text-align:center">
-        <p>🌐 Dashboard: <strong>http://localhost:8000/dashboard/</strong><br>
-        <span style="font-size:13px;color:var(--text3)">Built with HTML, CSS, JavaScript & Chart.js — Dark mode premium</span></p>
-    </div>
-    <div class="slide-number">13</div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 14: TEKNOLOGI -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s14">
-    <h2 class="slide-heading">🛠️ Teknologi & Struktur Kode</h2>
-    <div class="grid-2">
-        <div class="card">
-            <h4>📁 Struktur Proyek</h4>
-            <div class="code-block" style="font-size:12px;">
-UTS/
-├── <span class="fn">main.py</span>           <span class="cm"># Orchestrator pipeline</span>
-├── <span class="fn">generate_data.py</span>  <span class="cm"># Data generator</span>
-├── <span class="fn">cp_solver.py</span>      <span class="cm"># CP Solver (inti AI)</span>
-├── <span class="fn">paper.html</span>        <span class="cm"># Paper IEEE format</span>
-├── <span class="fn">referensi.md</span>      <span class="cm"># Daftar 15 referensi</span>
-├── data/
-│   ├── officers.json
-│   ├── locations.json
-│   └── shift_config.json
-├── output/
-│   ├── optimal_schedule.json
-│   ├── officer_statistics.json
-│   └── dashboard_data.json
-└── dashboard/
-    ├── index.html
-    ├── style.css
-    └── app.js
-            </div>
-        </div>
-        <div>
-            <div class="card" style="margin-bottom:14px">
-                <h4>🔧 Tech Stack</h4>
-                <table class="slide-table">
-                    <tr><td><strong>Backend</strong></td><td>Python 3 (from scratch, no library)</td></tr>
-                    <tr><td><strong>Frontend</strong></td><td>HTML + CSS + JavaScript</td></tr>
-                    <tr><td><strong>Charts</strong></td><td>Chart.js 4.4</td></tr>
-                    <tr><td><strong>Data</strong></td><td>JSON (synthetic)</td></tr>
-                    <tr><td><strong>Total LOC</strong></td><td>850+ baris Python</td></tr>
-                </table>
-            </div>
-            <div class="card">
-                <h4>💡 Keputusan Desain</h4>
-                <p class="card-desc">
-                    • CP Solver dibangun <strong>from scratch</strong> tanpa library eksternal<br>
-                    • Semua mekanisme backtracking, FC, MRV diimplementasikan manual<br>
-                    • Membuktikan pemahaman mendalam tentang metode AI
-                </p>
-            </div>
-        </div>
-    </div>
-    <div class="slide-number">14</div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 15: KESIMPULAN -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s15">
-    <h2 class="slide-heading">📝 Kesimpulan</h2>
-    <div class="grid-2" style="margin-bottom:20px">
-        <div class="card" style="text-align:center">
             <div class="card-icon">✅</div>
-            <h4>Berhasil Dibangun</h4>
-            <p class="card-desc">Sistem penjadwalan satpam mall otomatis menggunakan Constraint Programming yang memenuhi semua 8 hard constraint.</p>
+            <h4>Kesimpulan</h4>
+            <p class="card-desc">
+                Sistem penjadwalan satpam mall otomatis berhasil dibangun menggunakan Constraint Programming. Hasil: <strong>coverage 100%</strong>, <strong>0 violations</strong>, <strong>fairness 89.5%</strong>, waktu <strong>0.14 detik</strong>, dan <strong>0 backtrack</strong>.
+            </p>
         </div>
-        <div class="card" style="text-align:center">
-            <div class="card-icon">🏆</div>
-            <h4>Hasil Optimal</h4>
-            <p class="card-desc">Coverage 100%, 0 violations, fairness 89.5%, waktu 0.14 detik, 0 backtrack.</p>
-        </div>
-    </div>
-    <div class="content-full" style="max-width:900px">
         <div class="card">
-            <h4>🔮 Pengembangan Selanjutnya</h4>
-            <ul class="slide-list">
-                <li><span class="li-icon">📌</span> Tambah <strong>soft constraint</strong> (preferensi satpam, rotasi area)</li>
-                <li><span class="li-icon">📌</span> Integrasi <strong>data insiden historis</strong> untuk penjadwalan berbasis risiko</li>
-                <li><span class="li-icon">📌</span> Penggunaan <strong>optimasi lanjutan</strong> (meta-heuristic, hybrid)</li>
-                <li><span class="li-icon">📌</span> <strong>Antarmuka manajemen</strong> untuk kepala keamanan</li>
-            </ul>
+            <div class="card-icon">🌟</div>
+            <h4>Kontribusi</h4>
+            <p class="card-desc">
+                • CP solver <strong>from scratch</strong> (transparan, tanpa library)<br>
+                • <strong>8 hard constraint</strong> spesifik keamanan mall<br>
+                • <strong>Fairness metric</strong> terintegrasi via LCV<br>
+                • Dashboard interaktif <strong>4 tab</strong><br>
+                • Paper IEEE + 15 referensi
+            </p>
         </div>
     </div>
-    <div class="slide-number">15</div>
-</div>
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!-- SLIDE 16: TERIMA KASIH -->
-<!-- ══════════════════════════════════════════════════════════ -->
-<div class="slide" id="s16">
-    <div class="emoji-big">🙏</div>
-    <h1 class="slide-title">Terima Kasih</h1>
-    <p class="slide-subtitle">Sesi Tanya Jawab</p>
-    <div style="margin-top:40px;color:var(--text3);font-size:14px;text-align:center;line-height:2">
-        📂 Kode: <strong>github.com</strong> (or local project)<br>
-        📈 Dashboard: <strong>http://localhost:8000/dashboard/</strong><br>
-        📄 Paper: <strong>paper.html</strong> (IEEE format)
+    <div class="card" style="max-width:1100px;width:100%">
+        <h4>🔮 Rencana Pengembangan</h4>
+        <div class="grid-2" style="gap:12px">
+            <div>
+                <ul class="slide-list">
+                    <li>📌 Tambah <strong>soft constraint</strong> (preferensi satpam, rotasi area)</li>
+                    <li>📌 Integrasi <strong>data insiden historis</strong> untuk penjadwalan berbasis risiko</li>
+                </ul>
+            </div>
+            <div>
+                <ul class="slide-list">
+                    <li>📌 <strong>Hybrid CP + metaheuristic</strong> untuk skala lebih besar</li>
+                    <li>📌 <strong>Web app</strong> dengan antarmuka manajemen untuk kepala keamanan</li>
+                </ul>
+            </div>
+        </div>
     </div>
-    <div class="slide-number">16</div>
+    <div style="margin-top:20px;text-align:center">
+        <div class="emoji-big">🙏</div>
+        <p style="font-size:20px;font-weight:700;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Terima Kasih — Sesi Tanya Jawab</p>
+    </div>
+    <div class="slide-number">Slide 10/10</div>
+    <div class="slide-label">Kesimpulan</div>
 </div>
 
 </div><!-- end deck -->
 
-<!-- ─── NAVIGATION BAR ─── -->
+<!-- NAV BAR -->
 <div class="nav-bar">
     <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">← Sebelumnya</button>
-    <span class="slide-counter" id="slideCounter">1 / 16</span>
+    <span class="slide-counter" id="slideCounter">Slide 1 / 10</span>
     <button class="nav-btn" id="nextBtn" onclick="changeSlide(1)">Selanjutnya →</button>
 </div>
-
-<div class="key-hint">Gunakan <kbd>←</kbd> <kbd>→</kbd> atau klik tombol navigasi</div>
+<div class="key-hint">Tekan <kbd>←</kbd> <kbd>→</kbd> untuk navigasi</div>
 
 <script>
 let current = 0;
@@ -1023,27 +668,19 @@ const total = slides.length;
 function showSlide(n) {
     slides.forEach(s => s.classList.remove('active'));
     slides[n].classList.add('active');
-    document.getElementById('slideCounter').textContent = `${n + 1} / ${total}`;
+    document.getElementById('slideCounter').textContent = `Slide ${n + 1} / ${total}`;
     document.getElementById('prevBtn').disabled = n === 0;
     document.getElementById('nextBtn').disabled = n === total - 1;
     document.getElementById('progressBar').style.width = `${((n + 1) / total) * 100}%`;
 }
-
 function changeSlide(dir) {
     const next = current + dir;
-    if (next >= 0 && next < total) {
-        current = next;
-        showSlide(current);
-    }
+    if (next >= 0 && next < total) { current = next; showSlide(current); }
 }
-
 document.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); changeSlide(1); }
     if (e.key === 'ArrowLeft') { e.preventDefault(); changeSlide(-1); }
-    if (e.key === 'Home') { current = 0; showSlide(0); }
-    if (e.key === 'End') { current = total - 1; showSlide(current); }
 });
-
 showSlide(0);
 </script>
 

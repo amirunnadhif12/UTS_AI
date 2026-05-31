@@ -1,15 +1,13 @@
 """
 =============================================================
   MAIN PIPELINE - Orchestrator
-  Sistem Penjadwalan Petugas Keamanan Otomatis
+  Sistem Penjadwalan Satpam Mall Otomatis
 =============================================================
 Pipeline utama yang menjalankan semua komponen:
-  1. Generate/Load Data
-  2. Train Random Forest → Risk Predictions
-  3. Initialize Constraint Engine
-  4. Run Genetic Algorithm → Optimal Schedule
-  5. Export results untuk Dashboard
-  6. Generate laporan & statistik
+  1. Generate Data Satpam & Area Mall
+  2. Jalankan Constraint Programming Solver
+  3. Validasi jadwal terhadap 8 constraint
+  4. Export hasil untuk Dashboard
 =============================================================
 """
 
@@ -18,28 +16,25 @@ import sys
 import json
 import time
 
-# Fix encoding untuk Windows console
 sys.stdout.reconfigure(encoding='utf-8')
 
-# Import semua modul
+# Import modul
 from generate_data import main as generate_data
-from ml_model import RiskPredictor
-from constraints import ConstraintEngine
-from genetic_algorithm import GeneticAlgorithm
+from cp_solver import CPSolver
 
 
 def print_banner():
     """Print banner aplikasi."""
     print()
-    print("╔══════════════════════════════════════════════════════════╗")
+    print("=" * 60)
     print("║                                                        ║")
-    print("║   SISTEM PENJADWALAN PETUGAS KEAMANAN OTOMATIS         ║")
-    print("║   Security Scheduling System                           ║")
+    print("║   SISTEM PENJADWALAN SATPAM MALL OTOMATIS              ║")
+    print("║   Mall Security Scheduling System                      ║")
     print("║                                                        ║")
-    print("║   Metode: Constraint Programming + Genetic Algorithm   ║")
-    print("║           + Random Forest Classifier                   ║")
+    print("║   Metode: Constraint Programming                       ║")
+    print("║   (Backtracking + Forward Checking + MRV)              ║")
     print("║                                                        ║")
-    print("╚══════════════════════════════════════════════════════════╝")
+    print("=" * 60)
     print()
 
 
@@ -49,152 +44,112 @@ def main():
     print_banner()
     
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    data_dir = os.path.join(base_dir, "data")
-    model_dir = os.path.join(base_dir, "model")
     output_dir = os.path.join(base_dir, "output")
+    os.makedirs(output_dir, exist_ok=True)
     
     # ═══════════════════════════════════════════════════════════
     # TAHAP 1: GENERATE DATA
     # ═══════════════════════════════════════════════════════════
     print("=" * 60)
-    print("  TAHAP 1: GENERATE DATA SINTETIS")
+    print("  TAHAP 1: GENERATE DATA MALL")
     print("=" * 60)
     print()
     
-    officers, locations, shift_config, incidents = generate_data()
+    officers, locations, shift_config = generate_data()
     
     print()
     
     # ═══════════════════════════════════════════════════════════
-    # TAHAP 2: MACHINE LEARNING - RANDOM FOREST
+    # TAHAP 2: CONSTRAINT PROGRAMMING SOLVER
     # ═══════════════════════════════════════════════════════════
     print("=" * 60)
-    print("  TAHAP 2: TRAINING RANDOM FOREST CLASSIFIER")
+    print("  TAHAP 2: CONSTRAINT PROGRAMMING SOLVER")
     print("=" * 60)
-    print()
     
-    predictor = RiskPredictor()
+    solver = CPSolver(officers, locations, shift_config)
     
-    # Load dan prepare data
-    print("[ML-1] Loading dan preparing data...")
-    X, y, df = predictor.load_and_prepare_data(
-        os.path.join(data_dir, "historical_incidents.csv"),
-        os.path.join(data_dir, "locations.json")
-    )
+    print("\n  8 Constraint yang diterapkan:")
+    print("    C1. Max Hours      - Maks 48 jam/minggu")
+    print("    C2. Rest Period    - Min 8 jam antar shift")
+    print("    C3. Consecutive    - Maks 5 hari berturut")
+    print("    C4. Day Off        - Min 1 hari libur/minggu")
+    print("    C5. Min Officers   - Setiap pos terisi minimum")
+    print("    C6. Skill Match    - Keahlian sesuai pos")
+    print("    C7. Availability   - Hari tersedia")
+    print("    C8. No Double      - Tidak rangkap pos")
     
-    # Training
-    print("\n[ML-2] Training model...")
-    evaluation = predictor.train(X, y)
-    
-    # Generate risk predictions
-    print("\n[ML-3] Generating risk predictions...")
-    risk_predictions = predictor.predict_risk_for_schedule(locations, shift_config)
-    
-    # Simpan
-    print("\n[ML-4] Saving model dan predictions...")
-    predictor.save_model(model_dir)
-    predictor.save_predictions(risk_predictions, data_dir)
-    predictor.save_evaluation(output_dir)
-    
-    print(f"\n  ✅ ML Model selesai! Accuracy: {evaluation['accuracy']*100:.1f}%")
-    print()
-    
-    # ═══════════════════════════════════════════════════════════
-    # TAHAP 3: CONSTRAINT ENGINE SETUP
-    # ═══════════════════════════════════════════════════════════
-    print("=" * 60)
-    print("  TAHAP 3: SETUP CONSTRAINT ENGINE")
-    print("=" * 60)
-    print()
-    
-    constraint_engine = ConstraintEngine(officers, locations, shift_config)
-    
-    print("  8 Hard Constraints aktif:")
-    print("    1. ✓ Max Hours (48 jam/minggu)")
-    print("    2. ✓ Rest Period (8 jam antar shift)")
-    print("    3. ✓ Consecutive Days (maks 5 hari)")
-    print("    4. ✓ Day Off (min 1 hari libur)")
-    print("    5. ✓ Min Officers (sesuai pos)")
-    print("    6. ✓ Skill Match (keahlian sesuai)")
-    print("    7. ✓ Availability (hari tersedia)")
-    print("    8. ✓ No Double Shift (tidak rangkap)")
-    print()
-    
-    # ═══════════════════════════════════════════════════════════
-    # TAHAP 4: GENETIC ALGORITHM OPTIMIZATION
-    # ═══════════════════════════════════════════════════════════
-    print("=" * 60)
-    print("  TAHAP 4: OPTIMASI DENGAN ALGORITMA GENETIKA")
-    print("=" * 60)
-    print()
-    
-    ga = GeneticAlgorithm(
-        officers=officers,
-        locations=locations,
-        shift_config=shift_config,
-        risk_predictions=risk_predictions,
-        constraint_engine=constraint_engine,
-        params={
-            'population_size': 80,
-            'generations': 150,
-            'crossover_rate': 0.8,
-            'mutation_rate': 0.15,
-            'tournament_size': 5,
-            'elitism_rate': 0.05
-        }
-    )
-    
-    best_schedule, best_fitness, convergence = ga.run()
+    schedule, solver_stats, constraint_log = solver.solve()
     
     print()
     
     # ═══════════════════════════════════════════════════════════
-    # TAHAP 5: VALIDASI FINAL
+    # TAHAP 3: VALIDASI
     # ═══════════════════════════════════════════════════════════
     print("=" * 60)
-    print("  TAHAP 5: VALIDASI FINAL")
+    print("  TAHAP 3: VALIDASI JADWAL")
     print("=" * 60)
     print()
     
-    summary = constraint_engine.get_constraint_summary(best_schedule)
+    validation = solver.validate(schedule)
     
-    print(f"  Jadwal Valid: {'✅ YA' if summary['is_valid'] else '⚠️ TIDAK'}")
-    print(f"  Total Pelanggaran: {summary['total_violations']}")
+    print(f"  Jadwal Valid: {'✅ YA' if validation['is_valid'] else '⚠️ TIDAK'}")
+    print(f"  Total Pelanggaran: {validation['total_violations']}")
     print()
-    print("  Status Constraint:")
-    for key, info in summary['constraints'].items():
+    print("  Status setiap Constraint:")
+    for key, info in validation['constraints'].items():
         print(f"    {info['status']} {info['name']} ({info['violations']} pelanggaran)")
     
+    # Hitung skor
+    fairness = solver.get_fairness_score(schedule)
+    coverage = solver.get_coverage_score(schedule)
+    
+    print()
+    print(f"  📊 Skor Kualitas Jadwal:")
+    print(f"     Fairness (Keadilan)  : {fairness*100:.1f}%")
+    print(f"     Coverage (Cakupan)   : {coverage*100:.1f}%")
+    
     print()
     
     # ═══════════════════════════════════════════════════════════
-    # TAHAP 6: EXPORT RESULTS
+    # TAHAP 4: EXPORT RESULTS
     # ═══════════════════════════════════════════════════════════
     print("=" * 60)
-    print("  TAHAP 6: EXPORT RESULTS")
+    print("  TAHAP 4: EXPORT RESULTS")
     print("=" * 60)
     print()
     
-    ga.save_results(best_schedule, output_dir)
+    # Simpan jadwal
+    schedule_path = os.path.join(output_dir, "optimal_schedule.json")
+    with open(schedule_path, 'w', encoding='utf-8') as f:
+        json.dump(schedule, f, indent=2, ensure_ascii=False)
+    print(f"  ✓ Jadwal disimpan: {schedule_path}")
     
-    # Simpan summary lengkap untuk dashboard
+    # Simpan statistik satpam
+    officer_stats = solver.get_officer_statistics(schedule)
+    stats_path = os.path.join(output_dir, "officer_statistics.json")
+    with open(stats_path, 'w', encoding='utf-8') as f:
+        json.dump(officer_stats, f, indent=2, ensure_ascii=False)
+    print(f"  ✓ Statistik satpam: {stats_path}")
+    
+    # Simpan dashboard data (semua data untuk visualisasi)
     dashboard_data = {
-        'schedule': best_schedule,
+        'schedule': schedule,
         'officers': officers,
         'locations': locations,
         'shift_config': shift_config,
-        'risk_predictions': risk_predictions,
-        'ga_convergence': convergence,
-        'officer_statistics': ga.get_officer_statistics(best_schedule),
-        'ml_evaluation': evaluation,
-        'constraint_summary': summary,
-        'fitness': {
-            'best_fitness': round(best_fitness, 4),
-            'breakdown': convergence[-1]['best_breakdown'] if convergence else {}
+        'officer_statistics': officer_stats,
+        'validation': validation,
+        'solver_stats': solver_stats,
+        'constraint_log': constraint_log,
+        'scores': {
+            'fairness': fairness,
+            'coverage': coverage,
+            'violations': validation['total_violations']
         },
         'metadata': {
             'generated_at': time.strftime('%Y-%m-%d %H:%M:%S'),
-            'ga_params': ga.params,
+            'method': 'Constraint Programming',
+            'solver': 'Backtracking + Forward Checking + MRV',
             'num_officers': len(officers),
             'num_locations': len(locations),
             'num_shifts': len(shift_config['shifts']),
@@ -205,7 +160,7 @@ def main():
     dashboard_path = os.path.join(output_dir, "dashboard_data.json")
     with open(dashboard_path, 'w', encoding='utf-8') as f:
         json.dump(dashboard_data, f, indent=2, ensure_ascii=False)
-    print(f"  ✓ Dashboard data disimpan: {dashboard_path}")
+    print(f"  ✓ Dashboard data: {dashboard_path}")
     
     # ═══════════════════════════════════════════════════════════
     # SELESAI
@@ -213,23 +168,24 @@ def main():
     elapsed = time.time() - start_time
     
     elapsed_str = f"{elapsed:.1f} detik"
-    fitness_str = f"{best_fitness:.4f}"
-    accuracy_val = evaluation['accuracy'] * 100
-    accuracy_str = f"{accuracy_val:.1f}%"
-    violations_str = str(summary['total_violations'])
+    fairness_str = f"{fairness*100:.1f}%"
+    coverage_str = f"{coverage*100:.1f}%"
+    violations_str = str(validation['total_violations'])
     
     print()
-    print("╔══════════════════════════════════════════════════════════╗")
-    print("║                   PIPELINE SELESAI!                     ║")
-    print("╠══════════════════════════════════════════════════════════╣")
-    print(f"║  Waktu Eksekusi : {elapsed_str:<38s}║")
-    print(f"║  Fitness Terbaik: {fitness_str:<38s}║")
-    print(f"║  ML Accuracy    : {accuracy_str:<38s}║")
-    print(f"║  Violations     : {violations_str:<38s}║")
-    print("║                                                        ║")
-    print("║  📁 Output: ./output/                                  ║")
-    print("║  🖥️  Dashboard: ./dashboard/index.html                  ║")
-    print("╚══════════════════════════════════════════════════════════╝")
+    print("=" * 60)
+    print("║                  PIPELINE SELESAI!                      ║")
+    print("=" * 60)
+    print(f"  Waktu Eksekusi  : {elapsed_str}")
+    print(f"  Metode          : Constraint Programming")
+    print(f"  Fairness        : {fairness_str}")
+    print(f"  Coverage        : {coverage_str}")
+    print(f"  Violations      : {violations_str}")
+    print(f"  Jadwal Valid    : {'✅ YA' if validation['is_valid'] else '⚠️ TIDAK'}")
+    print()
+    print(f"  Output: ./output/")
+    print(f"  Dashboard: ./dashboard/index.html")
+    print("=" * 60)
     print()
     
     return dashboard_data

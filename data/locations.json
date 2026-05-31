@@ -1,85 +1,94 @@
 [
   {
-    "name": "Gerbang Utama",
-    "type": "gate",
-    "min_officers": 2,
+    "name": "Pintu Masuk Utama & Lobby",
+    "type": "entrance",
+    "min_officers": 1,
     "required_skills": [
       "patrol",
-      "crowd_control"
+      "customer_service"
     ],
     "base_risk_level": "high",
-    "id": "LOC-001"
+    "description": "Area utama keluar-masuk pengunjung, crowd control",
+    "id": "AREA-001"
   },
   {
-    "name": "Gedung A - Kantor Pusat",
-    "type": "building",
+    "name": "Area Parkir Basement",
+    "type": "parking",
+    "min_officers": 1,
+    "required_skills": [
+      "patrol"
+    ],
+    "base_risk_level": "medium",
+    "description": "Parkir kendaraan 3 lantai basement",
+    "id": "AREA-002"
+  },
+  {
+    "name": "Food Court Lt. 3",
+    "type": "food_court",
+    "min_officers": 1,
+    "required_skills": [
+      "patrol",
+      "customer_service"
+    ],
+    "base_risk_level": "medium",
+    "description": "Area makan dengan 30+ tenant",
+    "id": "AREA-003"
+  },
+  {
+    "name": "Zona Elektronik & Gadget",
+    "type": "retail_high",
     "min_officers": 1,
     "required_skills": [
       "surveillance"
     ],
-    "base_risk_level": "medium",
-    "id": "LOC-002"
+    "base_risk_level": "high",
+    "description": "Toko elektronik bernilai tinggi",
+    "id": "AREA-004"
   },
   {
-    "name": "Parkiran Utara",
-    "type": "parking",
+    "name": "Zona Perhiasan & Luxury",
+    "type": "retail_high",
     "min_officers": 1,
+    "required_skills": [
+      "surveillance"
+    ],
+    "base_risk_level": "high",
+    "description": "Toko perhiasan dan brand luxury",
+    "id": "AREA-005"
+  },
+  {
+    "name": "Loading Dock & Gudang",
+    "type": "service",
+    "min_officers": 0,
     "required_skills": [
       "patrol"
     ],
     "base_risk_level": "medium",
-    "id": "LOC-003"
+    "description": "Area bongkar muat barang tenant",
+    "id": "AREA-006"
   },
   {
-    "name": "Gudang Logistik",
-    "type": "warehouse",
+    "name": "Area ATM & Money Changer",
+    "type": "finance",
     "min_officers": 1,
     "required_skills": [
       "surveillance",
       "emergency_response"
     ],
     "base_risk_level": "high",
-    "id": "LOC-004"
+    "description": "Deretan ATM dan penukaran uang",
+    "id": "AREA-007"
   },
   {
-    "name": "Area Perimeter Selatan",
-    "type": "perimeter",
-    "min_officers": 1,
+    "name": "Pintu Darurat & Tangga",
+    "type": "emergency",
+    "min_officers": 0,
     "required_skills": [
-      "patrol"
-    ],
-    "base_risk_level": "medium",
-    "id": "LOC-005"
-  },
-  {
-    "name": "Gedung B - Laboratorium",
-    "type": "building",
-    "min_officers": 1,
-    "required_skills": [
-      "surveillance",
+      "patrol",
       "emergency_response"
     ],
-    "base_risk_level": "high",
-    "id": "LOC-006"
-  },
-  {
-    "name": "Gerbang Belakang",
-    "type": "gate",
-    "min_officers": 1,
-    "required_skills": [
-      "patrol"
-    ],
     "base_risk_level": "low",
-    "id": "LOC-007"
-  },
-  {
-    "name": "Parkiran Selatan",
-    "type": "parking",
-    "min_officers": 1,
-    "required_skills": [
-      "patrol"
-    ],
-    "base_risk_level": "low",
-    "id": "LOC-008"
+    "description": "Akses darurat dan jalur evakuasi",
+    "id": "AREA-008"
   }
 ]

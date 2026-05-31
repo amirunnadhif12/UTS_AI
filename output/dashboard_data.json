@@ -2,695 +2,490 @@
   "schedule": {
     "Senin": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-008",
-          "OFC-003"
+        "AREA-001": [
+          "SEC-001"
         ],
-        "LOC-002": [
-          "OFC-012",
-          "OFC-013"
+        "AREA-002": [
+          "SEC-004"
         ],
-        "LOC-004": [
-          "OFC-001",
-          "OFC-004"
+        "AREA-003": [
+          "SEC-002"
         ],
-        "LOC-006": [
-          "OFC-005",
-          "OFC-009"
+        "AREA-004": [
+          "SEC-003"
         ],
-        "LOC-003": [
-          "OFC-006"
+        "AREA-005": [
+          "SEC-007"
         ],
-        "LOC-005": [
-          "OFC-002"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-005"
         ],
-        "LOC-007": [
-          "OFC-014"
-        ],
-        "LOC-008": [
-          "OFC-011"
-        ]
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-010",
-          "OFC-007"
+        "AREA-001": [
+          "SEC-009"
         ],
-        "LOC-002": [
-          "OFC-012",
-          "OFC-001"
+        "AREA-002": [
+          "SEC-010"
         ],
-        "LOC-004": [
-          "OFC-004",
-          "OFC-005"
+        "AREA-003": [
+          "SEC-011"
         ],
-        "LOC-006": [
-          "OFC-008",
-          "OFC-009"
+        "AREA-004": [
+          "SEC-012"
         ],
-        "LOC-003": [
-          "OFC-002"
+        "AREA-005": [
+          "SEC-015"
         ],
-        "LOC-005": [
-          "OFC-003"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-013"
         ],
-        "LOC-007": [
-          "OFC-011"
-        ],
-        "LOC-008": [
-          "OFC-013"
-        ]
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-007",
-          "OFC-012"
+        "AREA-001": [
+          "SEC-014"
         ],
-        "LOC-002": [
-          "OFC-014",
-          "OFC-015"
+        "AREA-002": [
+          "SEC-016"
         ],
-        "LOC-004": [
-          "OFC-002",
-          "OFC-004"
+        "AREA-003": [
+          "SEC-017"
         ],
-        "LOC-006": [
-          "OFC-005",
-          "OFC-006"
+        "AREA-004": [
+          "SEC-018"
         ],
-        "LOC-003": [
-          "OFC-001"
+        "AREA-005": [
+          "SEC-019"
         ],
-        "LOC-005": [
-          "OFC-003"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-022"
         ],
-        "LOC-007": [
-          "OFC-013"
-        ],
-        "LOC-008": [
-          "OFC-009"
-        ]
+        "AREA-008": []
       }
     },
     "Selasa": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-008",
-          "OFC-011"
+        "AREA-001": [
+          "SEC-006"
         ],
-        "LOC-002": [
-          "OFC-010",
-          "OFC-012"
+        "AREA-002": [
+          "SEC-008"
         ],
-        "LOC-004": [
-          "OFC-006",
-          "OFC-002"
+        "AREA-003": [
+          "SEC-020"
         ],
-        "LOC-006": [
-          "OFC-001",
-          "OFC-013"
+        "AREA-004": [
+          "SEC-021"
         ],
-        "LOC-003": [
-          "OFC-014"
+        "AREA-005": [
+          "SEC-023"
         ],
-        "LOC-005": [
-          "OFC-004"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-025"
         ],
-        "LOC-007": [
-          "OFC-005"
-        ],
-        "LOC-008": [
-          "OFC-009"
-        ]
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-006",
-          "OFC-003"
+        "AREA-001": [
+          "SEC-024"
         ],
-        "LOC-002": [
-          "OFC-004",
-          "OFC-011"
+        "AREA-002": [
+          "SEC-001"
         ],
-        "LOC-004": [
-          "OFC-007",
-          "OFC-013"
+        "AREA-003": [
+          "SEC-002"
         ],
-        "LOC-006": [
-          "OFC-015",
-          "OFC-001"
+        "AREA-004": [
+          "SEC-003"
         ],
-        "LOC-003": [
-          "OFC-012"
+        "AREA-005": [
+          "SEC-004"
         ],
-        "LOC-005": [
-          "OFC-014"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-005"
         ],
-        "LOC-007": [
-          "OFC-002"
-        ],
-        "LOC-008": [
-          "OFC-005"
-        ]
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-007",
-          "OFC-003"
+        "AREA-001": [
+          "SEC-007"
         ],
-        "LOC-002": [
-          "OFC-004",
-          "OFC-006"
+        "AREA-002": [
+          "SEC-009"
         ],
-        "LOC-004": [
-          "OFC-009",
-          "OFC-011"
+        "AREA-003": [
+          "SEC-010"
         ],
-        "LOC-006": [
-          "OFC-012",
-          "OFC-013"
+        "AREA-004": [
+          "SEC-011"
         ],
-        "LOC-003": [
-          "OFC-008"
+        "AREA-005": [
+          "SEC-012"
         ],
-        "LOC-005": [
-          "OFC-010"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-013"
         ],
-        "LOC-007": [
-          "OFC-014"
-        ],
-        "LOC-008": [
-          "OFC-015"
-        ]
+        "AREA-008": []
       }
     },
     "Rabu": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-009",
-          "OFC-006"
+        "AREA-001": [
+          "SEC-006"
         ],
-        "LOC-002": [
-          "OFC-002",
-          "OFC-003"
+        "AREA-002": [
+          "SEC-008"
         ],
-        "LOC-004": [
-          "OFC-005",
-          "OFC-015"
+        "AREA-003": [
+          "SEC-014"
         ],
-        "LOC-006": [
-          "OFC-004",
-          "OFC-007"
+        "AREA-004": [
+          "SEC-015"
         ],
-        "LOC-003": [
-          "OFC-001"
+        "AREA-005": [
+          "SEC-016"
         ],
-        "LOC-005": [
-          "OFC-008"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-017"
         ],
-        "LOC-007": [
-          "OFC-011"
-        ],
-        "LOC-008": [
-          "OFC-014"
-        ]
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-010",
-          "OFC-002"
+        "AREA-001": [
+          "SEC-019"
         ],
-        "LOC-002": [
-          "OFC-003",
-          "OFC-004"
+        "AREA-002": [
+          "SEC-022"
         ],
-        "LOC-004": [
-          "OFC-006",
-          "OFC-007"
+        "AREA-003": [
+          "SEC-024"
         ],
-        "LOC-006": [
-          "OFC-009",
-          "OFC-011"
+        "AREA-004": [
+          "SEC-021"
         ],
-        "LOC-003": [
-          "OFC-005"
+        "AREA-005": [
+          "SEC-025"
         ],
-        "LOC-005": [
-          "OFC-008"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-001"
         ],
-        "LOC-007": [
-          "OFC-014"
-        ],
-        "LOC-008": [
-          "OFC-015"
-        ]
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-002",
-          "OFC-010"
+        "AREA-001": [
+          "SEC-002"
         ],
-        "LOC-002": [
-          "OFC-001",
-          "OFC-003"
+        "AREA-002": [
+          "SEC-004"
         ],
-        "LOC-004": [
-          "OFC-005",
-          "OFC-006"
+        "AREA-003": [
+          "SEC-005"
         ],
-        "LOC-006": [
-          "OFC-007",
-          "OFC-009"
+        "AREA-004": [
+          "SEC-003"
         ],
-        "LOC-003": [
-          "OFC-004"
+        "AREA-005": [
+          "SEC-007"
         ],
-        "LOC-005": [
-          "OFC-008"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-009"
         ],
-        "LOC-007": [
-          "OFC-011"
-        ],
-        "LOC-008": [
-          "OFC-014"
-        ]
+        "AREA-008": []
       }
     },
     "Kamis": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-001"
+        "AREA-001": [
+          "SEC-020"
         ],
-        "LOC-002": [
-          "OFC-011",
-          "OFC-008"
+        "AREA-002": [
+          "SEC-023"
         ],
-        "LOC-004": [
-          "OFC-002",
-          "OFC-009"
+        "AREA-003": [
+          "SEC-006"
         ],
-        "LOC-006": [
-          "OFC-007",
-          "OFC-005"
+        "AREA-004": [
+          "SEC-008"
         ],
-        "LOC-003": [
-          "OFC-010"
+        "AREA-005": [
+          "SEC-010"
         ],
-        "LOC-005": [
-          "OFC-004"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-011"
         ],
-        "LOC-007": [
-          "OFC-015"
-        ],
-        "LOC-008": []
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-002"
+        "AREA-001": [
+          "SEC-012"
         ],
-        "LOC-002": [
-          "OFC-015",
-          "OFC-001"
+        "AREA-002": [
+          "SEC-013"
         ],
-        "LOC-004": [
-          "OFC-007",
-          "OFC-005"
+        "AREA-003": [
+          "SEC-014"
         ],
-        "LOC-006": [
-          "OFC-009",
-          "OFC-011"
+        "AREA-004": [
+          "SEC-016"
         ],
-        "LOC-003": [
-          "OFC-004"
+        "AREA-005": [
+          "SEC-017"
         ],
-        "LOC-005": [
-          "OFC-008"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-019"
         ],
-        "LOC-007": [
-          "OFC-010"
-        ],
-        "LOC-008": []
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-015"
+        "AREA-001": [
+          "SEC-024"
         ],
-        "LOC-002": [
-          "OFC-002",
-          "OFC-001"
+        "AREA-002": [
+          "SEC-004"
         ],
-        "LOC-004": [
-          "OFC-007",
-          "OFC-005"
+        "AREA-003": [
+          "SEC-025"
         ],
-        "LOC-006": [
-          "OFC-009",
-          "OFC-011"
+        "AREA-004": [
+          "SEC-021"
         ],
-        "LOC-003": [
-          "OFC-004"
+        "AREA-005": [
+          "SEC-002"
         ],
-        "LOC-005": [
-          "OFC-008"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-003"
         ],
-        "LOC-007": [
-          "OFC-010"
-        ],
-        "LOC-008": []
+        "AREA-008": []
       }
     },
     "Jumat": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-012",
-          "OFC-006"
+        "AREA-001": [
+          "SEC-018"
         ],
-        "LOC-002": [
-          "OFC-014",
-          "OFC-003"
+        "AREA-002": [
+          "SEC-020"
         ],
-        "LOC-004": [
-          "OFC-002",
-          "OFC-001"
+        "AREA-003": [
+          "SEC-015"
         ],
-        "LOC-006": [
-          "OFC-011",
-          "OFC-008"
+        "AREA-004": [
+          "SEC-022"
         ],
-        "LOC-003": [
-          "OFC-005"
+        "AREA-005": [
+          "SEC-023"
         ],
-        "LOC-005": [
-          "OFC-009"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-001"
         ],
-        "LOC-007": [
-          "OFC-015"
-        ],
-        "LOC-008": [
-          "OFC-010"
-        ]
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-007",
-          "OFC-012"
+        "AREA-001": [
+          "SEC-005"
         ],
-        "LOC-002": [
-          "OFC-003",
-          "OFC-006"
+        "AREA-002": [
+          "SEC-006"
         ],
-        "LOC-004": [
-          "OFC-002",
-          "OFC-015"
+        "AREA-003": [
+          "SEC-007"
         ],
-        "LOC-006": [
-          "OFC-001",
-          "OFC-005"
+        "AREA-004": [
+          "SEC-008"
         ],
-        "LOC-003": [
-          "OFC-014"
+        "AREA-005": [
+          "SEC-010"
         ],
-        "LOC-005": [
-          "OFC-010"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-011"
         ],
-        "LOC-007": [
-          "OFC-008"
-        ],
-        "LOC-008": [
-          "OFC-009"
-        ]
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-012",
-          "OFC-003"
+        "AREA-001": [
+          "SEC-012"
         ],
-        "LOC-002": [
-          "OFC-006",
-          "OFC-014"
+        "AREA-002": [
+          "SEC-013"
         ],
-        "LOC-004": [
-          "OFC-007",
-          "OFC-011"
+        "AREA-003": [
+          "SEC-014"
         ],
-        "LOC-006": [
-          "OFC-015",
-          "OFC-001"
+        "AREA-004": [
+          "SEC-016"
         ],
-        "LOC-003": [
-          "OFC-002"
+        "AREA-005": [
+          "SEC-017"
         ],
-        "LOC-005": [
-          "OFC-010"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-019"
         ],
-        "LOC-007": [
-          "OFC-005"
-        ],
-        "LOC-008": [
-          "OFC-008"
-        ]
+        "AREA-008": []
       }
     },
     "Sabtu": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-012"
+        "AREA-001": [
+          "SEC-018"
         ],
-        "LOC-002": [
-          "OFC-006",
-          "OFC-004"
+        "AREA-002": [
+          "SEC-009"
         ],
-        "LOC-004": [
-          "OFC-014",
-          "OFC-002"
+        "AREA-003": [
+          "SEC-020"
         ],
-        "LOC-006": [
-          "OFC-007",
-          "OFC-009"
+        "AREA-004": [
+          "SEC-021"
         ],
-        "LOC-003": [
-          "OFC-003"
+        "AREA-005": [
+          "SEC-022"
         ],
-        "LOC-005": [
-          "OFC-010"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-023"
         ],
-        "LOC-007": [
-          "OFC-011"
-        ],
-        "LOC-008": [
-          "OFC-015"
-        ]
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-012"
+        "AREA-001": [
+          "SEC-024"
         ],
-        "LOC-002": [
-          "OFC-003",
-          "OFC-004"
+        "AREA-002": [
+          "SEC-001"
         ],
-        "LOC-004": [
-          "OFC-014",
-          "OFC-001"
+        "AREA-003": [
+          "SEC-025"
         ],
-        "LOC-006": [
-          "OFC-002",
-          "OFC-005"
+        "AREA-004": [
+          "SEC-002"
         ],
-        "LOC-003": [
-          "OFC-006"
+        "AREA-005": [
+          "SEC-003"
         ],
-        "LOC-005": [
-          "OFC-010"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-004"
         ],
-        "LOC-007": [
-          "OFC-007"
-        ],
-        "LOC-008": [
-          "OFC-015"
-        ]
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-012"
+        "AREA-001": [
+          "SEC-005"
         ],
-        "LOC-002": [
-          "OFC-003",
-          "OFC-004"
+        "AREA-002": [
+          "SEC-006"
         ],
-        "LOC-004": [
-          "OFC-014",
-          "OFC-009"
+        "AREA-003": [
+          "SEC-007"
         ],
-        "LOC-006": [
-          "OFC-011",
-          "OFC-015"
+        "AREA-004": [
+          "SEC-008"
         ],
-        "LOC-003": [
-          "OFC-006"
+        "AREA-005": [
+          "SEC-010"
         ],
-        "LOC-005": [
-          "OFC-010"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-011"
         ],
-        "LOC-007": [
-          "OFC-001"
-        ],
-        "LOC-008": [
-          "OFC-002"
-        ]
+        "AREA-008": []
       }
     },
     "Minggu": {
       "PAGI": {
-        "LOC-001": [
-          "OFC-013",
-          "OFC-012"
+        "AREA-001": [
+          "SEC-015"
         ],
-        "LOC-002": [
-          "OFC-006",
-          "OFC-014"
+        "AREA-002": [
+          "SEC-009"
         ],
-        "LOC-004": [
-          "OFC-005",
-          "OFC-007"
+        "AREA-003": [
+          "SEC-018"
         ],
-        "LOC-006": [
-          "OFC-009",
-          "OFC-011"
+        "AREA-004": [
+          "SEC-012"
         ],
-        "LOC-003": [
-          "OFC-003"
+        "AREA-005": [
+          "SEC-016"
         ],
-        "LOC-005": [
-          "OFC-008"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-013"
         ],
-        "LOC-007": [
-          "OFC-010"
-        ],
-        "LOC-008": [
-          "OFC-015"
-        ]
+        "AREA-008": []
       },
       "SIANG": {
-        "LOC-001": [
-          "OFC-012",
-          "OFC-010"
+        "AREA-001": [
+          "SEC-014"
         ],
-        "LOC-002": [
-          "OFC-006",
-          "OFC-014"
+        "AREA-002": [
+          "SEC-019"
         ],
-        "LOC-004": [
-          "OFC-001",
-          "OFC-009"
+        "AREA-003": [
+          "SEC-017"
         ],
-        "LOC-006": [
-          "OFC-007",
-          "OFC-008"
+        "AREA-004": [
+          "SEC-021"
         ],
-        "LOC-003": [
-          "OFC-003"
+        "AREA-005": [
+          "SEC-022"
         ],
-        "LOC-005": [
-          "OFC-015"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-020"
         ],
-        "LOC-007": [
-          "OFC-013"
-        ],
-        "LOC-008": [
-          "OFC-011"
-        ]
+        "AREA-008": []
       },
       "MALAM": {
-        "LOC-001": [
-          "OFC-012",
-          "OFC-010"
+        "AREA-001": [
+          "SEC-023"
         ],
-        "LOC-002": [
-          "OFC-006",
-          "OFC-014"
+        "AREA-002": [
+          "SEC-001"
         ],
-        "LOC-004": [
-          "OFC-015",
-          "OFC-001"
+        "AREA-003": [
+          "SEC-025"
         ],
-        "LOC-006": [
-          "OFC-007",
-          "OFC-008"
+        "AREA-004": [
+          "SEC-002"
         ],
-        "LOC-003": [
-          "OFC-003"
+        "AREA-005": [
+          "SEC-003"
         ],
-        "LOC-005": [
-          "OFC-005"
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-004"
         ],
-        "LOC-007": [
-          "OFC-009"
-        ],
-        "LOC-008": [
-          "OFC-013"
-        ]
+        "AREA-008": []
       }
     }
   },
   "officers": [
     {
-      "id": "OFC-001",
-      "name": "Dedi Prasetyo",
+      "id": "SEC-001",
+      "name": "Ahmad Prasetyo",
       "skills": [
-        "emergency_response",
         "patrol",
-        "crowd_control",
-        "surveillance"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Jumat",
-        "Sabtu",
-        "Minggu"
-      ],
-      "performance_score": 0.51,
-      "max_hours_per_week": 40,
-      "consecutive_days_limit": 5,
-      "experience_years": 9
-    },
-    {
-      "id": "OFC-002",
-      "name": "Umar Prasetyo",
-      "skills": [
+        "emergency_response",
         "surveillance",
-        "emergency_response",
-        "crowd_control",
-        "patrol"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Jumat",
-        "Sabtu"
-      ],
-      "performance_score": 0.67,
-      "max_hours_per_week": 40,
-      "consecutive_days_limit": 5,
-      "experience_years": 13
-    },
-    {
-      "id": "OFC-003",
-      "name": "Kurniawan Hidayat",
-      "skills": [
-        "crowd_control",
-        "patrol"
+        "customer_service"
       ],
       "availability": [
         "Senin",
@@ -700,146 +495,17 @@
         "Sabtu",
         "Minggu"
       ],
-      "performance_score": 0.77,
-      "max_hours_per_week": 44,
-      "consecutive_days_limit": 4,
-      "experience_years": 9
-    },
-    {
-      "id": "OFC-004",
-      "name": "Joko Maulana",
-      "skills": [
-        "surveillance",
-        "emergency_response",
-        "patrol"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Sabtu"
-      ],
-      "performance_score": 0.93,
-      "max_hours_per_week": 44,
-      "consecutive_days_limit": 5,
-      "experience_years": 8
-    },
-    {
-      "id": "OFC-005",
-      "name": "Lukman Santoso",
-      "skills": [
-        "emergency_response",
-        "patrol",
-        "surveillance"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Jumat",
-        "Sabtu",
-        "Minggu"
-      ],
-      "performance_score": 0.73,
-      "max_hours_per_week": 44,
-      "consecutive_days_limit": 5,
-      "experience_years": 11
-    },
-    {
-      "id": "OFC-006",
-      "name": "Kurniawan Wijaya",
-      "skills": [
-        "patrol",
-        "surveillance"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Jumat",
-        "Sabtu",
-        "Minggu"
-      ],
-      "performance_score": 0.7,
+      "performance_score": 0.61,
       "max_hours_per_week": 48,
       "consecutive_days_limit": 5,
-      "experience_years": 3
-    },
-    {
-      "id": "OFC-007",
-      "name": "Irfan Nugroho",
-      "skills": [
-        "emergency_response",
-        "crowd_control"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Jumat",
-        "Sabtu",
-        "Minggu"
-      ],
-      "performance_score": 0.55,
-      "max_hours_per_week": 40,
-      "consecutive_days_limit": 4,
-      "experience_years": 3
-    },
-    {
-      "id": "OFC-008",
-      "name": "Fajar Wibowo",
-      "skills": [
-        "patrol",
-        "surveillance",
-        "emergency_response",
-        "crowd_control"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Jumat",
-        "Sabtu",
-        "Minggu"
-      ],
-      "performance_score": 0.56,
-      "max_hours_per_week": 44,
-      "consecutive_days_limit": 5,
-      "experience_years": 8
-    },
-    {
-      "id": "OFC-009",
-      "name": "Ahmad Purnama",
-      "skills": [
-        "surveillance",
-        "emergency_response",
-        "patrol",
-        "crowd_control"
-      ],
-      "availability": [
-        "Senin",
-        "Selasa",
-        "Rabu",
-        "Kamis",
-        "Jumat",
-        "Sabtu",
-        "Minggu"
-      ],
-      "performance_score": 0.8,
-      "max_hours_per_week": 44,
-      "consecutive_days_limit": 4,
       "experience_years": 2
     },
     {
-      "id": "OFC-010",
-      "name": "Lukman Ramadhan",
+      "id": "SEC-002",
+      "name": "Budi Wijaya",
       "skills": [
-        "patrol",
-        "crowd_control"
+        "surveillance",
+        "customer_service"
       ],
       "availability": [
         "Senin",
@@ -850,18 +516,39 @@
         "Sabtu",
         "Minggu"
       ],
-      "performance_score": 0.83,
+      "performance_score": 0.92,
       "max_hours_per_week": 48,
       "consecutive_days_limit": 5,
-      "experience_years": 5
+      "experience_years": 1
     },
     {
-      "id": "OFC-011",
-      "name": "Rizky Maulana",
+      "id": "SEC-003",
+      "name": "Cahyo Saputra",
       "skills": [
-        "surveillance",
         "emergency_response",
-        "patrol"
+        "surveillance"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.64,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 6
+    },
+    {
+      "id": "SEC-004",
+      "name": "Dedi Hidayat",
+      "skills": [
+        "customer_service",
+        "patrol",
+        "surveillance",
+        "emergency_response"
       ],
       "availability": [
         "Senin",
@@ -873,78 +560,123 @@
         "Minggu"
       ],
       "performance_score": 0.62,
-      "max_hours_per_week": 40,
+      "max_hours_per_week": 48,
       "consecutive_days_limit": 5,
-      "experience_years": 1
+      "experience_years": 4
     },
     {
-      "id": "OFC-012",
-      "name": "Taufik Pratama",
+      "id": "SEC-005",
+      "name": "Eko Nugroho",
       "skills": [
-        "surveillance",
-        "patrol"
+        "patrol",
+        "emergency_response",
+        "customer_service"
       ],
       "availability": [
         "Senin",
         "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.87,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 12
+    },
+    {
+      "id": "SEC-006",
+      "name": "Fajar Santoso",
+      "skills": [
+        "patrol",
+        "customer_service",
+        "emergency_response",
+        "surveillance"
+      ],
+      "availability": [
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.94,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 1
+    },
+    {
+      "id": "SEC-007",
+      "name": "Gunawan Kurniawan",
+      "skills": [
+        "patrol",
+        "surveillance"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
         "Jumat",
         "Sabtu",
         "Minggu"
       ],
       "performance_score": 0.95,
-      "max_hours_per_week": 44,
-      "consecutive_days_limit": 4,
-      "experience_years": 9
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 11
     },
     {
-      "id": "OFC-013",
-      "name": "Haris Purnama",
+      "id": "SEC-008",
+      "name": "Haris Setiawan",
       "skills": [
-        "crowd_control",
-        "patrol",
+        "surveillance",
         "emergency_response",
-        "surveillance"
+        "patrol"
       ],
       "availability": [
-        "Senin",
         "Selasa",
+        "Rabu",
         "Kamis",
+        "Jumat",
         "Sabtu",
         "Minggu"
       ],
-      "performance_score": 0.55,
-      "max_hours_per_week": 44,
+      "performance_score": 0.96,
+      "max_hours_per_week": 48,
       "consecutive_days_limit": 5,
       "experience_years": 7
     },
     {
-      "id": "OFC-014",
-      "name": "Nando Susanto",
+      "id": "SEC-009",
+      "name": "Irfan Purnama",
       "skills": [
+        "surveillance",
         "patrol",
-        "emergency_response",
-        "crowd_control",
-        "surveillance"
+        "emergency_response"
       ],
       "availability": [
         "Senin",
         "Selasa",
         "Rabu",
-        "Jumat",
         "Sabtu",
         "Minggu"
       ],
-      "performance_score": 0.77,
-      "max_hours_per_week": 40,
+      "performance_score": 0.66,
+      "max_hours_per_week": 48,
       "consecutive_days_limit": 5,
-      "experience_years": 3
+      "experience_years": 11
     },
     {
-      "id": "OFC-015",
-      "name": "Irfan Susanto",
+      "id": "SEC-010",
+      "name": "Joko Ramadhan",
       "skills": [
         "patrol",
-        "surveillance"
+        "surveillance",
+        "customer_service"
       ],
       "availability": [
         "Senin",
@@ -955,97 +687,415 @@
         "Sabtu",
         "Minggu"
       ],
-      "performance_score": 0.7,
-      "max_hours_per_week": 44,
+      "performance_score": 0.91,
+      "max_hours_per_week": 48,
       "consecutive_days_limit": 5,
-      "experience_years": 14
+      "experience_years": 6
+    },
+    {
+      "id": "SEC-011",
+      "name": "Kurniawan Surya",
+      "skills": [
+        "customer_service",
+        "surveillance"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu"
+      ],
+      "performance_score": 0.95,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 5
+    },
+    {
+      "id": "SEC-012",
+      "name": "Lukman Putra",
+      "skills": [
+        "surveillance",
+        "patrol",
+        "emergency_response",
+        "customer_service"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.97,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 5
+    },
+    {
+      "id": "SEC-013",
+      "name": "Maulana Firmansyah",
+      "skills": [
+        "patrol",
+        "emergency_response"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.86,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 9
+    },
+    {
+      "id": "SEC-014",
+      "name": "Nando Wibowo",
+      "skills": [
+        "customer_service",
+        "emergency_response"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 1.0,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 11
+    },
+    {
+      "id": "SEC-015",
+      "name": "Oka Susanto",
+      "skills": [
+        "emergency_response",
+        "customer_service",
+        "surveillance"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Jumat",
+        "Minggu"
+      ],
+      "performance_score": 0.84,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 4
+    },
+    {
+      "id": "SEC-016",
+      "name": "Prayoga Hakim",
+      "skills": [
+        "surveillance",
+        "patrol",
+        "customer_service",
+        "emergency_response"
+      ],
+      "availability": [
+        "Senin",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.71,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 8
+    },
+    {
+      "id": "SEC-017",
+      "name": "Rizky Suryadi",
+      "skills": [
+        "surveillance",
+        "customer_service"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.64,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 7
+    },
+    {
+      "id": "SEC-018",
+      "name": "Slamet Pratama",
+      "skills": [
+        "emergency_response",
+        "surveillance",
+        "customer_service"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.89,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 2
+    },
+    {
+      "id": "SEC-019",
+      "name": "Taufik Permana",
+      "skills": [
+        "surveillance",
+        "patrol"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.95,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 2
+    },
+    {
+      "id": "SEC-020",
+      "name": "Umar Kusuma",
+      "skills": [
+        "patrol",
+        "emergency_response",
+        "customer_service"
+      ],
+      "availability": [
+        "Selasa",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.79,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 7
+    },
+    {
+      "id": "SEC-021",
+      "name": "Wahyu Arifin",
+      "skills": [
+        "surveillance",
+        "emergency_response"
+      ],
+      "availability": [
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.88,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 12
+    },
+    {
+      "id": "SEC-022",
+      "name": "Yusuf Budiman",
+      "skills": [
+        "emergency_response",
+        "patrol",
+        "customer_service",
+        "surveillance"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.62,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 10
+    },
+    {
+      "id": "SEC-023",
+      "name": "Zaki Hartono",
+      "skills": [
+        "surveillance",
+        "patrol",
+        "customer_service"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.98,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 10
+    },
+    {
+      "id": "SEC-024",
+      "name": "Aldi Cahyadi",
+      "skills": [
+        "patrol",
+        "customer_service"
+      ],
+      "availability": [
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu"
+      ],
+      "performance_score": 0.68,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 12
+    },
+    {
+      "id": "SEC-025",
+      "name": "Bagas Darmawan",
+      "skills": [
+        "surveillance",
+        "emergency_response",
+        "customer_service"
+      ],
+      "availability": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Sabtu",
+        "Minggu"
+      ],
+      "performance_score": 0.6,
+      "max_hours_per_week": 48,
+      "consecutive_days_limit": 5,
+      "experience_years": 10
     }
   ],
   "locations": [
     {
-      "name": "Gerbang Utama",
-      "type": "gate",
-      "min_officers": 2,
+      "name": "Pintu Masuk Utama & Lobby",
+      "type": "entrance",
+      "min_officers": 1,
       "required_skills": [
         "patrol",
-        "crowd_control"
+        "customer_service"
       ],
       "base_risk_level": "high",
-      "id": "LOC-001"
+      "description": "Area utama keluar-masuk pengunjung, crowd control",
+      "id": "AREA-001"
     },
     {
-      "name": "Gedung A - Kantor Pusat",
-      "type": "building",
-      "min_officers": 2,
-      "required_skills": [
-        "surveillance",
-        "patrol"
-      ],
-      "base_risk_level": "medium",
-      "id": "LOC-002"
-    },
-    {
-      "name": "Parkiran Utara",
+      "name": "Area Parkir Basement",
       "type": "parking",
       "min_officers": 1,
       "required_skills": [
         "patrol"
       ],
       "base_risk_level": "medium",
-      "id": "LOC-003"
+      "description": "Parkir kendaraan 3 lantai basement",
+      "id": "AREA-002"
     },
     {
-      "name": "Gudang Logistik",
-      "type": "warehouse",
-      "min_officers": 2,
+      "name": "Food Court Lt. 3",
+      "type": "food_court",
+      "min_officers": 1,
       "required_skills": [
-        "surveillance",
-        "emergency_response"
+        "patrol",
+        "customer_service"
+      ],
+      "base_risk_level": "medium",
+      "description": "Area makan dengan 30+ tenant",
+      "id": "AREA-003"
+    },
+    {
+      "name": "Zona Elektronik & Gadget",
+      "type": "retail_high",
+      "min_officers": 1,
+      "required_skills": [
+        "surveillance"
       ],
       "base_risk_level": "high",
-      "id": "LOC-004"
+      "description": "Toko elektronik bernilai tinggi",
+      "id": "AREA-004"
     },
     {
-      "name": "Area Perimeter Selatan",
-      "type": "perimeter",
+      "name": "Zona Perhiasan & Luxury",
+      "type": "retail_high",
       "min_officers": 1,
+      "required_skills": [
+        "surveillance"
+      ],
+      "base_risk_level": "high",
+      "description": "Toko perhiasan dan brand luxury",
+      "id": "AREA-005"
+    },
+    {
+      "name": "Loading Dock & Gudang",
+      "type": "service",
+      "min_officers": 0,
       "required_skills": [
         "patrol"
       ],
       "base_risk_level": "medium",
-      "id": "LOC-005"
+      "description": "Area bongkar muat barang tenant",
+      "id": "AREA-006"
     },
     {
-      "name": "Gedung B - Laboratorium",
-      "type": "building",
-      "min_officers": 2,
+      "name": "Area ATM & Money Changer",
+      "type": "finance",
+      "min_officers": 1,
       "required_skills": [
         "surveillance",
         "emergency_response"
       ],
       "base_risk_level": "high",
-      "id": "LOC-006"
+      "description": "Deretan ATM dan penukaran uang",
+      "id": "AREA-007"
     },
     {
-      "name": "Gerbang Belakang",
-      "type": "gate",
-      "min_officers": 1,
+      "name": "Pintu Darurat & Tangga",
+      "type": "emergency",
+      "min_officers": 0,
       "required_skills": [
         "patrol",
-        "crowd_control"
+        "emergency_response"
       ],
       "base_risk_level": "low",
-      "id": "LOC-007"
-    },
-    {
-      "name": "Parkiran Selatan",
-      "type": "parking",
-      "min_officers": 1,
-      "required_skills": [
-        "patrol"
-      ],
-      "base_risk_level": "low",
-      "id": "LOC-008"
+      "description": "Akses darurat dan jalur evakuasi",
+      "id": "AREA-008"
     }
   ],
   "shift_config": {
@@ -1083,4475 +1133,177 @@
     ],
     "planning_horizon_days": 7
   },
-  "risk_predictions": {
-    "Senin": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.1636,
-            "low": 0.487,
-            "medium": 0.3494
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.037,
-            "low": 0.7231,
-            "medium": 0.2399
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0302,
-            "low": 0.6424,
-            "medium": 0.3274
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.1326,
-            "low": 0.434,
-            "medium": 0.4334
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.03,
-            "low": 0.635,
-            "medium": 0.335
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.1638,
-            "low": 0.4641,
-            "medium": 0.3721
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0107,
-            "low": 0.6966,
-            "medium": 0.2927
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0128,
-            "low": 0.6607,
-            "medium": 0.3265
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.271,
-            "low": 0.3479,
-            "medium": 0.3811
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0525,
-            "low": 0.6052,
-            "medium": 0.3423
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.04,
-            "low": 0.4851,
-            "medium": 0.4748
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2165,
-            "low": 0.2686,
-            "medium": 0.5149
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0418,
-            "low": 0.4842,
-            "medium": 0.474
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3006,
-            "low": 0.3258,
-            "medium": 0.3736
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0258,
-            "low": 0.6442,
-            "medium": 0.3299
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0199,
-            "low": 0.5881,
-            "medium": 0.392
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4086,
-            "low": 0.0497,
-            "medium": 0.5417
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2379,
-            "low": 0.0508,
-            "medium": 0.7114
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1819,
-            "low": 0.0088,
-            "medium": 0.8093
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3557,
-            "low": 0.0346,
-            "medium": 0.6097
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1982,
-            "low": 0.0025,
-            "medium": 0.7993
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4372,
-            "low": 0.0457,
-            "medium": 0.5171
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0727,
-            "low": 0.1053,
-            "medium": 0.8219
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0753,
-            "low": 0.102,
-            "medium": 0.8226
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    },
-    "Selasa": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.1482,
-            "low": 0.446,
-            "medium": 0.4058
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0352,
-            "low": 0.6828,
-            "medium": 0.282
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.033,
-            "low": 0.6179,
-            "medium": 0.3491
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.119,
-            "low": 0.4044,
-            "medium": 0.4766
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0327,
-            "low": 0.5793,
-            "medium": 0.388
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.1516,
-            "low": 0.4325,
-            "medium": 0.416
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0077,
-            "low": 0.7184,
-            "medium": 0.274
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0138,
-            "low": 0.6493,
-            "medium": 0.3368
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2233,
-            "low": 0.3257,
-            "medium": 0.451
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0508,
-            "low": 0.5854,
-            "medium": 0.3638
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0423,
-            "low": 0.4523,
-            "medium": 0.5054
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1788,
-            "low": 0.2403,
-            "medium": 0.5808
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0445,
-            "low": 0.4263,
-            "medium": 0.5292
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2526,
-            "low": 0.3055,
-            "medium": 0.4419
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0228,
-            "low": 0.6374,
-            "medium": 0.3398
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.021,
-            "low": 0.5784,
-            "medium": 0.4006
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4283,
-            "low": 0.0494,
-            "medium": 0.5223
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2791,
-            "low": 0.053,
-            "medium": 0.6679
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2361,
-            "low": 0.015,
-            "medium": 0.7489
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3796,
-            "low": 0.0321,
-            "medium": 0.5883
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2379,
-            "low": 0.0025,
-            "medium": 0.7596
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4589,
-            "low": 0.0454,
-            "medium": 0.4956
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0894,
-            "low": 0.2496,
-            "medium": 0.6611
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0905,
-            "low": 0.1011,
-            "medium": 0.8084
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    },
-    "Rabu": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1518,
-            "low": 0.3547,
-            "medium": 0.4936
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0455,
-            "low": 0.6,
-            "medium": 0.3545
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0295,
-            "low": 0.5629,
-            "medium": 0.4076
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1001,
-            "low": 0.3318,
-            "medium": 0.568
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0277,
-            "low": 0.546,
-            "medium": 0.4263
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1323,
-            "low": 0.3718,
-            "medium": 0.4959
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0102,
-            "low": 0.6946,
-            "medium": 0.2952
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0123,
-            "low": 0.6253,
-            "medium": 0.3623
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.198,
-            "low": 0.2924,
-            "medium": 0.5096
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0514,
-            "low": 0.5157,
-            "medium": 0.433
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0228,
-            "low": 0.406,
-            "medium": 0.5712
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1072,
-            "low": 0.2155,
-            "medium": 0.6773
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.026,
-            "low": 0.4003,
-            "medium": 0.5737
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1861,
-            "low": 0.288,
-            "medium": 0.526
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0182,
-            "low": 0.6061,
-            "medium": 0.3757
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0123,
-            "low": 0.5518,
-            "medium": 0.4359
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4707,
-            "low": 0.0307,
-            "medium": 0.4986
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3816,
-            "low": 0.0341,
-            "medium": 0.5843
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3224,
-            "low": 0.0187,
-            "medium": 0.6588
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3866,
-            "low": 0.0025,
-            "medium": 0.6109
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2573,
-            "low": 0.0025,
-            "medium": 0.7402
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4678,
-            "low": 0.0168,
-            "medium": 0.5154
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1151,
-            "low": 0.2787,
-            "medium": 0.6063
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1085,
-            "low": 0.1294,
-            "medium": 0.7622
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    },
-    "Kamis": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1798,
-            "low": 0.357,
-            "medium": 0.4632
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0466,
-            "low": 0.5999,
-            "medium": 0.3535
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0251,
-            "low": 0.543,
-            "medium": 0.4319
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.121,
-            "low": 0.3274,
-            "medium": 0.5516
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0105,
-            "low": 0.5702,
-            "medium": 0.4193
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1257,
-            "low": 0.3721,
-            "medium": 0.5022
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0095,
-            "low": 0.7156,
-            "medium": 0.2749
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0092,
-            "low": 0.6487,
-            "medium": 0.3422
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.229,
-            "low": 0.3139,
-            "medium": 0.4571
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0502,
-            "low": 0.5526,
-            "medium": 0.3973
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0279,
-            "low": 0.4387,
-            "medium": 0.5334
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1354,
-            "low": 0.2416,
-            "medium": 0.6229
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0197,
-            "low": 0.4687,
-            "medium": 0.5116
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1616,
-            "low": 0.3111,
-            "medium": 0.5272
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.007,
-            "low": 0.6626,
-            "medium": 0.3304
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0092,
-            "low": 0.6114,
-            "medium": 0.3794
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4301,
-            "low": 0.0177,
-            "medium": 0.5522
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3629,
-            "low": 0.0211,
-            "medium": 0.616
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2658,
-            "low": 0.0125,
-            "medium": 0.7217
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.335,
-            "low": 0.0025,
-            "medium": 0.6625
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.135,
-            "low": 0.0025,
-            "medium": 0.8625
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4238,
-            "low": 0.0037,
-            "medium": 0.5724
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1089,
-            "low": 0.2378,
-            "medium": 0.6533
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.0869,
-            "low": 0.1427,
-            "medium": 0.7704
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    },
-    "Jumat": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1674,
-            "low": 0.3593,
-            "medium": 0.4733
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0558,
-            "low": 0.6851,
-            "medium": 0.2592
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0607,
-            "low": 0.6434,
-            "medium": 0.2959
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1207,
-            "low": 0.325,
-            "medium": 0.5544
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0408,
-            "low": 0.6301,
-            "medium": 0.3291
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1141,
-            "low": 0.3673,
-            "medium": 0.5187
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0237,
-            "low": 0.7097,
-            "medium": 0.2666
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0344,
-            "low": 0.6677,
-            "medium": 0.2979
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.204,
-            "low": 0.3369,
-            "medium": 0.4591
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 2
-        },
-        "LOC-002": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0572,
-            "low": 0.6854,
-            "medium": 0.2574
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0514,
-            "low": 0.6015,
-            "medium": 0.3472
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.121,
-            "low": 0.2813,
-            "medium": 0.5977
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0398,
-            "low": 0.5601,
-            "medium": 0.4001
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1347,
-            "low": 0.3395,
-            "medium": 0.5259
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.019,
-            "low": 0.6721,
-            "medium": 0.3089
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "low",
-          "risk_score": 1,
-          "probabilities": {
-            "high": 0.0318,
-            "low": 0.6394,
-            "medium": 0.3288
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5348,
-            "low": 0.0219,
-            "medium": 0.4433
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5346,
-            "low": 0.0346,
-            "medium": 0.4308
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 3
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4597,
-            "low": 0.021,
-            "medium": 0.5193
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4379,
-            "low": 0.005,
-            "medium": 0.5571
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3185,
-            "low": 0.005,
-            "medium": 0.6765
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5298,
-            "low": 0.0079,
-            "medium": 0.4623
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 3
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1936,
-            "low": 0.2525,
-            "medium": 0.5538
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1809,
-            "low": 0.165,
-            "medium": 0.6541
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    },
-    "Sabtu": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5315,
-            "low": 0.0886,
-            "medium": 0.3799
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.282,
-            "low": 0.1198,
-            "medium": 0.5983
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2475,
-            "low": 0.1077,
-            "medium": 0.6449
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3394,
-            "low": 0.0893,
-            "medium": 0.5713
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1977,
-            "low": 0.115,
-            "medium": 0.6873
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4015,
-            "low": 0.0853,
-            "medium": 0.5132
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1819,
-            "low": 0.2334,
-            "medium": 0.5848
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1288,
-            "low": 0.2495,
-            "medium": 0.6217
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5929,
-            "low": 0.0646,
-            "medium": 0.3425
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.31,
-            "low": 0.0963,
-            "medium": 0.5937
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2751,
-            "low": 0.0792,
-            "medium": 0.6456
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3926,
-            "low": 0.0553,
-            "medium": 0.5521
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2238,
-            "low": 0.0749,
-            "medium": 0.7013
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4549,
-            "low": 0.0513,
-            "medium": 0.4938
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 2
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1644,
-            "low": 0.1693,
-            "medium": 0.6663
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.125,
-            "low": 0.168,
-            "medium": 0.707
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.7102,
-            "low": 0.0027,
-            "medium": 0.2871
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.596,
-            "low": 0.0067,
-            "medium": 0.3973
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 3
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.4958,
-            "low": 0.0,
-            "medium": 0.5042
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5691,
-            "low": 0.0,
-            "medium": 0.4309
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 3
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3957,
-            "low": 0.0,
-            "medium": 0.6043
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.6499,
-            "low": 0.0,
-            "medium": 0.3501
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 3
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.386,
-            "low": 0.0479,
-            "medium": 0.5661
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2426,
-            "low": 0.0379,
-            "medium": 0.7196
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    },
-    "Minggu": {
-      "PAGI": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5798,
-            "low": 0.0861,
-            "medium": 0.334
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3088,
-            "low": 0.1223,
-            "medium": 0.5689
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2869,
-            "low": 0.1052,
-            "medium": 0.6079
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3994,
-            "low": 0.0868,
-            "medium": 0.5137
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 2
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2307,
-            "low": 0.1125,
-            "medium": 0.6568
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.4665,
-            "low": 0.0878,
-            "medium": 0.4457
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 3
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2278,
-            "low": 0.2298,
-            "medium": 0.5424
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1626,
-            "low": 0.243,
-            "medium": 0.5944
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "SIANG": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.6562,
-            "low": 0.0571,
-            "medium": 0.2866
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3515,
-            "low": 0.0988,
-            "medium": 0.5496
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 2
-        },
-        "LOC-003": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3158,
-            "low": 0.0767,
-            "medium": 0.6075
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 1
-        },
-        "LOC-004": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.4758,
-            "low": 0.0528,
-            "medium": 0.4713
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 3
-        },
-        "LOC-005": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2516,
-            "low": 0.0724,
-            "medium": 0.676
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 1
-        },
-        "LOC-006": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5597,
-            "low": 0.0538,
-            "medium": 0.3865
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 3
-        },
-        "LOC-007": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.2104,
-            "low": 0.1608,
-            "medium": 0.6289
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 1
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.1538,
-            "low": 0.1614,
-            "medium": 0.6848
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      },
-      "MALAM": {
-        "LOC-001": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.8097,
-            "low": 0.0,
-            "medium": 0.1903
-          },
-          "location_name": "Gerbang Utama",
-          "recommended_officers": 3
-        },
-        "LOC-002": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.6893,
-            "low": 0.0067,
-            "medium": 0.304
-          },
-          "location_name": "Gedung A - Kantor Pusat",
-          "recommended_officers": 3
-        },
-        "LOC-003": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.652,
-            "low": 0.0,
-            "medium": 0.348
-          },
-          "location_name": "Parkiran Utara",
-          "recommended_officers": 2
-        },
-        "LOC-004": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.6912,
-            "low": 0.0,
-            "medium": 0.3088
-          },
-          "location_name": "Gudang Logistik",
-          "recommended_officers": 3
-        },
-        "LOC-005": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.5309,
-            "low": 0.0,
-            "medium": 0.4691
-          },
-          "location_name": "Area Perimeter Selatan",
-          "recommended_officers": 2
-        },
-        "LOC-006": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.7264,
-            "low": 0.0,
-            "medium": 0.2736
-          },
-          "location_name": "Gedung B - Laboratorium",
-          "recommended_officers": 3
-        },
-        "LOC-007": {
-          "risk_level": "high",
-          "risk_score": 0,
-          "probabilities": {
-            "high": 0.4918,
-            "low": 0.0282,
-            "medium": 0.48
-          },
-          "location_name": "Gerbang Belakang",
-          "recommended_officers": 2
-        },
-        "LOC-008": {
-          "risk_level": "medium",
-          "risk_score": 2,
-          "probabilities": {
-            "high": 0.3566,
-            "low": 0.0169,
-            "medium": 0.6265
-          },
-          "location_name": "Parkiran Selatan",
-          "recommended_officers": 1
-        }
-      }
-    }
-  },
-  "ga_convergence": [
-    {
-      "generation": 1,
-      "best_fitness": 0.317,
-      "avg_fitness": 0.2902,
-      "worst_fitness": 0.0,
-      "best_breakdown": {
-        "total": 0.317,
-        "raw": 0.757,
-        "fairness": 0.9098,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7502,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 2,
-      "best_fitness": 0.3178,
-      "avg_fitness": 0.3097,
-      "worst_fitness": 0.2944,
-      "best_breakdown": {
-        "total": 0.3178,
-        "raw": 0.7578,
-        "fairness": 0.9126,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 3,
-      "best_fitness": 0.3178,
-      "avg_fitness": 0.313,
-      "worst_fitness": 0.2981,
-      "best_breakdown": {
-        "total": 0.3178,
-        "raw": 0.7578,
-        "fairness": 0.9126,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 4,
-      "best_fitness": 0.3192,
-      "avg_fitness": 0.3156,
-      "worst_fitness": 0.3034,
-      "best_breakdown": {
-        "total": 0.3192,
-        "raw": 0.7592,
-        "fairness": 0.9183,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 5,
-      "best_fitness": 0.3206,
-      "avg_fitness": 0.3174,
-      "worst_fitness": 0.3096,
-      "best_breakdown": {
-        "total": 0.3206,
-        "raw": 0.7606,
-        "fairness": 0.9244,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7502,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 6,
-      "best_fitness": 0.3207,
-      "avg_fitness": 0.319,
-      "worst_fitness": 0.315,
-      "best_breakdown": {
-        "total": 0.3207,
-        "raw": 0.7607,
-        "fairness": 0.9244,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 7,
-      "best_fitness": 0.3207,
-      "avg_fitness": 0.3201,
-      "worst_fitness": 0.3156,
-      "best_breakdown": {
-        "total": 0.3207,
-        "raw": 0.7607,
-        "fairness": 0.9244,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 8,
-      "best_fitness": 0.3207,
-      "avg_fitness": 0.3203,
-      "worst_fitness": 0.3128,
-      "best_breakdown": {
-        "total": 0.3207,
-        "raw": 0.7607,
-        "fairness": 0.9244,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 9,
-      "best_fitness": 0.3209,
-      "avg_fitness": 0.3205,
-      "worst_fitness": 0.3148,
-      "best_breakdown": {
-        "total": 0.3209,
-        "raw": 0.7609,
-        "fairness": 0.9244,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 10,
-      "best_fitness": 0.3224,
-      "avg_fitness": 0.3206,
-      "worst_fitness": 0.3136,
-      "best_breakdown": {
-        "total": 0.3224,
-        "raw": 0.7624,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 11,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3207,
-      "worst_fitness": 0.3107,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 12,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3213,
-      "worst_fitness": 0.3159,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 13,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3219,
-      "worst_fitness": 0.31,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 14,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3224,
-      "worst_fitness": 0.3167,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 15,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3225,
-      "worst_fitness": 0.3217,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 16,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3223,
-      "worst_fitness": 0.3151,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 17,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3223,
-      "worst_fitness": 0.3137,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 18,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3224,
-      "worst_fitness": 0.3167,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 19,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3225,
-      "worst_fitness": 0.3217,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 20,
-      "best_fitness": 0.3225,
-      "avg_fitness": 0.3224,
-      "worst_fitness": 0.3151,
-      "best_breakdown": {
-        "total": 0.3225,
-        "raw": 0.7625,
-        "fairness": 0.9311,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 21,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3225,
-      "worst_fitness": 0.3163,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 22,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3224,
-      "worst_fitness": 0.3175,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 23,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3226,
-      "worst_fitness": 0.3175,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 24,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.323,
-      "worst_fitness": 0.3104,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 25,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3234,
-      "worst_fitness": 0.3225,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 26,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3233,
-      "worst_fitness": 0.3154,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 27,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3233,
-      "worst_fitness": 0.3184,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 28,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3233,
-      "worst_fitness": 0.3154,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 29,
-      "best_fitness": 0.3234,
-      "avg_fitness": 0.3234,
-      "worst_fitness": 0.3225,
-      "best_breakdown": {
-        "total": 0.3234,
-        "raw": 0.7634,
-        "fairness": 0.9347,
-        "fatigue": 0.3857,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 88,
-        "penalty": 0.44
-      }
-    },
-    {
-      "generation": 30,
-      "best_fitness": 0.329,
-      "avg_fitness": 0.3232,
-      "worst_fitness": 0.3104,
-      "best_breakdown": {
-        "total": 0.329,
-        "raw": 0.759,
-        "fairness": 0.9311,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 31,
-      "best_fitness": 0.329,
-      "avg_fitness": 0.3235,
-      "worst_fitness": 0.3095,
-      "best_breakdown": {
-        "total": 0.329,
-        "raw": 0.759,
-        "fairness": 0.9311,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 32,
-      "best_fitness": 0.329,
-      "avg_fitness": 0.3254,
-      "worst_fitness": 0.3175,
-      "best_breakdown": {
-        "total": 0.329,
-        "raw": 0.759,
-        "fairness": 0.9311,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 33,
-      "best_fitness": 0.329,
-      "avg_fitness": 0.3284,
-      "worst_fitness": 0.3233,
-      "best_breakdown": {
-        "total": 0.329,
-        "raw": 0.759,
-        "fairness": 0.9311,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 34,
-      "best_fitness": 0.329,
-      "avg_fitness": 0.3288,
-      "worst_fitness": 0.324,
-      "best_breakdown": {
-        "total": 0.329,
-        "raw": 0.759,
-        "fairness": 0.9311,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 35,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3289,
-      "worst_fitness": 0.3273,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 36,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3289,
-      "worst_fitness": 0.324,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 37,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3289,
-      "worst_fitness": 0.3194,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 38,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3292,
-      "worst_fitness": 0.3241,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 39,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3295,
-      "worst_fitness": 0.3217,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 40,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3295,
-      "worst_fitness": 0.3217,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 41,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3294,
-      "worst_fitness": 0.3152,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 42,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3295,
-      "worst_fitness": 0.3215,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 43,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3296,
-      "worst_fitness": 0.324,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 44,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3295,
-      "worst_fitness": 0.318,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 45,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3296,
-      "worst_fitness": 0.3247,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 46,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3295,
-      "worst_fitness": 0.32,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 47,
-      "best_fitness": 0.3297,
-      "avg_fitness": 0.3293,
-      "worst_fitness": 0.3152,
-      "best_breakdown": {
-        "total": 0.3297,
-        "raw": 0.7597,
-        "fairness": 0.9347,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 48,
-      "best_fitness": 0.3307,
-      "avg_fitness": 0.3296,
-      "worst_fitness": 0.3226,
-      "best_breakdown": {
-        "total": 0.3307,
-        "raw": 0.7607,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 49,
-      "best_fitness": 0.3307,
-      "avg_fitness": 0.3293,
-      "worst_fitness": 0.3152,
-      "best_breakdown": {
-        "total": 0.3307,
-        "raw": 0.7607,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 50,
-      "best_fitness": 0.3307,
-      "avg_fitness": 0.3299,
-      "worst_fitness": 0.3247,
-      "best_breakdown": {
-        "total": 0.3307,
-        "raw": 0.7607,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 51,
-      "best_fitness": 0.3307,
-      "avg_fitness": 0.3304,
-      "worst_fitness": 0.3211,
-      "best_breakdown": {
-        "total": 0.3307,
-        "raw": 0.7607,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7507,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 52,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3305,
-      "worst_fitness": 0.3236,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 53,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3305,
-      "worst_fitness": 0.3214,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 54,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3305,
-      "worst_fitness": 0.3186,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 55,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3303,
-      "worst_fitness": 0.319,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 56,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.3227,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 57,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.3248,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 58,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.3298,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 59,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.324,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 60,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3258,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 61,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3273,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 62,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3237,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 63,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.329,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 64,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.3127,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 65,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3258,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 66,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3304,
-      "worst_fitness": 0.3179,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 67,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3303,
-      "worst_fitness": 0.3191,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 68,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3258,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 69,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3305,
-      "worst_fitness": 0.3209,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 70,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3258,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 71,
-      "best_fitness": 0.3308,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3237,
-      "best_breakdown": {
-        "total": 0.3308,
-        "raw": 0.7608,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7512,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 72,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3234,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 73,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.3273,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 74,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.3258,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 75,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.3274,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 76,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3229,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 77,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 78,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.3229,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 79,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.321,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 80,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.3282,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 81,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.3214,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 82,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.317,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 83,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.326,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 84,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 85,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3164,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 86,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.326,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 87,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.331,
-      "worst_fitness": 0.331,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 88,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.3258,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 89,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 90,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.3229,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 91,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 92,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 93,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.3242,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 94,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.3274,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 95,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.326,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 96,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.33,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 97,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3307,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 98,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.3281,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 99,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.317,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 100,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.331,
-      "worst_fitness": 0.331,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 101,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.3274,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 102,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.326,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 103,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 104,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3308,
-      "worst_fitness": 0.3224,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 105,
-      "best_fitness": 0.331,
-      "avg_fitness": 0.3306,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.331,
-        "raw": 0.761,
-        "fairness": 0.9386,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 106,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 107,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3309,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 108,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3315,
-      "worst_fitness": 0.326,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 109,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3327,
-      "worst_fitness": 0.3266,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 110,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.327,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 111,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3274,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 112,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.327,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 113,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.327,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 114,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3327,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 115,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3327,
-      "worst_fitness": 0.3195,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 116,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.3231,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 117,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3326,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 118,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3248,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 119,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.331,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 120,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.332,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 121,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.33,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 122,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3281,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 123,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.332,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 124,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3324,
-      "worst_fitness": 0.3188,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 125,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.327,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 126,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.3214,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 127,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3327,
-      "worst_fitness": 0.318,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 128,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.322,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 129,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.3248,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 130,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3188,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 131,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.322,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 132,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3324,
-      "worst_fitness": 0.3195,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 133,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.327,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 134,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3282,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 135,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3327,
-      "worst_fitness": 0.3188,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 136,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.33,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 137,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3231,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 138,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.325,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 139,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3238,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 140,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.3245,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 141,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3248,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 142,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3195,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 143,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.3234,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 144,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3327,
-      "worst_fitness": 0.3212,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 145,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.327,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 146,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.3281,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 147,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.333,
-      "worst_fitness": 0.332,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 148,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3328,
-      "worst_fitness": 0.318,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 149,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3281,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    },
-    {
-      "generation": 150,
-      "best_fitness": 0.3331,
-      "avg_fitness": 0.3329,
-      "worst_fitness": 0.3259,
-      "best_breakdown": {
-        "total": 0.3331,
-        "raw": 0.7631,
-        "fairness": 0.947,
-        "fatigue": 0.3714,
-        "coverage": 0.9821,
-        "risk_alignment": 0.7517,
-        "violations": 86,
-        "penalty": 0.43
-      }
-    }
-  ],
   "officer_statistics": [
     {
-      "officer_id": "OFC-001",
-      "name": "Dedi Prasetyo",
-      "total_shifts": 17,
-      "total_hours": 136,
+      "officer_id": "SEC-001",
+      "name": "Ahmad Prasetyo",
+      "total_shifts": 6,
+      "total_hours": 48,
       "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 6,
-        "MALAM": 6
+        "PAGI": 2,
+        "SIANG": 3,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Gudang Logistik": 5,
-        "Gedung A - Kantor Pusat": 4,
-        "Parkiran Utara": 2,
-        "Gedung B - Laboratorium": 4,
-        "Gerbang Utama": 1,
-        "Gerbang Belakang": 1
-      },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.51,
-      "skills": [
-        "emergency_response",
-        "patrol",
-        "crowd_control",
-        "surveillance"
-      ],
-      "max_hours": 40
-    },
-    {
-      "officer_id": "OFC-002",
-      "name": "Umar Prasetyo",
-      "total_shifts": 17,
-      "total_hours": 136,
-      "shift_distribution": {
-        "PAGI": 6,
-        "SIANG": 6,
-        "MALAM": 5
-      },
-      "location_distribution": {
-        "Area Perimeter Selatan": 1,
-        "Parkiran Utara": 2,
-        "Gudang Logistik": 6,
-        "Gerbang Belakang": 1,
-        "Gedung A - Kantor Pusat": 2,
-        "Gerbang Utama": 3,
-        "Gedung B - Laboratorium": 1,
-        "Parkiran Selatan": 1
+        "Pintu Masuk Utama & Lobby": 1,
+        "Area Parkir Basement": 3,
+        "Area ATM & Money Changer": 2
       },
       "working_days": 6,
       "days_off": 1,
-      "performance_score": 0.67,
+      "performance_score": 0.61,
+      "skills": [
+        "patrol",
+        "emergency_response",
+        "surveillance",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-002",
+      "name": "Budi Wijaya",
+      "total_shifts": 6,
+      "total_hours": 48,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 3
+      },
+      "location_distribution": {
+        "Food Court Lt. 3": 2,
+        "Pintu Masuk Utama & Lobby": 1,
+        "Zona Perhiasan & Luxury": 1,
+        "Zona Elektronik & Gadget": 2
+      },
+      "working_days": 6,
+      "days_off": 1,
+      "performance_score": 0.92,
       "skills": [
         "surveillance",
-        "emergency_response",
-        "crowd_control",
-        "patrol"
+        "customer_service"
       ],
-      "max_hours": 40
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-003",
-      "name": "Kurniawan Hidayat",
-      "total_shifts": 17,
-      "total_hours": 136,
+      "officer_id": "SEC-003",
+      "name": "Cahyo Saputra",
+      "total_shifts": 6,
+      "total_hours": 48,
       "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 6,
-        "MALAM": 6
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 3
       },
       "location_distribution": {
-        "Gerbang Utama": 4,
-        "Area Perimeter Selatan": 2,
-        "Gedung A - Kantor Pusat": 7,
-        "Parkiran Utara": 4
+        "Zona Elektronik & Gadget": 3,
+        "Area ATM & Money Changer": 1,
+        "Zona Perhiasan & Luxury": 2
       },
       "working_days": 6,
       "days_off": 1,
-      "performance_score": 0.77,
+      "performance_score": 0.64,
       "skills": [
-        "crowd_control",
-        "patrol"
+        "emergency_response",
+        "surveillance"
       ],
-      "max_hours": 44
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-004",
-      "name": "Joko Maulana",
-      "total_shifts": 15,
-      "total_hours": 120,
+      "officer_id": "SEC-004",
+      "name": "Dedi Hidayat",
+      "total_shifts": 6,
+      "total_hours": 48,
       "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 5,
-        "MALAM": 5
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 3
       },
       "location_distribution": {
-        "Gudang Logistik": 3,
-        "Area Perimeter Selatan": 2,
-        "Gedung A - Kantor Pusat": 6,
-        "Gedung B - Laboratorium": 1,
-        "Parkiran Utara": 3
+        "Area Parkir Basement": 3,
+        "Zona Perhiasan & Luxury": 1,
+        "Area ATM & Money Changer": 2
+      },
+      "working_days": 6,
+      "days_off": 1,
+      "performance_score": 0.62,
+      "skills": [
+        "customer_service",
+        "patrol",
+        "surveillance",
+        "emergency_response"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-005",
+      "name": "Eko Nugroho",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Area ATM & Money Changer": 2,
+        "Food Court Lt. 3": 1,
+        "Pintu Masuk Utama & Lobby": 2
       },
       "working_days": 5,
       "days_off": 2,
-      "performance_score": 0.93,
+      "performance_score": 0.87,
       "skills": [
-        "surveillance",
+        "patrol",
         "emergency_response",
-        "patrol"
+        "customer_service"
       ],
-      "max_hours": 44
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-005",
-      "name": "Lukman Santoso",
-      "total_shifts": 17,
-      "total_hours": 136,
+      "officer_id": "SEC-006",
+      "name": "Fajar Santoso",
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 6,
-        "SIANG": 6,
-        "MALAM": 5
+        "PAGI": 3,
+        "SIANG": 1,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Gedung B - Laboratorium": 5,
-        "Gudang Logistik": 6,
-        "Gerbang Belakang": 2,
-        "Parkiran Selatan": 1,
-        "Parkiran Utara": 2,
-        "Area Perimeter Selatan": 1
+        "Pintu Masuk Utama & Lobby": 2,
+        "Food Court Lt. 3": 1,
+        "Area Parkir Basement": 2
       },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.73,
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.94,
       "skills": [
-        "emergency_response",
         "patrol",
+        "customer_service",
+        "emergency_response",
         "surveillance"
       ],
-      "max_hours": 44
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-006",
-      "name": "Kurniawan Wijaya",
-      "total_shifts": 17,
-      "total_hours": 136,
+      "officer_id": "SEC-007",
+      "name": "Gunawan Kurniawan",
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 6,
-        "SIANG": 5,
-        "MALAM": 6
+        "PAGI": 1,
+        "SIANG": 1,
+        "MALAM": 3
       },
       "location_distribution": {
-        "Parkiran Utara": 3,
-        "Gedung B - Laboratorium": 1,
-        "Gudang Logistik": 3,
-        "Gerbang Utama": 3,
-        "Gedung A - Kantor Pusat": 7
+        "Zona Perhiasan & Luxury": 2,
+        "Pintu Masuk Utama & Lobby": 1,
+        "Food Court Lt. 3": 2
       },
-      "working_days": 6,
-      "days_off": 1,
-      "performance_score": 0.7,
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.95,
       "skills": [
         "patrol",
         "surveillance"
@@ -5559,159 +1311,291 @@
       "max_hours": 48
     },
     {
-      "officer_id": "OFC-007",
-      "name": "Irfan Nugroho",
-      "total_shifts": 17,
-      "total_hours": 136,
+      "officer_id": "SEC-008",
+      "name": "Haris Setiawan",
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 4,
-        "SIANG": 7,
-        "MALAM": 6
+        "PAGI": 3,
+        "SIANG": 1,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Gerbang Utama": 4,
-        "Gudang Logistik": 6,
-        "Gedung B - Laboratorium": 6,
-        "Gerbang Belakang": 1
+        "Area Parkir Basement": 2,
+        "Zona Elektronik & Gadget": 3
       },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.55,
-      "skills": [
-        "emergency_response",
-        "crowd_control"
-      ],
-      "max_hours": 40
-    },
-    {
-      "officer_id": "OFC-008",
-      "name": "Fajar Wibowo",
-      "total_shifts": 16,
-      "total_hours": 128,
-      "shift_distribution": {
-        "PAGI": 6,
-        "SIANG": 5,
-        "MALAM": 5
-      },
-      "location_distribution": {
-        "Gerbang Utama": 2,
-        "Gedung B - Laboratorium": 4,
-        "Parkiran Utara": 1,
-        "Area Perimeter Selatan": 6,
-        "Gedung A - Kantor Pusat": 1,
-        "Gerbang Belakang": 1,
-        "Parkiran Selatan": 1
-      },
-      "working_days": 6,
-      "days_off": 1,
-      "performance_score": 0.56,
-      "skills": [
-        "patrol",
-        "surveillance",
-        "emergency_response",
-        "crowd_control"
-      ],
-      "max_hours": 44
-    },
-    {
-      "officer_id": "OFC-009",
-      "name": "Ahmad Purnama",
-      "total_shifts": 18,
-      "total_hours": 144,
-      "shift_distribution": {
-        "PAGI": 7,
-        "SIANG": 5,
-        "MALAM": 6
-      },
-      "location_distribution": {
-        "Gedung B - Laboratorium": 8,
-        "Parkiran Selatan": 3,
-        "Gudang Logistik": 4,
-        "Gerbang Utama": 1,
-        "Area Perimeter Selatan": 1,
-        "Gerbang Belakang": 1
-      },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.8,
-      "skills": [
-        "surveillance",
-        "emergency_response",
-        "patrol",
-        "crowd_control"
-      ],
-      "max_hours": 44
-    },
-    {
-      "officer_id": "OFC-010",
-      "name": "Lukman Ramadhan",
-      "total_shifts": 17,
-      "total_hours": 136,
-      "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 6,
-        "MALAM": 6
-      },
-      "location_distribution": {
-        "Gerbang Utama": 5,
-        "Gedung A - Kantor Pusat": 1,
-        "Area Perimeter Selatan": 6,
-        "Parkiran Utara": 1,
-        "Gerbang Belakang": 3,
-        "Parkiran Selatan": 1
-      },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.83,
-      "skills": [
-        "patrol",
-        "crowd_control"
-      ],
-      "max_hours": 48
-    },
-    {
-      "officer_id": "OFC-011",
-      "name": "Rizky Maulana",
-      "total_shifts": 17,
-      "total_hours": 136,
-      "shift_distribution": {
-        "PAGI": 7,
-        "SIANG": 5,
-        "MALAM": 5
-      },
-      "location_distribution": {
-        "Parkiran Selatan": 2,
-        "Gerbang Belakang": 4,
-        "Gerbang Utama": 1,
-        "Gedung A - Kantor Pusat": 2,
-        "Gudang Logistik": 2,
-        "Gedung B - Laboratorium": 6
-      },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.62,
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.96,
       "skills": [
         "surveillance",
         "emergency_response",
         "patrol"
       ],
-      "max_hours": 40
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-012",
-      "name": "Taufik Pratama",
-      "total_shifts": 15,
-      "total_hours": 120,
+      "officer_id": "SEC-009",
+      "name": "Irfan Purnama",
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 5,
-        "MALAM": 5
+        "PAGI": 2,
+        "SIANG": 1,
+        "MALAM": 2
       },
       "location_distribution": {
-        "Gedung A - Kantor Pusat": 3,
-        "Gerbang Utama": 10,
-        "Parkiran Utara": 1,
-        "Gedung B - Laboratorium": 1
+        "Pintu Masuk Utama & Lobby": 1,
+        "Area Parkir Basement": 3,
+        "Area ATM & Money Changer": 1
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.66,
+      "skills": [
+        "surveillance",
+        "patrol",
+        "emergency_response"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-010",
+      "name": "Joko Ramadhan",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Area Parkir Basement": 1,
+        "Food Court Lt. 3": 1,
+        "Zona Perhiasan & Luxury": 3
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.91,
+      "skills": [
+        "patrol",
+        "surveillance",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-011",
+      "name": "Kurniawan Surya",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Food Court Lt. 3": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Area ATM & Money Changer": 3
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.95,
+      "skills": [
+        "customer_service",
+        "surveillance"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-012",
+      "name": "Lukman Putra",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Zona Elektronik & Gadget": 2,
+        "Zona Perhiasan & Luxury": 1,
+        "Pintu Masuk Utama & Lobby": 2
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.97,
+      "skills": [
+        "surveillance",
+        "patrol",
+        "emergency_response",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-013",
+      "name": "Maulana Firmansyah",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Area ATM & Money Changer": 3,
+        "Area Parkir Basement": 2
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.86,
+      "skills": [
+        "patrol",
+        "emergency_response"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-014",
+      "name": "Nando Wibowo",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Pintu Masuk Utama & Lobby": 2,
+        "Food Court Lt. 3": 3
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 1.0,
+      "skills": [
+        "customer_service",
+        "emergency_response"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-015",
+      "name": "Oka Susanto",
+      "total_shifts": 4,
+      "total_hours": 32,
+      "shift_distribution": {
+        "PAGI": 3,
+        "SIANG": 1,
+        "MALAM": 0
+      },
+      "location_distribution": {
+        "Zona Perhiasan & Luxury": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Food Court Lt. 3": 1,
+        "Pintu Masuk Utama & Lobby": 1
+      },
+      "working_days": 4,
+      "days_off": 3,
+      "performance_score": 0.84,
+      "skills": [
+        "emergency_response",
+        "customer_service",
+        "surveillance"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-016",
+      "name": "Prayoga Hakim",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 2,
+        "SIANG": 1,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Area Parkir Basement": 1,
+        "Zona Perhiasan & Luxury": 2,
+        "Zona Elektronik & Gadget": 2
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.71,
+      "skills": [
+        "surveillance",
+        "patrol",
+        "customer_service",
+        "emergency_response"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-017",
+      "name": "Rizky Suryadi",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Food Court Lt. 3": 2,
+        "Area ATM & Money Changer": 1,
+        "Zona Perhiasan & Luxury": 2
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.64,
+      "skills": [
+        "surveillance",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-018",
+      "name": "Slamet Pratama",
+      "total_shifts": 4,
+      "total_hours": 32,
+      "shift_distribution": {
+        "PAGI": 3,
+        "SIANG": 0,
+        "MALAM": 1
+      },
+      "location_distribution": {
+        "Zona Elektronik & Gadget": 1,
+        "Pintu Masuk Utama & Lobby": 2,
+        "Food Court Lt. 3": 1
+      },
+      "working_days": 4,
+      "days_off": 3,
+      "performance_score": 0.89,
+      "skills": [
+        "emergency_response",
+        "surveillance",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-019",
+      "name": "Taufik Permana",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 0,
+        "SIANG": 3,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Zona Perhiasan & Luxury": 1,
+        "Pintu Masuk Utama & Lobby": 1,
+        "Area ATM & Money Changer": 2,
+        "Area Parkir Basement": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -5720,279 +1604,257 @@
         "surveillance",
         "patrol"
       ],
-      "max_hours": 44
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-013",
-      "name": "Haris Purnama",
-      "total_shifts": 15,
-      "total_hours": 120,
+      "officer_id": "SEC-020",
+      "name": "Umar Kusuma",
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 5,
-        "MALAM": 5
+        "PAGI": 4,
+        "SIANG": 1,
+        "MALAM": 0
       },
       "location_distribution": {
-        "Gedung A - Kantor Pusat": 1,
-        "Parkiran Selatan": 2,
-        "Gerbang Belakang": 2,
-        "Gedung B - Laboratorium": 2,
-        "Gudang Logistik": 1,
-        "Gerbang Utama": 7
+        "Food Court Lt. 3": 2,
+        "Pintu Masuk Utama & Lobby": 1,
+        "Area Parkir Basement": 1,
+        "Area ATM & Money Changer": 1
       },
       "working_days": 5,
       "days_off": 2,
-      "performance_score": 0.55,
-      "skills": [
-        "crowd_control",
-        "patrol",
-        "emergency_response",
-        "surveillance"
-      ],
-      "max_hours": 44
-    },
-    {
-      "officer_id": "OFC-014",
-      "name": "Nando Susanto",
-      "total_shifts": 17,
-      "total_hours": 136,
-      "shift_distribution": {
-        "PAGI": 6,
-        "SIANG": 5,
-        "MALAM": 6
-      },
-      "location_distribution": {
-        "Gerbang Belakang": 3,
-        "Gedung A - Kantor Pusat": 6,
-        "Parkiran Utara": 2,
-        "Area Perimeter Selatan": 1,
-        "Parkiran Selatan": 2,
-        "Gudang Logistik": 3
-      },
-      "working_days": 6,
-      "days_off": 1,
-      "performance_score": 0.77,
+      "performance_score": 0.79,
       "skills": [
         "patrol",
         "emergency_response",
-        "crowd_control",
-        "surveillance"
+        "customer_service"
       ],
-      "max_hours": 40
+      "max_hours": 48
     },
     {
-      "officer_id": "OFC-015",
-      "name": "Irfan Susanto",
-      "total_shifts": 17,
-      "total_hours": 136,
+      "officer_id": "SEC-021",
+      "name": "Wahyu Arifin",
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 5,
-        "SIANG": 6,
-        "MALAM": 6
+        "PAGI": 2,
+        "SIANG": 2,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Gedung A - Kantor Pusat": 2,
-        "Gedung B - Laboratorium": 3,
-        "Parkiran Selatan": 5,
-        "Gudang Logistik": 3,
-        "Gerbang Belakang": 2,
-        "Gerbang Utama": 1,
-        "Area Perimeter Selatan": 1
+        "Zona Elektronik & Gadget": 5
       },
-      "working_days": 7,
-      "days_off": 0,
-      "performance_score": 0.7,
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.88,
       "skills": [
+        "surveillance",
+        "emergency_response"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-022",
+      "name": "Yusuf Budiman",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 2,
+        "SIANG": 2,
+        "MALAM": 1
+      },
+      "location_distribution": {
+        "Area ATM & Money Changer": 1,
+        "Area Parkir Basement": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Zona Perhiasan & Luxury": 2
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.62,
+      "skills": [
+        "emergency_response",
         "patrol",
+        "customer_service",
         "surveillance"
       ],
-      "max_hours": 44
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-023",
+      "name": "Zaki Hartono",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 4,
+        "SIANG": 0,
+        "MALAM": 1
+      },
+      "location_distribution": {
+        "Zona Perhiasan & Luxury": 2,
+        "Area Parkir Basement": 1,
+        "Area ATM & Money Changer": 1,
+        "Pintu Masuk Utama & Lobby": 1
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.98,
+      "skills": [
+        "surveillance",
+        "patrol",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-024",
+      "name": "Aldi Cahyadi",
+      "total_shifts": 4,
+      "total_hours": 32,
+      "shift_distribution": {
+        "PAGI": 0,
+        "SIANG": 3,
+        "MALAM": 1
+      },
+      "location_distribution": {
+        "Pintu Masuk Utama & Lobby": 3,
+        "Food Court Lt. 3": 1
+      },
+      "working_days": 4,
+      "days_off": 3,
+      "performance_score": 0.68,
+      "skills": [
+        "patrol",
+        "customer_service"
+      ],
+      "max_hours": 48
+    },
+    {
+      "officer_id": "SEC-025",
+      "name": "Bagas Darmawan",
+      "total_shifts": 5,
+      "total_hours": 40,
+      "shift_distribution": {
+        "PAGI": 1,
+        "SIANG": 2,
+        "MALAM": 2
+      },
+      "location_distribution": {
+        "Area ATM & Money Changer": 1,
+        "Zona Perhiasan & Luxury": 1,
+        "Food Court Lt. 3": 3
+      },
+      "working_days": 5,
+      "days_off": 2,
+      "performance_score": 0.6,
+      "skills": [
+        "surveillance",
+        "emergency_response",
+        "customer_service"
+      ],
+      "max_hours": 48
     }
   ],
-  "ml_evaluation": {
-    "accuracy": 0.75,
-    "cv_mean": 0.732,
-    "cv_std": 0.0571,
-    "cv_scores": [
-      0.81,
-      0.68,
-      0.78,
-      0.66,
-      0.73
-    ],
-    "classification_report": {
-      "high": {
-        "precision": 0.7115384615384616,
-        "recall": 0.925,
-        "f1-score": 0.8043478260869565,
-        "support": 40.0
-      },
-      "low": {
-        "precision": 0.8235294117647058,
-        "recall": 0.7777777777777778,
-        "f1-score": 0.8,
-        "support": 18.0
-      },
-      "medium": {
-        "precision": 0.7741935483870968,
-        "recall": 0.5714285714285714,
-        "f1-score": 0.6575342465753424,
-        "support": 42.0
-      },
-      "accuracy": 0.75,
-      "macro avg": {
-        "precision": 0.7697538072300881,
-        "recall": 0.7580687830687832,
-        "f1-score": 0.7539606908874331,
-        "support": 100.0
-      },
-      "weighted avg": {
-        "precision": 0.7580119690556123,
-        "recall": 0.75,
-        "f1-score": 0.7419035139964265,
-        "support": 100.0
-      }
-    },
-    "confusion_matrix": [
-      [
-        37,
-        0,
-        3
-      ],
-      [
-        0,
-        14,
-        4
-      ],
-      [
-        15,
-        3,
-        24
-      ]
-    ],
-    "feature_importance": [
-      {
-        "feature": "avg_severity_loc_shift",
-        "importance": 0.2335
-      },
-      {
-        "feature": "shift_encoded",
-        "importance": 0.1686
-      },
-      {
-        "feature": "month",
-        "importance": 0.1456
-      },
-      {
-        "feature": "day_encoded",
-        "importance": 0.1384
-      },
-      {
-        "feature": "historical_incident_count",
-        "importance": 0.1069
-      },
-      {
-        "feature": "base_risk_encoded",
-        "importance": 0.0823
-      },
-      {
-        "feature": "is_weekend_int",
-        "importance": 0.0524
-      },
-      {
-        "feature": "location_id_encoded",
-        "importance": 0.0458
-      },
-      {
-        "feature": "location_type_encoded",
-        "importance": 0.0265
-      }
-    ],
-    "target_names": [
-      "high",
-      "low",
-      "medium"
-    ],
-    "n_estimators": 100,
-    "train_size": 400,
-    "test_size": 100
-  },
-  "constraint_summary": {
-    "is_valid": false,
-    "total_violations": 86,
+  "validation": {
+    "is_valid": true,
+    "total_violations": 0,
     "constraints": {
       "max_hours": {
         "name": "Maks Jam Kerja (48 jam/minggu)",
-        "violations": 15,
-        "status": "❌ Dilanggar"
+        "violations": 0,
+        "status": "✅"
       },
       "rest_period": {
         "name": "Periode Istirahat (8 jam)",
-        "violations": 53,
-        "status": "❌ Dilanggar"
+        "violations": 0,
+        "status": "✅"
       },
       "consecutive_days": {
-        "name": "Hari Kerja Berturut-turut",
-        "violations": 8,
-        "status": "❌ Dilanggar"
+        "name": "Hari Kerja Berturut-turut (maks 5)",
+        "violations": 0,
+        "status": "✅"
       },
       "day_off": {
-        "name": "Hari Libur Minimum",
-        "violations": 7,
-        "status": "❌ Dilanggar"
+        "name": "Hari Libur Minimum (1 hari/minggu)",
+        "violations": 0,
+        "status": "✅"
       },
       "min_officers": {
-        "name": "Petugas Minimum per Pos",
-        "violations": 3,
-        "status": "❌ Dilanggar"
+        "name": "Satpam Minimum per Pos",
+        "violations": 0,
+        "status": "✅"
       },
       "skill_match": {
         "name": "Kesesuaian Keahlian",
         "violations": 0,
-        "status": "✅ Terpenuhi"
+        "status": "✅"
       },
       "availability": {
-        "name": "Ketersediaan Petugas",
+        "name": "Ketersediaan Satpam",
         "violations": 0,
-        "status": "✅ Terpenuhi"
+        "status": "✅"
       },
       "no_double_shift": {
         "name": "Tidak Double Shift",
         "violations": 0,
-        "status": "✅ Terpenuhi"
+        "status": "✅"
       }
     }
   },
-  "fitness": {
-    "best_fitness": 0.3331,
-    "breakdown": {
-      "total": 0.3331,
-      "raw": 0.7631,
-      "fairness": 0.947,
-      "fatigue": 0.3714,
-      "coverage": 0.9821,
-      "risk_alignment": 0.7517,
-      "violations": 86,
-      "penalty": 0.43
+  "solver_stats": {
+    "backtracks": 0,
+    "assignments": 126,
+    "propagations": 126,
+    "constraint_checks": 3150,
+    "solve_time": 0.14,
+    "slots_total": 126,
+    "slots_filled": 126
+  },
+  "constraint_log": {
+    "max_hours": {
+      "checks": 1432,
+      "pruned": 0
+    },
+    "rest_period": {
+      "checks": 1432,
+      "pruned": 154
+    },
+    "consecutive_days": {
+      "checks": 1278,
+      "pruned": 24
+    },
+    "day_off": {
+      "checks": 1254,
+      "pruned": 0
+    },
+    "min_officers": {
+      "checks": 0,
+      "pruned": 0
+    },
+    "skill_match": {
+      "checks": 1701,
+      "pruned": 269
+    },
+    "availability": {
+      "checks": 3150,
+      "pruned": 378
+    },
+    "no_double_shift": {
+      "checks": 2772,
+      "pruned": 315
     }
+  },
+  "scores": {
+    "fairness": 0.8953,
+    "coverage": 1.0,
+    "violations": 0
   },
   "metadata": {
-    "generated_at": "2026-05-31 19:05:00",
-    "ga_params": {
-      "population_size": 80,
-      "generations": 150,
-      "crossover_rate": 0.8,
-      "mutation_rate": 0.15,
-      "tournament_size": 5,
-      "elitism_rate": 0.05,
-      "fitness_weights": {
-        "fairness": 0.25,
-        "fatigue": 0.25,
-        "coverage": 0.25,
-        "risk_alignment": 0.25
-      }
-    },
-    "num_officers": 15,
+    "generated_at": "2026-05-31 18:38:50",
+    "method": "Constraint Programming",
+    "solver": "Backtracking + Forward Checking + MRV",
+    "num_officers": 25,
     "num_locations": 8,
     "num_shifts": 3,
     "planning_days": 7

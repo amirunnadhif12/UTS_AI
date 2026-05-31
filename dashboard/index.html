@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Security Scheduling System — Dashboard</title>
-    <meta name="description" content="Dashboard interaktif Sistem Penjadwalan Petugas Keamanan Otomatis menggunakan AI: Constraint Programming, Algoritma Genetika, dan Random Forest Classifier.">
+    <title>Mall Security Scheduling — Dashboard</title>
+    <meta name="description" content="Dashboard Sistem Penjadwalan Satpam Mall Otomatis menggunakan Constraint Programming.">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,12 +22,10 @@
     <nav class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <div class="logo">
-                <span class="logo-icon">🛡️</span>
-                <div class="logo-text">
-                    <h1>SecureGuard</h1>
-                    <span>AI Scheduling</span>
-                </div>
+                <span class="logo-icon">🏬</span>
+                <span class="logo-text">Mall Security</span>
             </div>
+            <small class="logo-sub">Scheduling System</small>
         </div>
         
         <ul class="nav-menu">
@@ -39,61 +37,165 @@
                 <span class="nav-icon">📅</span>
                 <span class="nav-label">Jadwal Mingguan</span>
             </li>
-            <li class="nav-item" data-tab="petugas">
+            <li class="nav-item" data-tab="satpam">
                 <span class="nav-icon">👮</span>
-                <span class="nav-label">Statistik Petugas</span>
+                <span class="nav-label">Statistik Satpam</span>
             </li>
-            <li class="nav-item" data-tab="kerawanan">
-                <span class="nav-icon">🗺️</span>
-                <span class="nav-label">Peta Kerawanan</span>
-            </li>
-            <li class="nav-item" data-tab="genetika">
-                <span class="nav-icon">🧬</span>
-                <span class="nav-label">Analisis GA</span>
-            </li>
-            <li class="nav-item" data-tab="ml">
-                <span class="nav-icon">🤖</span>
-                <span class="nav-label">Evaluasi ML</span>
+            <li class="nav-item" data-tab="constraint">
+                <span class="nav-icon">⚙️</span>
+                <span class="nav-label">Analisis CP</span>
             </li>
         </ul>
-
+        
         <div class="sidebar-footer">
-            <div class="system-info">
-                <span class="info-label">AI-Powered</span>
-                <span class="info-value" id="sidebar-status">Loading...</span>
-            </div>
+            <small>Constraint Programming</small>
+            <small>UTS Kecerdasan Buatan</small>
         </div>
     </nav>
 
     <!-- ═══ MAIN CONTENT ═══ -->
-    <main class="main-content" id="main-content">
-        <!-- Header Bar -->
-        <header class="top-bar">
-            <button class="menu-toggle" id="menu-toggle">☰</button>
-            <div class="page-title">
-                <h2 id="page-title-text">Ringkasan</h2>
-                <span class="page-subtitle" id="page-subtitle">Dashboard Overview</span>
+    <main class="main-content" id="mainContent">
+        
+        <!-- ─── TAB 1: RINGKASAN ─── -->
+        <section class="tab-content active" id="tab-ringkasan">
+            <h1 class="page-title">📊 Ringkasan Sistem</h1>
+            
+            <div class="kpi-grid" id="kpiGrid">
+                <!-- KPI Cards diisi oleh JS -->
             </div>
-            <div class="header-actions">
-                <div class="status-badge" id="status-badge">
-                    <span class="status-dot"></span>
-                    <span>Sistem Aktif</span>
+            
+            <div class="grid-2col">
+                <div class="card">
+                    <h3 class="card-title">Status 8 Constraint</h3>
+                    <div id="constraintStatus"></div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Distribusi Shift per Satpam</h3>
+                    <canvas id="chartShiftDist"></canvas>
                 </div>
             </div>
-        </header>
-
-        <!-- Content Area -->
-        <div class="content-area" id="content-area">
-            <!-- Tab content will be injected here by app.js -->
-            <div class="loading-state" id="loading-state">
-                <div class="loading-spinner"></div>
-                <p>Memuat data dashboard...</p>
-                <p class="loading-hint">Pastikan file <code>output/dashboard_data.json</code> tersedia.</p>
+            
+            <div class="card">
+                <h3 class="card-title">Jam Kerja per Satpam (jam/minggu)</h3>
+                <canvas id="chartHoursBar"></canvas>
             </div>
-        </div>
+        </section>
+        
+        <!-- ─── TAB 2: JADWAL ─── -->
+        <section class="tab-content" id="tab-jadwal">
+            <h1 class="page-title">📅 Jadwal Mingguan</h1>
+            
+            <div class="shift-selector">
+                <button class="shift-btn active" data-shift="PAGI">🌅 Pagi (06-14)</button>
+                <button class="shift-btn" data-shift="SIANG">☀️ Siang (14-22)</button>
+                <button class="shift-btn" data-shift="MALAM">🌙 Malam (22-06)</button>
+            </div>
+            
+            <div class="card">
+                <div class="table-container">
+                    <table class="schedule-table" id="scheduleTable">
+                        <thead><tr><th>Area Mall</th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ─── TAB 3: STATISTIK SATPAM ─── -->
+        <section class="tab-content" id="tab-satpam">
+            <h1 class="page-title">👮 Statistik Satpam</h1>
+            
+            <div class="grid-2col">
+                <div class="card">
+                    <h3 class="card-title">Distribusi Tipe Shift</h3>
+                    <canvas id="chartShiftPie"></canvas>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Perbandingan Jam Kerja</h3>
+                    <canvas id="chartHoursCompare"></canvas>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3 class="card-title">Detail per Satpam</h3>
+                <div class="table-container">
+                    <table class="data-table" id="officerTable">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nama</th>
+                                <th>Total Shift</th>
+                                <th>Jam Kerja</th>
+                                <th>Hari Kerja</th>
+                                <th>Libur</th>
+                                <th>Keahlian</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ─── TAB 4: ANALISIS CP ─── -->
+        <section class="tab-content" id="tab-constraint">
+            <h1 class="page-title">⚙️ Analisis Constraint Programming</h1>
+            
+            <div class="card">
+                <h3 class="card-title">Tentang Metode CP</h3>
+                <div class="cp-info">
+                    <p><strong>Constraint Programming (CP)</strong> adalah metode AI yang menyelesaikan masalah kombinatorial dengan:</p>
+                    <ol>
+                        <li><strong>Definisi Variabel</strong> — Setiap slot jadwal (hari × shift × lokasi) adalah variabel</li>
+                        <li><strong>Definisi Domain</strong> — Satpam yang eligible untuk setiap slot</li>
+                        <li><strong>Definisi Constraint</strong> — 8 aturan keras yang harus dipenuhi</li>
+                        <li><strong>Backtracking Search</strong> — Mencoba assign, jika gagal → mundur dan coba lain</li>
+                    </ol>
+                    <p><strong>Teknik optimasi yang digunakan:</strong></p>
+                    <ul>
+                        <li><strong>Forward Checking</strong> — Cek constraint SEBELUM assign (cegah dead-end)</li>
+                        <li><strong>MRV Heuristic</strong> — Prioritaskan slot dengan domain terkecil</li>
+                        <li><strong>Least Constraining Value</strong> — Pilih satpam yang paling sedikit shift-nya (fairness)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="kpi-grid kpi-grid-4" id="cpStatsGrid">
+                <!-- Diisi JS -->
+            </div>
+            
+            <div class="grid-2col">
+                <div class="card">
+                    <h3 class="card-title">Constraint Check per Jenis</h3>
+                    <canvas id="chartConstraintChecks"></canvas>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Domain Pruning per Constraint</h3>
+                    <canvas id="chartPruning"></canvas>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3 class="card-title">Detail 8 Constraint</h3>
+                <div class="table-container">
+                    <table class="data-table" id="constraintTable">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Constraint</th>
+                                <th>Deskripsi</th>
+                                <th>Checks</th>
+                                <th>Pruned</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- App Script -->
     <script src="app.js"></script>
 </body>
 </html>

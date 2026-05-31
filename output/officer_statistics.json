@@ -1,164 +1,174 @@
 [
   {
-    "officer_id": "OFC-001",
-    "name": "Dedi Prasetyo",
-    "total_shifts": 17,
-    "total_hours": 136,
+    "officer_id": "SEC-001",
+    "name": "Ahmad Prasetyo",
+    "total_shifts": 6,
+    "total_hours": 48,
     "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 6,
-      "MALAM": 6
+      "PAGI": 2,
+      "SIANG": 3,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Gudang Logistik": 5,
-      "Gedung A - Kantor Pusat": 4,
-      "Parkiran Utara": 2,
-      "Gedung B - Laboratorium": 4,
-      "Gerbang Utama": 1,
-      "Gerbang Belakang": 1
-    },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.51,
-    "skills": [
-      "emergency_response",
-      "patrol",
-      "crowd_control",
-      "surveillance"
-    ],
-    "max_hours": 40
-  },
-  {
-    "officer_id": "OFC-002",
-    "name": "Umar Prasetyo",
-    "total_shifts": 17,
-    "total_hours": 136,
-    "shift_distribution": {
-      "PAGI": 6,
-      "SIANG": 6,
-      "MALAM": 5
-    },
-    "location_distribution": {
-      "Area Perimeter Selatan": 1,
-      "Parkiran Utara": 2,
-      "Gudang Logistik": 6,
-      "Gerbang Belakang": 1,
-      "Gedung A - Kantor Pusat": 2,
-      "Gerbang Utama": 3,
-      "Gedung B - Laboratorium": 1,
-      "Parkiran Selatan": 1
+      "Pintu Masuk Utama & Lobby": 1,
+      "Area Parkir Basement": 3,
+      "Area ATM & Money Changer": 2
     },
     "working_days": 6,
     "days_off": 1,
-    "performance_score": 0.67,
+    "performance_score": 0.61,
+    "skills": [
+      "patrol",
+      "emergency_response",
+      "surveillance",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-002",
+    "name": "Budi Wijaya",
+    "total_shifts": 6,
+    "total_hours": 48,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 3
+    },
+    "location_distribution": {
+      "Food Court Lt. 3": 2,
+      "Pintu Masuk Utama & Lobby": 1,
+      "Zona Perhiasan & Luxury": 1,
+      "Zona Elektronik & Gadget": 2
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.92,
     "skills": [
       "surveillance",
-      "emergency_response",
-      "crowd_control",
-      "patrol"
+      "customer_service"
     ],
-    "max_hours": 40
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-003",
-    "name": "Kurniawan Hidayat",
-    "total_shifts": 17,
-    "total_hours": 136,
+    "officer_id": "SEC-003",
+    "name": "Cahyo Saputra",
+    "total_shifts": 6,
+    "total_hours": 48,
     "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 6,
-      "MALAM": 6
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 3
     },
     "location_distribution": {
-      "Gerbang Utama": 4,
-      "Area Perimeter Selatan": 2,
-      "Gedung A - Kantor Pusat": 7,
-      "Parkiran Utara": 4
+      "Zona Elektronik & Gadget": 3,
+      "Area ATM & Money Changer": 1,
+      "Zona Perhiasan & Luxury": 2
     },
     "working_days": 6,
     "days_off": 1,
-    "performance_score": 0.77,
+    "performance_score": 0.64,
     "skills": [
-      "crowd_control",
-      "patrol"
+      "emergency_response",
+      "surveillance"
     ],
-    "max_hours": 44
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-004",
-    "name": "Joko Maulana",
-    "total_shifts": 15,
-    "total_hours": 120,
+    "officer_id": "SEC-004",
+    "name": "Dedi Hidayat",
+    "total_shifts": 6,
+    "total_hours": 48,
     "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 5,
-      "MALAM": 5
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 3
     },
     "location_distribution": {
-      "Gudang Logistik": 3,
-      "Area Perimeter Selatan": 2,
-      "Gedung A - Kantor Pusat": 6,
-      "Gedung B - Laboratorium": 1,
-      "Parkiran Utara": 3
+      "Area Parkir Basement": 3,
+      "Zona Perhiasan & Luxury": 1,
+      "Area ATM & Money Changer": 2
+    },
+    "working_days": 6,
+    "days_off": 1,
+    "performance_score": 0.62,
+    "skills": [
+      "customer_service",
+      "patrol",
+      "surveillance",
+      "emergency_response"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-005",
+    "name": "Eko Nugroho",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Area ATM & Money Changer": 2,
+      "Food Court Lt. 3": 1,
+      "Pintu Masuk Utama & Lobby": 2
     },
     "working_days": 5,
     "days_off": 2,
-    "performance_score": 0.93,
+    "performance_score": 0.87,
     "skills": [
-      "surveillance",
+      "patrol",
       "emergency_response",
-      "patrol"
+      "customer_service"
     ],
-    "max_hours": 44
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-005",
-    "name": "Lukman Santoso",
-    "total_shifts": 17,
-    "total_hours": 136,
+    "officer_id": "SEC-006",
+    "name": "Fajar Santoso",
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 6,
-      "SIANG": 6,
-      "MALAM": 5
+      "PAGI": 3,
+      "SIANG": 1,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Gedung B - Laboratorium": 5,
-      "Gudang Logistik": 6,
-      "Gerbang Belakang": 2,
-      "Parkiran Selatan": 1,
-      "Parkiran Utara": 2,
-      "Area Perimeter Selatan": 1
+      "Pintu Masuk Utama & Lobby": 2,
+      "Food Court Lt. 3": 1,
+      "Area Parkir Basement": 2
     },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.73,
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.94,
     "skills": [
-      "emergency_response",
       "patrol",
+      "customer_service",
+      "emergency_response",
       "surveillance"
     ],
-    "max_hours": 44
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-006",
-    "name": "Kurniawan Wijaya",
-    "total_shifts": 17,
-    "total_hours": 136,
+    "officer_id": "SEC-007",
+    "name": "Gunawan Kurniawan",
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 6,
-      "SIANG": 5,
-      "MALAM": 6
+      "PAGI": 1,
+      "SIANG": 1,
+      "MALAM": 3
     },
     "location_distribution": {
-      "Parkiran Utara": 3,
-      "Gedung B - Laboratorium": 1,
-      "Gudang Logistik": 3,
-      "Gerbang Utama": 3,
-      "Gedung A - Kantor Pusat": 7
+      "Zona Perhiasan & Luxury": 2,
+      "Pintu Masuk Utama & Lobby": 1,
+      "Food Court Lt. 3": 2
     },
-    "working_days": 6,
-    "days_off": 1,
-    "performance_score": 0.7,
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.95,
     "skills": [
       "patrol",
       "surveillance"
@@ -166,159 +176,291 @@
     "max_hours": 48
   },
   {
-    "officer_id": "OFC-007",
-    "name": "Irfan Nugroho",
-    "total_shifts": 17,
-    "total_hours": 136,
+    "officer_id": "SEC-008",
+    "name": "Haris Setiawan",
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 4,
-      "SIANG": 7,
-      "MALAM": 6
+      "PAGI": 3,
+      "SIANG": 1,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Gerbang Utama": 4,
-      "Gudang Logistik": 6,
-      "Gedung B - Laboratorium": 6,
-      "Gerbang Belakang": 1
+      "Area Parkir Basement": 2,
+      "Zona Elektronik & Gadget": 3
     },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.55,
-    "skills": [
-      "emergency_response",
-      "crowd_control"
-    ],
-    "max_hours": 40
-  },
-  {
-    "officer_id": "OFC-008",
-    "name": "Fajar Wibowo",
-    "total_shifts": 16,
-    "total_hours": 128,
-    "shift_distribution": {
-      "PAGI": 6,
-      "SIANG": 5,
-      "MALAM": 5
-    },
-    "location_distribution": {
-      "Gerbang Utama": 2,
-      "Gedung B - Laboratorium": 4,
-      "Parkiran Utara": 1,
-      "Area Perimeter Selatan": 6,
-      "Gedung A - Kantor Pusat": 1,
-      "Gerbang Belakang": 1,
-      "Parkiran Selatan": 1
-    },
-    "working_days": 6,
-    "days_off": 1,
-    "performance_score": 0.56,
-    "skills": [
-      "patrol",
-      "surveillance",
-      "emergency_response",
-      "crowd_control"
-    ],
-    "max_hours": 44
-  },
-  {
-    "officer_id": "OFC-009",
-    "name": "Ahmad Purnama",
-    "total_shifts": 18,
-    "total_hours": 144,
-    "shift_distribution": {
-      "PAGI": 7,
-      "SIANG": 5,
-      "MALAM": 6
-    },
-    "location_distribution": {
-      "Gedung B - Laboratorium": 8,
-      "Parkiran Selatan": 3,
-      "Gudang Logistik": 4,
-      "Gerbang Utama": 1,
-      "Area Perimeter Selatan": 1,
-      "Gerbang Belakang": 1
-    },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.8,
-    "skills": [
-      "surveillance",
-      "emergency_response",
-      "patrol",
-      "crowd_control"
-    ],
-    "max_hours": 44
-  },
-  {
-    "officer_id": "OFC-010",
-    "name": "Lukman Ramadhan",
-    "total_shifts": 17,
-    "total_hours": 136,
-    "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 6,
-      "MALAM": 6
-    },
-    "location_distribution": {
-      "Gerbang Utama": 5,
-      "Gedung A - Kantor Pusat": 1,
-      "Area Perimeter Selatan": 6,
-      "Parkiran Utara": 1,
-      "Gerbang Belakang": 3,
-      "Parkiran Selatan": 1
-    },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.83,
-    "skills": [
-      "patrol",
-      "crowd_control"
-    ],
-    "max_hours": 48
-  },
-  {
-    "officer_id": "OFC-011",
-    "name": "Rizky Maulana",
-    "total_shifts": 17,
-    "total_hours": 136,
-    "shift_distribution": {
-      "PAGI": 7,
-      "SIANG": 5,
-      "MALAM": 5
-    },
-    "location_distribution": {
-      "Parkiran Selatan": 2,
-      "Gerbang Belakang": 4,
-      "Gerbang Utama": 1,
-      "Gedung A - Kantor Pusat": 2,
-      "Gudang Logistik": 2,
-      "Gedung B - Laboratorium": 6
-    },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.62,
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.96,
     "skills": [
       "surveillance",
       "emergency_response",
       "patrol"
     ],
-    "max_hours": 40
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-012",
-    "name": "Taufik Pratama",
-    "total_shifts": 15,
-    "total_hours": 120,
+    "officer_id": "SEC-009",
+    "name": "Irfan Purnama",
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 5,
-      "MALAM": 5
+      "PAGI": 2,
+      "SIANG": 1,
+      "MALAM": 2
     },
     "location_distribution": {
-      "Gedung A - Kantor Pusat": 3,
-      "Gerbang Utama": 10,
-      "Parkiran Utara": 1,
-      "Gedung B - Laboratorium": 1
+      "Pintu Masuk Utama & Lobby": 1,
+      "Area Parkir Basement": 3,
+      "Area ATM & Money Changer": 1
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.66,
+    "skills": [
+      "surveillance",
+      "patrol",
+      "emergency_response"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-010",
+    "name": "Joko Ramadhan",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Area Parkir Basement": 1,
+      "Food Court Lt. 3": 1,
+      "Zona Perhiasan & Luxury": 3
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.91,
+    "skills": [
+      "patrol",
+      "surveillance",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-011",
+    "name": "Kurniawan Surya",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Food Court Lt. 3": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Area ATM & Money Changer": 3
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.95,
+    "skills": [
+      "customer_service",
+      "surveillance"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-012",
+    "name": "Lukman Putra",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Zona Elektronik & Gadget": 2,
+      "Zona Perhiasan & Luxury": 1,
+      "Pintu Masuk Utama & Lobby": 2
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.97,
+    "skills": [
+      "surveillance",
+      "patrol",
+      "emergency_response",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-013",
+    "name": "Maulana Firmansyah",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Area ATM & Money Changer": 3,
+      "Area Parkir Basement": 2
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.86,
+    "skills": [
+      "patrol",
+      "emergency_response"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-014",
+    "name": "Nando Wibowo",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Pintu Masuk Utama & Lobby": 2,
+      "Food Court Lt. 3": 3
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 1.0,
+    "skills": [
+      "customer_service",
+      "emergency_response"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-015",
+    "name": "Oka Susanto",
+    "total_shifts": 4,
+    "total_hours": 32,
+    "shift_distribution": {
+      "PAGI": 3,
+      "SIANG": 1,
+      "MALAM": 0
+    },
+    "location_distribution": {
+      "Zona Perhiasan & Luxury": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Food Court Lt. 3": 1,
+      "Pintu Masuk Utama & Lobby": 1
+    },
+    "working_days": 4,
+    "days_off": 3,
+    "performance_score": 0.84,
+    "skills": [
+      "emergency_response",
+      "customer_service",
+      "surveillance"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-016",
+    "name": "Prayoga Hakim",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 2,
+      "SIANG": 1,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Area Parkir Basement": 1,
+      "Zona Perhiasan & Luxury": 2,
+      "Zona Elektronik & Gadget": 2
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.71,
+    "skills": [
+      "surveillance",
+      "patrol",
+      "customer_service",
+      "emergency_response"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-017",
+    "name": "Rizky Suryadi",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Food Court Lt. 3": 2,
+      "Area ATM & Money Changer": 1,
+      "Zona Perhiasan & Luxury": 2
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.64,
+    "skills": [
+      "surveillance",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-018",
+    "name": "Slamet Pratama",
+    "total_shifts": 4,
+    "total_hours": 32,
+    "shift_distribution": {
+      "PAGI": 3,
+      "SIANG": 0,
+      "MALAM": 1
+    },
+    "location_distribution": {
+      "Zona Elektronik & Gadget": 1,
+      "Pintu Masuk Utama & Lobby": 2,
+      "Food Court Lt. 3": 1
+    },
+    "working_days": 4,
+    "days_off": 3,
+    "performance_score": 0.89,
+    "skills": [
+      "emergency_response",
+      "surveillance",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-019",
+    "name": "Taufik Permana",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 0,
+      "SIANG": 3,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Zona Perhiasan & Luxury": 1,
+      "Pintu Masuk Utama & Lobby": 1,
+      "Area ATM & Money Changer": 2,
+      "Area Parkir Basement": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -327,92 +469,155 @@
       "surveillance",
       "patrol"
     ],
-    "max_hours": 44
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-013",
-    "name": "Haris Purnama",
-    "total_shifts": 15,
-    "total_hours": 120,
+    "officer_id": "SEC-020",
+    "name": "Umar Kusuma",
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 5,
-      "MALAM": 5
+      "PAGI": 4,
+      "SIANG": 1,
+      "MALAM": 0
     },
     "location_distribution": {
-      "Gedung A - Kantor Pusat": 1,
-      "Parkiran Selatan": 2,
-      "Gerbang Belakang": 2,
-      "Gedung B - Laboratorium": 2,
-      "Gudang Logistik": 1,
-      "Gerbang Utama": 7
+      "Food Court Lt. 3": 2,
+      "Pintu Masuk Utama & Lobby": 1,
+      "Area Parkir Basement": 1,
+      "Area ATM & Money Changer": 1
     },
     "working_days": 5,
     "days_off": 2,
-    "performance_score": 0.55,
-    "skills": [
-      "crowd_control",
-      "patrol",
-      "emergency_response",
-      "surveillance"
-    ],
-    "max_hours": 44
-  },
-  {
-    "officer_id": "OFC-014",
-    "name": "Nando Susanto",
-    "total_shifts": 17,
-    "total_hours": 136,
-    "shift_distribution": {
-      "PAGI": 6,
-      "SIANG": 5,
-      "MALAM": 6
-    },
-    "location_distribution": {
-      "Gerbang Belakang": 3,
-      "Gedung A - Kantor Pusat": 6,
-      "Parkiran Utara": 2,
-      "Area Perimeter Selatan": 1,
-      "Parkiran Selatan": 2,
-      "Gudang Logistik": 3
-    },
-    "working_days": 6,
-    "days_off": 1,
-    "performance_score": 0.77,
+    "performance_score": 0.79,
     "skills": [
       "patrol",
       "emergency_response",
-      "crowd_control",
-      "surveillance"
+      "customer_service"
     ],
-    "max_hours": 40
+    "max_hours": 48
   },
   {
-    "officer_id": "OFC-015",
-    "name": "Irfan Susanto",
-    "total_shifts": 17,
-    "total_hours": 136,
+    "officer_id": "SEC-021",
+    "name": "Wahyu Arifin",
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 5,
-      "SIANG": 6,
-      "MALAM": 6
+      "PAGI": 2,
+      "SIANG": 2,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Gedung A - Kantor Pusat": 2,
-      "Gedung B - Laboratorium": 3,
-      "Parkiran Selatan": 5,
-      "Gudang Logistik": 3,
-      "Gerbang Belakang": 2,
-      "Gerbang Utama": 1,
-      "Area Perimeter Selatan": 1
+      "Zona Elektronik & Gadget": 5
     },
-    "working_days": 7,
-    "days_off": 0,
-    "performance_score": 0.7,
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.88,
     "skills": [
+      "surveillance",
+      "emergency_response"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-022",
+    "name": "Yusuf Budiman",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 2,
+      "SIANG": 2,
+      "MALAM": 1
+    },
+    "location_distribution": {
+      "Area ATM & Money Changer": 1,
+      "Area Parkir Basement": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Zona Perhiasan & Luxury": 2
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.62,
+    "skills": [
+      "emergency_response",
       "patrol",
+      "customer_service",
       "surveillance"
     ],
-    "max_hours": 44
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-023",
+    "name": "Zaki Hartono",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 4,
+      "SIANG": 0,
+      "MALAM": 1
+    },
+    "location_distribution": {
+      "Zona Perhiasan & Luxury": 2,
+      "Area Parkir Basement": 1,
+      "Area ATM & Money Changer": 1,
+      "Pintu Masuk Utama & Lobby": 1
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.98,
+    "skills": [
+      "surveillance",
+      "patrol",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-024",
+    "name": "Aldi Cahyadi",
+    "total_shifts": 4,
+    "total_hours": 32,
+    "shift_distribution": {
+      "PAGI": 0,
+      "SIANG": 3,
+      "MALAM": 1
+    },
+    "location_distribution": {
+      "Pintu Masuk Utama & Lobby": 3,
+      "Food Court Lt. 3": 1
+    },
+    "working_days": 4,
+    "days_off": 3,
+    "performance_score": 0.68,
+    "skills": [
+      "patrol",
+      "customer_service"
+    ],
+    "max_hours": 48
+  },
+  {
+    "officer_id": "SEC-025",
+    "name": "Bagas Darmawan",
+    "total_shifts": 5,
+    "total_hours": 40,
+    "shift_distribution": {
+      "PAGI": 1,
+      "SIANG": 2,
+      "MALAM": 2
+    },
+    "location_distribution": {
+      "Area ATM & Money Changer": 1,
+      "Zona Perhiasan & Luxury": 1,
+      "Food Court Lt. 3": 3
+    },
+    "working_days": 5,
+    "days_off": 2,
+    "performance_score": 0.6,
+    "skills": [
+      "surveillance",
+      "emergency_response",
+      "customer_service"
+    ],
+    "max_hours": 48
   }
 ]

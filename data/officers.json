@@ -1,139 +1,35 @@
 [
   {
-    "id": "OFC-001",
-    "name": "Vino Hidayat",
-    "skills": [
-      "emergency_response",
-      "patrol"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.52,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 4
-  },
-  {
-    "id": "OFC-002",
-    "name": "Haris Suryadi",
+    "id": "SEC-001",
+    "name": "Ahmad Prasetyo",
     "skills": [
       "patrol",
       "emergency_response",
-      "crowd_control",
-      "surveillance"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Minggu"
-    ],
-    "performance_score": 0.67,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 4
-  },
-  {
-    "id": "OFC-003",
-    "name": "Aldi Surya",
-    "skills": [
-      "patrol",
-      "surveillance"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.77,
-    "max_hours_per_week": 56,
-    "consecutive_days_limit": 5,
-    "experience_years": 2
-  },
-  {
-    "id": "OFC-004",
-    "name": "Slamet Ramadhan",
-    "skills": [
-      "emergency_response",
-      "crowd_control",
-      "patrol",
-      "surveillance"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu"
-    ],
-    "performance_score": 0.69,
-    "max_hours_per_week": 56,
-    "consecutive_days_limit": 5,
-    "experience_years": 11
-  },
-  {
-    "id": "OFC-005",
-    "name": "Candra Putra",
-    "skills": [
-      "emergency_response",
-      "surveillance"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.58,
-    "max_hours_per_week": 56,
-    "consecutive_days_limit": 5,
-    "experience_years": 5
-  },
-  {
-    "id": "OFC-006",
-    "name": "Gilang Arifin",
-    "skills": [
       "surveillance",
-      "emergency_response",
-      "crowd_control",
-      "patrol"
+      "customer_service"
     ],
     "availability": [
       "Senin",
       "Selasa",
       "Rabu",
-      "Kamis",
+      "Jumat",
       "Sabtu",
       "Minggu"
     ],
     "performance_score": 0.61,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 4
+    "experience_years": 2
   },
   {
-    "id": "OFC-007",
-    "name": "Vino Hakim",
+    "id": "SEC-002",
+    "name": "Budi Wijaya",
     "skills": [
-      "crowd_control",
-      "patrol",
-      "surveillance"
+      "surveillance",
+      "customer_service"
     ],
     "availability": [
+      "Senin",
       "Selasa",
       "Rabu",
       "Kamis",
@@ -141,106 +37,39 @@
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.95,
-    "max_hours_per_week": 56,
+    "performance_score": 0.92,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 1
+  },
+  {
+    "id": "SEC-003",
+    "name": "Cahyo Saputra",
+    "skills": [
+      "emergency_response",
+      "surveillance"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.64,
+    "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
     "experience_years": 6
   },
   {
-    "id": "OFC-008",
-    "name": "Haris Nugroho",
+    "id": "SEC-004",
+    "name": "Dedi Hidayat",
     "skills": [
-      "crowd_control",
+      "customer_service",
       "patrol",
-      "emergency_response",
-      "surveillance"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.8,
-    "max_hours_per_week": 56,
-    "consecutive_days_limit": 5,
-    "experience_years": 9
-  },
-  {
-    "id": "OFC-009",
-    "name": "Irfan Pratama",
-    "skills": [
-      "patrol",
-      "emergency_response"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.73,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 9
-  },
-  {
-    "id": "OFC-010",
-    "name": "Aldi Santoso",
-    "skills": [
-      "patrol",
-      "emergency_response",
       "surveillance",
-      "crowd_control"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.74,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 15
-  },
-  {
-    "id": "OFC-011",
-    "name": "Lukman Junaedi",
-    "skills": [
-      "surveillance",
-      "patrol",
       "emergency_response"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.83,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 5
-  },
-  {
-    "id": "OFC-012",
-    "name": "Rizky Ibrahim",
-    "skills": [
-      "crowd_control",
-      "patrol",
-      "emergency_response",
-      "surveillance"
     ],
     "availability": [
       "Senin",
@@ -254,37 +83,57 @@
     "performance_score": 0.62,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 6
+    "experience_years": 4
   },
   {
-    "id": "OFC-013",
-    "name": "Ahmad Permana",
+    "id": "SEC-005",
+    "name": "Eko Nugroho",
     "skills": [
-      "surveillance",
-      "emergency_response",
       "patrol",
-      "crowd_control"
+      "emergency_response",
+      "customer_service"
     ],
     "availability": [
       "Senin",
       "Selasa",
       "Rabu",
+      "Kamis",
       "Jumat",
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.93,
+    "performance_score": 0.87,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 9
+    "experience_years": 12
   },
   {
-    "id": "OFC-014",
-    "name": "Haris Purnama",
+    "id": "SEC-006",
+    "name": "Fajar Santoso",
     "skills": [
-      "crowd_control",
       "patrol",
+      "customer_service",
       "emergency_response",
+      "surveillance"
+    ],
+    "availability": [
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.94,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 1
+  },
+  {
+    "id": "SEC-007",
+    "name": "Gunawan Kurniawan",
+    "skills": [
+      "patrol",
       "surveillance"
     ],
     "availability": [
@@ -292,22 +141,63 @@
       "Selasa",
       "Rabu",
       "Kamis",
+      "Jumat",
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.83,
+    "performance_score": 0.95,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 11
+  },
+  {
+    "id": "SEC-008",
+    "name": "Haris Setiawan",
+    "skills": [
+      "surveillance",
+      "emergency_response",
+      "patrol"
+    ],
+    "availability": [
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.96,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
     "experience_years": 7
   },
   {
-    "id": "OFC-015",
-    "name": "Nando Susanto",
+    "id": "SEC-009",
+    "name": "Irfan Purnama",
+    "skills": [
+      "surveillance",
+      "patrol",
+      "emergency_response"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.66,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 11
+  },
+  {
+    "id": "SEC-010",
+    "name": "Joko Ramadhan",
     "skills": [
       "patrol",
-      "emergency_response",
-      "crowd_control",
-      "surveillance"
+      "surveillance",
+      "customer_service"
     ],
     "availability": [
       "Senin",
@@ -318,16 +208,123 @@
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.57,
+    "performance_score": 0.91,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 6
+  },
+  {
+    "id": "SEC-011",
+    "name": "Kurniawan Surya",
+    "skills": [
+      "customer_service",
+      "surveillance"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Sabtu"
+    ],
+    "performance_score": 0.95,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
     "experience_years": 5
   },
   {
-    "id": "OFC-016",
-    "name": "Oka Setiawan",
+    "id": "SEC-012",
+    "name": "Lukman Putra",
     "skills": [
-      "crowd_control",
+      "surveillance",
+      "patrol",
+      "emergency_response",
+      "customer_service"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.97,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 5
+  },
+  {
+    "id": "SEC-013",
+    "name": "Maulana Firmansyah",
+    "skills": [
+      "patrol",
+      "emergency_response"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.86,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 9
+  },
+  {
+    "id": "SEC-014",
+    "name": "Nando Wibowo",
+    "skills": [
+      "customer_service",
+      "emergency_response"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 1.0,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 11
+  },
+  {
+    "id": "SEC-015",
+    "name": "Oka Susanto",
+    "skills": [
+      "emergency_response",
+      "customer_service",
+      "surveillance"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Jumat",
+      "Minggu"
+    ],
+    "performance_score": 0.84,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 4
+  },
+  {
+    "id": "SEC-016",
+    "name": "Prayoga Hakim",
+    "skills": [
+      "surveillance",
+      "patrol",
+      "customer_service",
       "emergency_response"
     ],
     "availability": [
@@ -338,20 +335,20 @@
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.58,
-    "max_hours_per_week": 56,
+    "performance_score": 0.71,
+    "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
     "experience_years": 8
   },
   {
-    "id": "OFC-017",
-    "name": "Gunawan Ibrahim",
+    "id": "SEC-017",
+    "name": "Rizky Suryadi",
     "skills": [
-      "patrol",
-      "crowd_control",
-      "surveillance"
+      "surveillance",
+      "customer_service"
     ],
     "availability": [
+      "Senin",
       "Selasa",
       "Rabu",
       "Kamis",
@@ -359,105 +356,37 @@
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.58,
+    "performance_score": 0.64,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 4
+    "experience_years": 7
   },
   {
-    "id": "OFC-018",
-    "name": "Budi Permana",
+    "id": "SEC-018",
+    "name": "Slamet Pratama",
     "skills": [
-      "patrol",
       "emergency_response",
       "surveillance",
-      "crowd_control"
+      "customer_service"
     ],
     "availability": [
       "Senin",
       "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Minggu"
-    ],
-    "performance_score": 0.93,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 10
-  },
-  {
-    "id": "OFC-019",
-    "name": "Cahyo Budiman",
-    "skills": [
-      "crowd_control",
-      "patrol"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
       "Jumat",
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.83,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 15
-  },
-  {
-    "id": "OFC-020",
-    "name": "Irfan Kurniawan",
-    "skills": [
-      "emergency_response",
-      "patrol",
-      "surveillance",
-      "crowd_control"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.5,
+    "performance_score": 0.89,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
     "experience_years": 2
   },
   {
-    "id": "OFC-021",
-    "name": "Slamet Kurniawan",
+    "id": "SEC-019",
+    "name": "Taufik Permana",
     "skills": [
-      "emergency_response",
-      "patrol",
       "surveillance",
-      "crowd_control"
-    ],
-    "availability": [
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.81,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 11
-  },
-  {
-    "id": "OFC-022",
-    "name": "Candra Pratama",
-    "skills": [
-      "patrol",
-      "crowd_control",
-      "surveillance"
+      "patrol"
     ],
     "availability": [
       "Senin",
@@ -465,103 +394,122 @@
       "Rabu",
       "Kamis",
       "Jumat",
-      "Sabtu"
+      "Sabtu",
+      "Minggu"
     ],
-    "performance_score": 0.8,
+    "performance_score": 0.95,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 4
+    "experience_years": 2
   },
   {
-    "id": "OFC-023",
+    "id": "SEC-020",
+    "name": "Umar Kusuma",
+    "skills": [
+      "patrol",
+      "emergency_response",
+      "customer_service"
+    ],
+    "availability": [
+      "Selasa",
+      "Kamis",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.79,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 7
+  },
+  {
+    "id": "SEC-021",
     "name": "Wahyu Arifin",
     "skills": [
-      "crowd_control",
       "surveillance",
-      "patrol"
+      "emergency_response"
     ],
     "availability": [
-      "Senin",
       "Selasa",
       "Rabu",
       "Kamis",
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.89,
+    "performance_score": 0.88,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 3
+    "experience_years": 12
   },
   {
-    "id": "OFC-024",
-    "name": "Zaki Susanto",
+    "id": "SEC-022",
+    "name": "Yusuf Budiman",
     "skills": [
-      "crowd_control",
       "emergency_response",
       "patrol",
+      "customer_service",
       "surveillance"
     ],
     "availability": [
       "Senin",
       "Selasa",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.71,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 5
-  },
-  {
-    "id": "OFC-025",
-    "name": "Gilang Gunardi",
-    "skills": [
-      "emergency_response",
-      "patrol"
-    ],
-    "availability": [
-      "Senin",
       "Rabu",
+      "Jumat",
+      "Sabtu",
+      "Minggu"
+    ],
+    "performance_score": 0.62,
+    "max_hours_per_week": 48,
+    "consecutive_days_limit": 5,
+    "experience_years": 10
+  },
+  {
+    "id": "SEC-023",
+    "name": "Zaki Hartono",
+    "skills": [
+      "surveillance",
+      "patrol",
+      "customer_service"
+    ],
+    "availability": [
+      "Senin",
+      "Selasa",
       "Kamis",
       "Jumat",
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.96,
+    "performance_score": 0.98,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 14
+    "experience_years": 10
   },
   {
-    "id": "OFC-026",
-    "name": "Fajar Gunardi",
+    "id": "SEC-024",
+    "name": "Aldi Cahyadi",
     "skills": [
-      "crowd_control",
-      "patrol"
+      "patrol",
+      "customer_service"
     ],
     "availability": [
-      "Senin",
       "Selasa",
       "Rabu",
       "Kamis",
       "Jumat",
       "Sabtu"
     ],
-    "performance_score": 0.89,
+    "performance_score": 0.68,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 7
+    "experience_years": 12
   },
   {
-    "id": "OFC-027",
-    "name": "Dimas Wijaya",
+    "id": "SEC-025",
+    "name": "Bagas Darmawan",
     "skills": [
       "surveillance",
-      "patrol",
-      "crowd_control"
+      "emergency_response",
+      "customer_service"
     ],
     "availability": [
       "Senin",
@@ -571,75 +519,9 @@
       "Sabtu",
       "Minggu"
     ],
-    "performance_score": 0.7,
+    "performance_score": 0.6,
     "max_hours_per_week": 48,
     "consecutive_days_limit": 5,
-    "experience_years": 14
-  },
-  {
-    "id": "OFC-028",
-    "name": "Cahyo Fadillah",
-    "skills": [
-      "emergency_response",
-      "crowd_control",
-      "surveillance"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.55,
-    "max_hours_per_week": 56,
-    "consecutive_days_limit": 5,
-    "experience_years": 6
-  },
-  {
-    "id": "OFC-029",
-    "name": "Zaki Gunardi",
-    "skills": [
-      "crowd_control",
-      "emergency_response",
-      "patrol"
-    ],
-    "availability": [
-      "Senin",
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.76,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 6
-  },
-  {
-    "id": "OFC-030",
-    "name": "Nando Saputra",
-    "skills": [
-      "emergency_response",
-      "crowd_control",
-      "surveillance",
-      "patrol"
-    ],
-    "availability": [
-      "Selasa",
-      "Rabu",
-      "Kamis",
-      "Jumat",
-      "Sabtu",
-      "Minggu"
-    ],
-    "performance_score": 0.78,
-    "max_hours_per_week": 48,
-    "consecutive_days_limit": 5,
-    "experience_years": 7
+    "experience_years": 10
   }
 ]

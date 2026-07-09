@@ -375,38 +375,238 @@ class CPSolver:
         return sorted(domain, key=lambda oid: shift_count(oid))
     
     # ═══════════════════════════════════════════════════════════
-    # MAIN SOLVER (Backtracking Search)
+    # SOLVERS (CP, Simple, Greedy)
     # ═══════════════════════════════════════════════════════════
-    
-    def solve(self):
+
+
+    def solve_optimized(self):
         """
-        Jalankan CP Solver.
-        
-        Algoritma:
-        1. Generate daftar slot yang perlu diisi (C5: Min Officers)
-        2. Untuk setiap slot, hitung domain (satpam eligible)
-        3. Pilih satpam (value ordering: fairness-first)
-        4. Assign dan propagasi constraint
-        5. Jika deadlock → backtrack
-        6. Ulangi sampai semua slot terisi
-        
-        Returns:
-            tuple: (schedule, stats, constraint_log)
+        True CP Solver dengan Recursive Backtracking, Forward Checking (domain filtering),
+        MRV Heuristic (diimplementasikan via Static Variable Ordering berdasarkan ukuran domain awal),
+        dan LCV (Least Constraining Value / Fairness) untuk value ordering.
         """
         start_time = time.time()
+        self.stats = {
+            'backtracks': 0,
+            'assignments': 0,
+            'propagations': 0,
+            'constraint_checks': 0,
+            'solve_time': 0,
+            'slots_total': 0,
+            'slots_filled': 0
+        }
         
-        print("\n  🔧 Inisialisasi solver...")
+        # Reset logs
+        for k in self.constraint_log:
+            self.constraint_log[k] = {'checks': 0, 'pruned': 0}
+            
+        # Inisialisasi jadwal kosong
+        schedule = {}
+        for day in self.days:
+            schedule[day] = {}
+            for shift in self.shifts:
+                schedule[day][shift] = {}
+                for loc_id in self.location_ids:
+                    schedule[day][shift][loc_id] = []
+                    
+        # List of variables: (day, shift, loc_id, index_in_location)
+        variables = []
+        for day in self.days:
+            for shift in self.shifts:
+                for loc_id in self.location_ids:
+                    min_req = self.locations_dict[loc_id]['min_officers']
+                    for idx in range(min_req):
+                        variables.append((day, shift, loc_id, idx))
+                        
+        self.stats['slots_total'] = len(variables)
         
-        # Hitung total slot yang perlu diisi
+        # SVO: Hitung kapasitas domain awal secara statis (Availability & Skill Match)
+        # untuk mengurutkan slot yang paling kritis (MRV Heuristic).
+        def get_static_domain_size(var):
+            d_day, d_shift, d_loc_id, d_idx = var
+            count = 0
+            for oid in self.officer_ids:
+                # Cek availability
+                if d_day not in self.officers_dict[oid].get('availability', []):
+                    continue
+                # Cek skill match
+                loc = self.locations_dict[d_loc_id]
+                required = set(loc.get('required_skills', []))
+                ofc_skills = set(self.officers_dict[oid].get('skills', []))
+                if required and not required.intersection(ofc_skills):
+                    continue
+                count += 1
+            return count
+            
+        # Urutkan variabel: domain terkecil didahulukan (SVO-MRV)
+        variables.sort(key=get_static_domain_size)
+        
+        self.opt_limit_reached = False
+        def backtrack(var_idx):
+            if self.opt_limit_reached:
+                return None
+            if var_idx >= len(variables):
+                return schedule
+                
+            if self.stats['backtracks'] >= 5000:
+                self.opt_limit_reached = True
+                return None
+                
+            day, shift, loc_id, idx = variables[var_idx]
+            
+            # Hitung domain dinamis untuk variabel saat ini (Forward Checking)
+            domain = self.compute_domain(day, shift, loc_id, schedule)
+            if not domain:
+                self.stats['backtracks'] += 1
+                return None
+                
+            # LCV: Urutkan satpam berdasarkan jumlah shift kerja saat ini (Fairness)
+            ordered_domain = self.order_values(domain, schedule)
+            
+            for officer_id in ordered_domain:
+                if self.opt_limit_reached:
+                    return None
+                # Assign
+                schedule[day][shift][loc_id].append(officer_id)
+                self.stats['assignments'] += 1
+                
+                # Recurse
+                result = backtrack(var_idx + 1)
+                if result is not None:
+                    return result
+                    
+                # Backtrack
+                schedule[day][shift][loc_id].remove(officer_id)
+                
+            return None
+            
+        print("\n  🔧 Menjalankan CP Solver (Optimized: Backtracking + FC + MRV + LCV)...")
+        result_schedule = backtrack(0)
+        self.stats['solve_time'] = round(time.time() - start_time, 4)
+        
+        if result_schedule:
+            self.stats['slots_filled'] = len(variables)
+            print(f"     ✓ Solver sukses dalam {self.stats['solve_time']} detik.")
+            return result_schedule, self.stats, self.constraint_log
+        else:
+            print("     ⚠️ Solver gagal menemukan solusi valid.")
+            return None, self.stats, self.constraint_log
+
+
+    def solve_simple_backtracking(self, max_backtracks=5000):
+        """
+        Simple Backtracking Solver.
+        - No MRV (chronological variable ordering)
+        - No LCV/Fairness (sequential officer ordering)
+        - Consistent check at assignment
+        - Max backtracks limit to prevent infinite loops
+        """
+        start_time = time.time()
+        self.stats = {
+            'backtracks': 0,
+            'assignments': 0,
+            'propagations': 0,
+            'constraint_checks': 0,
+            'solve_time': 0,
+            'slots_total': 0,
+            'slots_filled': 0
+        }
+        
+        # Reset logs
+        for k in self.constraint_log:
+            self.constraint_log[k] = {'checks': 0, 'pruned': 0}
+            
+        # Inisialisasi jadwal kosong
+        schedule = {}
+        for day in self.days:
+            schedule[day] = {}
+            for shift in self.shifts:
+                schedule[day][shift] = {}
+                for loc_id in self.location_ids:
+                    schedule[day][shift][loc_id] = []
+                    
+        # List of variables: chronological order
+        variables = []
+        for day in self.days:
+            for shift in self.shifts:
+                for loc_id in self.location_ids:
+                    min_req = self.locations_dict[loc_id]['min_officers']
+                    for idx in range(min_req):
+                        variables.append((day, shift, loc_id, idx))
+                        
+        self.stats['slots_total'] = len(variables)
+        
+        self.simple_limit_reached = False
+        def backtrack(var_idx):
+            if self.simple_limit_reached:
+                return None
+            if var_idx >= len(variables):
+                return schedule
+                
+            if self.stats['backtracks'] >= max_backtracks:
+                self.simple_limit_reached = True
+                return None
+                
+            day, shift, loc_id, idx = variables[var_idx]
+            
+            # Try officers in static order (SEC-001, SEC-002, ...)
+            for officer_id in self.officer_ids:
+                if self.simple_limit_reached:
+                    return None
+                valid, _ = self.is_consistent(officer_id, day, shift, loc_id, schedule)
+                if valid:
+                    # Assign
+                    schedule[day][shift][loc_id].append(officer_id)
+                    self.stats['assignments'] += 1
+                    
+                    # Recurse
+                    result = backtrack(var_idx + 1)
+                    if result is not None:
+                        return result
+                        
+                    # Backtrack
+                    schedule[day][shift][loc_id].remove(officer_id)
+                    self.stats['backtracks'] += 1
+                    
+            return None
+            
+        print("\n  🔧 Menjalankan CP Solver (Baseline: Simple Backtracking)...")
+        result_schedule = backtrack(0)
+        self.stats['solve_time'] = round(time.time() - start_time, 4)
+        
+        if result_schedule:
+            self.stats['slots_filled'] = len(variables)
+            print(f"     ✓ Solver sukses dalam {self.stats['solve_time']} detik.")
+            return result_schedule, self.stats, self.constraint_log
+        else:
+            print(f"     ⚠️ Solver gagal (Timeout/Limit Backtracks {self.stats['backtracks']}).")
+            return None, self.stats, self.constraint_log
+
+    def solve_greedy(self):
+        """
+        Greedy Constructive Solver (UTS version).
+        Mengisi slot satu per satu secara sekuensial tanpa rekursi mundur.
+        """
+        start_time = time.time()
+        self.stats = {
+            'backtracks': 0,
+            'assignments': 0,
+            'propagations': 0,
+            'constraint_checks': 0,
+            'solve_time': 0,
+            'slots_total': 0,
+            'slots_filled': 0
+        }
+        
+        # Reset logs
+        for k in self.constraint_log:
+            self.constraint_log[k] = {'checks': 0, 'pruned': 0}
+            
         total_slots = 0
         for loc in self.locations:
             if loc['min_officers'] > 0:
                 total_slots += loc['min_officers'] * len(self.shifts) * len(self.days)
         self.stats['slots_total'] = total_slots
-        
-        print(f"  Total slot yang perlu diisi: {total_slots}")
-        print(f"  Satpam tersedia: {len(self.officer_ids)}")
-        print()
         
         # Inisialisasi jadwal kosong
         schedule = {}
@@ -417,32 +617,20 @@ class CPSolver:
                 for loc_id in self.location_ids:
                     schedule[day][shift][loc_id] = []
         
-        # ─── SOLVING ─────────────────────────────────────────
-        print("  📐 Menjalankan Constraint Programming Solver...")
-        print("     Metode: Backtracking + Forward Checking + MRV")
-        print()
-        
-        # Iterasi per hari dan shift
+        print("\n  🔧 Menjalankan CP Solver (Baseline: Greedy Constructive)...")
         filled = 0
-        for day_idx, day in enumerate(self.days):
+        for day in self.days:
             for shift in self.shifts:
-                # Kumpulkan semua lokasi yang butuh satpam di slot ini
                 for loc_id in self.location_ids:
                     loc = self.locations_dict[loc_id]
                     min_req = loc['min_officers']
-                    
                     if min_req == 0:
                         continue
                     
-                    # Isi sampai minimum terpenuhi
                     while len(schedule[day][shift][loc_id]) < min_req:
-                        # Compute domain (constraint propagation)
                         domain = self.compute_domain(day, shift, loc_id, schedule)
-                        
                         if not domain:
-                            # Domain kosong - tidak bisa diisi
                             self.stats['backtracks'] += 1
-                            print(f"     ⚠️ Backtrack: {day}/{shift}/{loc_id} - domain kosong")
                             break
                         
                         # Value ordering: pilih satpam dengan shift paling sedikit
@@ -469,6 +657,11 @@ class CPSolver:
         print(f"     Slot terisi : {filled}/{total_slots}")
         
         return schedule, self.stats, self.constraint_log
+
+    def solve(self):
+        """Default solver: Optimized CP."""
+        return self.solve_optimized()
+
     
     # ═══════════════════════════════════════════════════════════
     # VALIDATION (Verifikasi Hasil)
@@ -486,6 +679,30 @@ class CPSolver:
             'total_violations': 0,
             'constraints': {}
         }
+        
+        if not schedule:
+            results = {
+                'is_valid': False,
+                'total_violations': self.stats.get('slots_total', 126),
+                'constraints': {}
+            }
+            c_info = {
+                'max_hours': 'Maks Jam Kerja (48 jam/minggu)',
+                'rest_period': 'Periode Istirahat (8 jam)',
+                'consecutive_days': 'Hari Kerja Berturut-turut (maks 5)',
+                'day_off': 'Hari Libur Minimum (1 hari/minggu)',
+                'min_officers': 'Satpam Minimum per Pos',
+                'skill_match': 'Kesesuaian Keahlian',
+                'availability': 'Ketersediaan Satpam',
+                'no_double_shift': 'Tidak Double Shift'
+            }
+            for k, v in c_info.items():
+                results['constraints'][k] = {
+                    'name': v,
+                    'violations': 1,
+                    'status': '❌'
+                }
+            return results
         
         # C1: Max Hours
         c1_violations = 0
@@ -639,6 +856,23 @@ class CPSolver:
     def get_officer_statistics(self, schedule):
         """Hitung statistik per satpam."""
         stats = []
+        if not schedule:
+            for ofc in self.officers:
+                stats.append({
+                    'officer_id': ofc['id'],
+                    'name': ofc['name'],
+                    'total_shifts': 0,
+                    'total_hours': 0,
+                    'shift_distribution': {'PAGI': 0, 'SIANG': 0, 'MALAM': 0},
+                    'location_distribution': {},
+                    'working_days': 0,
+                    'days_off': 7,
+                    'performance_score': ofc.get('performance_score', 0),
+                    'skills': ofc.get('skills', []),
+                    'max_hours': ofc.get('max_hours_per_week', 48)
+                })
+            return stats
+            
         for ofc in self.officers:
             oid = ofc['id']
             shift_counts = {'PAGI': 0, 'SIANG': 0, 'MALAM': 0}
@@ -672,6 +906,9 @@ class CPSolver:
     
     def get_fairness_score(self, schedule):
         """Hitung skor keadilan (0-1). Std rendah = skor tinggi."""
+        if not schedule:
+            return 0.0
+            
         import math
         counts = []
         for oid in self.officer_ids:
@@ -695,6 +932,9 @@ class CPSolver:
     
     def get_coverage_score(self, schedule):
         """Hitung persentase slot yang terpenuhi."""
+        if not schedule:
+            return 0.0
+            
         total = 0
         fulfilled = 0
         for day in self.days:

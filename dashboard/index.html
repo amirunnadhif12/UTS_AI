@@ -45,6 +45,10 @@
                 <span class="nav-icon">⚙️</span>
                 <span class="nav-label">Analisis CP</span>
             </li>
+            <li class="nav-item" data-tab="perbandingan">
+                <span class="nav-icon">⚖️</span>
+                <span class="nav-label">Perbandingan Metode</span>
+            </li>
         </ul>
         
         <div class="sidebar-footer">
@@ -191,6 +195,56 @@
                         </thead>
                         <tbody></tbody>
                     </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ─── TAB 5: PERBANDINGAN METODE ─── -->
+        <section class="tab-content" id="tab-perbandingan">
+            <h1 class="page-title">⚖️ Perbandingan Metode &amp; Skenario</h1>
+            
+            <div class="card">
+                <h3 class="card-title">Analisis Perbandingan Kinerja Solver</h3>
+                <p style="color:#94a3b8;font-size:0.9rem;margin-bottom:1.5rem;line-height:1.6;">
+                    Tabel di bawah menyajikan metrik performa masing-masing solver di bawah tiga skenario pengujian:<br>
+                    • <strong>Skenario 1 (Kondisi Normal):</strong> 25 satpam (kapasitas longgar, slack 19%).<br>
+                    • <strong>Skenario 2 (Kondisi Ketat):</strong> 22 satpam (kapasitas sangat ketat).<br>
+                    • <strong>Skenario 3 (Re-scheduling Darurat):</strong> 25 satpam, namun 5 satpam izin mendadak di hari Rabu &amp; Kamis.
+                </p>
+                
+                <div class="table-container">
+                    <table class="data-table" id="comparisonTable">
+                        <thead>
+                            <tr>
+                                <th>Skenario</th>
+                                <th>Metode Solver</th>
+                                <th>Solve Time</th>
+                                <th>Backtracks</th>
+                                <th>Constraint Checks</th>
+                                <th>Coverage</th>
+                                <th>Fairness</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Diisi JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="grid-2col">
+                <div class="card">
+                    <h3 class="card-title">Waktu Eksekusi (Solve Time - Detik)</h3>
+                    <div style="height: 300px; position: relative;">
+                        <canvas id="chartCompareTime"></canvas>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Metrik Kualitas Jadwal (Skenario 1)</h3>
+                    <div style="height: 300px; position: relative;">
+                        <canvas id="chartCompareScores"></canvas>
+                    </div>
                 </div>
             </div>
         </section>

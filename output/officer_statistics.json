@@ -2,20 +2,21 @@
   {
     "officer_id": "SEC-001",
     "name": "Ahmad Prasetyo",
-    "total_shifts": 6,
-    "total_hours": 48,
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 2,
-      "SIANG": 3,
+      "PAGI": 3,
+      "SIANG": 1,
       "MALAM": 1
     },
     "location_distribution": {
-      "Pintu Masuk Utama & Lobby": 1,
-      "Area Parkir Basement": 3,
-      "Area ATM & Money Changer": 2
+      "Area Parkir Basement": 2,
+      "Food Court Lt. 3": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Area ATM & Money Changer": 1
     },
-    "working_days": 6,
-    "days_off": 1,
+    "working_days": 5,
+    "days_off": 2,
     "performance_score": 0.61,
     "skills": [
       "patrol",
@@ -28,21 +29,19 @@
   {
     "officer_id": "SEC-002",
     "name": "Budi Wijaya",
-    "total_shifts": 6,
-    "total_hours": 48,
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 3
+      "PAGI": 2,
+      "SIANG": 3,
+      "MALAM": 0
     },
     "location_distribution": {
-      "Food Court Lt. 3": 2,
-      "Pintu Masuk Utama & Lobby": 1,
-      "Zona Perhiasan & Luxury": 1,
-      "Zona Elektronik & Gadget": 2
+      "Pintu Masuk Utama & Lobby": 2,
+      "Zona Elektronik & Gadget": 3
     },
-    "working_days": 6,
-    "days_off": 1,
+    "working_days": 5,
+    "days_off": 2,
     "performance_score": 0.92,
     "skills": [
       "surveillance",
@@ -53,20 +52,20 @@
   {
     "officer_id": "SEC-003",
     "name": "Cahyo Saputra",
-    "total_shifts": 6,
-    "total_hours": 48,
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 3
+      "PAGI": 5,
+      "SIANG": 0,
+      "MALAM": 0
     },
     "location_distribution": {
-      "Zona Elektronik & Gadget": 3,
-      "Area ATM & Money Changer": 1,
-      "Zona Perhiasan & Luxury": 2
+      "Zona Perhiasan & Luxury": 3,
+      "Zona Elektronik & Gadget": 1,
+      "Area ATM & Money Changer": 1
     },
-    "working_days": 6,
-    "days_off": 1,
+    "working_days": 5,
+    "days_off": 2,
     "performance_score": 0.64,
     "skills": [
       "emergency_response",
@@ -80,14 +79,15 @@
     "total_shifts": 6,
     "total_hours": 48,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 2,
+      "PAGI": 0,
+      "SIANG": 3,
       "MALAM": 3
     },
     "location_distribution": {
-      "Area Parkir Basement": 3,
+      "Area Parkir Basement": 2,
       "Zona Perhiasan & Luxury": 1,
-      "Area ATM & Money Changer": 2
+      "Area ATM & Money Changer": 2,
+      "Pintu Masuk Utama & Lobby": 1
     },
     "working_days": 6,
     "days_off": 1,
@@ -106,14 +106,14 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
+      "PAGI": 0,
       "SIANG": 2,
-      "MALAM": 2
+      "MALAM": 3
     },
     "location_distribution": {
-      "Area ATM & Money Changer": 2,
-      "Food Court Lt. 3": 1,
-      "Pintu Masuk Utama & Lobby": 2
+      "Area Parkir Basement": 2,
+      "Pintu Masuk Utama & Lobby": 1,
+      "Food Court Lt. 3": 2
     },
     "working_days": 5,
     "days_off": 2,
@@ -132,13 +132,14 @@
     "total_hours": 40,
     "shift_distribution": {
       "PAGI": 3,
-      "SIANG": 1,
-      "MALAM": 1
+      "SIANG": 2,
+      "MALAM": 0
     },
     "location_distribution": {
-      "Pintu Masuk Utama & Lobby": 2,
-      "Food Court Lt. 3": 1,
-      "Area Parkir Basement": 2
+      "Zona Perhiasan & Luxury": 2,
+      "Area Parkir Basement": 1,
+      "Pintu Masuk Utama & Lobby": 1,
+      "Zona Elektronik & Gadget": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -157,14 +158,16 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 1,
-      "MALAM": 3
+      "PAGI": 0,
+      "SIANG": 3,
+      "MALAM": 2
     },
     "location_distribution": {
-      "Zona Perhiasan & Luxury": 2,
-      "Pintu Masuk Utama & Lobby": 1,
-      "Food Court Lt. 3": 2
+      "Food Court Lt. 3": 1,
+      "Area ATM & Money Changer": 1,
+      "Area Parkir Basement": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Zona Perhiasan & Luxury": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -181,13 +184,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 3,
-      "SIANG": 1,
-      "MALAM": 1
+      "PAGI": 0,
+      "SIANG": 2,
+      "MALAM": 3
     },
     "location_distribution": {
-      "Area Parkir Basement": 2,
-      "Zona Elektronik & Gadget": 3
+      "Zona Elektronik & Gadget": 2,
+      "Area Parkir Basement": 1,
+      "Zona Perhiasan & Luxury": 1,
+      "Pintu Masuk Utama & Lobby": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -211,8 +216,9 @@
     },
     "location_distribution": {
       "Pintu Masuk Utama & Lobby": 1,
-      "Area Parkir Basement": 3,
-      "Area ATM & Money Changer": 1
+      "Food Court Lt. 3": 1,
+      "Area Parkir Basement": 2,
+      "Zona Perhiasan & Luxury": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -230,14 +236,14 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
+      "PAGI": 0,
       "SIANG": 2,
-      "MALAM": 2
+      "MALAM": 3
     },
     "location_distribution": {
-      "Area Parkir Basement": 1,
-      "Food Court Lt. 3": 1,
-      "Zona Perhiasan & Luxury": 3
+      "Food Court Lt. 3": 2,
+      "Area Parkir Basement": 2,
+      "Area ATM & Money Changer": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -256,13 +262,13 @@
     "total_hours": 40,
     "shift_distribution": {
       "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 2
+      "SIANG": 4,
+      "MALAM": 0
     },
     "location_distribution": {
-      "Food Court Lt. 3": 1,
-      "Zona Elektronik & Gadget": 1,
-      "Area ATM & Money Changer": 3
+      "Zona Elektronik & Gadget": 2,
+      "Zona Perhiasan & Luxury": 1,
+      "Food Court Lt. 3": 2
     },
     "working_days": 5,
     "days_off": 2,
@@ -279,14 +285,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 2
+      "PAGI": 0,
+      "SIANG": 1,
+      "MALAM": 4
     },
     "location_distribution": {
-      "Zona Elektronik & Gadget": 2,
-      "Zona Perhiasan & Luxury": 1,
-      "Pintu Masuk Utama & Lobby": 2
+      "Area ATM & Money Changer": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Area Parkir Basement": 2,
+      "Pintu Masuk Utama & Lobby": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -305,13 +312,14 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 2
+      "PAGI": 4,
+      "SIANG": 0,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Area ATM & Money Changer": 3,
-      "Area Parkir Basement": 2
+      "Area ATM & Money Changer": 2,
+      "Area Parkir Basement": 1,
+      "Food Court Lt. 3": 2
     },
     "working_days": 5,
     "days_off": 2,
@@ -328,13 +336,13 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 2
+      "PAGI": 5,
+      "SIANG": 0,
+      "MALAM": 0
     },
     "location_distribution": {
-      "Pintu Masuk Utama & Lobby": 2,
-      "Food Court Lt. 3": 3
+      "Pintu Masuk Utama & Lobby": 4,
+      "Food Court Lt. 3": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -348,21 +356,21 @@
   {
     "officer_id": "SEC-015",
     "name": "Oka Susanto",
-    "total_shifts": 4,
-    "total_hours": 32,
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 3,
+      "PAGI": 2,
       "SIANG": 1,
-      "MALAM": 0
+      "MALAM": 2
     },
     "location_distribution": {
-      "Zona Perhiasan & Luxury": 1,
+      "Zona Perhiasan & Luxury": 2,
+      "Pintu Masuk Utama & Lobby": 1,
       "Zona Elektronik & Gadget": 1,
-      "Food Court Lt. 3": 1,
-      "Pintu Masuk Utama & Lobby": 1
+      "Area ATM & Money Changer": 1
     },
-    "working_days": 4,
-    "days_off": 3,
+    "working_days": 5,
+    "days_off": 2,
     "performance_score": 0.84,
     "skills": [
       "emergency_response",
@@ -377,14 +385,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 2,
-      "SIANG": 1,
+      "PAGI": 1,
+      "SIANG": 2,
       "MALAM": 2
     },
     "location_distribution": {
-      "Area Parkir Basement": 1,
-      "Zona Perhiasan & Luxury": 2,
-      "Zona Elektronik & Gadget": 2
+      "Zona Elektronik & Gadget": 2,
+      "Food Court Lt. 3": 1,
+      "Zona Perhiasan & Luxury": 1,
+      "Area ATM & Money Changer": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -404,13 +413,14 @@
     "total_hours": 40,
     "shift_distribution": {
       "PAGI": 1,
-      "SIANG": 2,
-      "MALAM": 2
+      "SIANG": 1,
+      "MALAM": 3
     },
     "location_distribution": {
-      "Food Court Lt. 3": 2,
+      "Zona Perhiasan & Luxury": 2,
+      "Pintu Masuk Utama & Lobby": 1,
       "Area ATM & Money Changer": 1,
-      "Zona Perhiasan & Luxury": 2
+      "Zona Elektronik & Gadget": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -424,20 +434,21 @@
   {
     "officer_id": "SEC-018",
     "name": "Slamet Pratama",
-    "total_shifts": 4,
-    "total_hours": 32,
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
       "PAGI": 3,
-      "SIANG": 0,
+      "SIANG": 1,
       "MALAM": 1
     },
     "location_distribution": {
+      "Food Court Lt. 3": 2,
+      "Zona Perhiasan & Luxury": 1,
       "Zona Elektronik & Gadget": 1,
-      "Pintu Masuk Utama & Lobby": 2,
-      "Food Court Lt. 3": 1
+      "Pintu Masuk Utama & Lobby": 1
     },
-    "working_days": 4,
-    "days_off": 3,
+    "working_days": 5,
+    "days_off": 2,
     "performance_score": 0.89,
     "skills": [
       "emergency_response",
@@ -452,15 +463,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 0,
-      "SIANG": 3,
-      "MALAM": 2
+      "PAGI": 2,
+      "SIANG": 2,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Zona Perhiasan & Luxury": 1,
-      "Pintu Masuk Utama & Lobby": 1,
       "Area ATM & Money Changer": 2,
-      "Area Parkir Basement": 1
+      "Area Parkir Basement": 1,
+      "Zona Elektronik & Gadget": 1,
+      "Food Court Lt. 3": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -477,15 +488,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 4,
-      "SIANG": 1,
-      "MALAM": 0
+      "PAGI": 2,
+      "SIANG": 2,
+      "MALAM": 1
     },
     "location_distribution": {
-      "Food Court Lt. 3": 2,
-      "Pintu Masuk Utama & Lobby": 1,
       "Area Parkir Basement": 1,
-      "Area ATM & Money Changer": 1
+      "Pintu Masuk Utama & Lobby": 1,
+      "Area ATM & Money Changer": 2,
+      "Food Court Lt. 3": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -504,11 +515,12 @@
     "total_hours": 40,
     "shift_distribution": {
       "PAGI": 2,
-      "SIANG": 2,
-      "MALAM": 1
+      "SIANG": 1,
+      "MALAM": 2
     },
     "location_distribution": {
-      "Zona Elektronik & Gadget": 5
+      "Area ATM & Money Changer": 2,
+      "Zona Perhiasan & Luxury": 3
     },
     "working_days": 5,
     "days_off": 2,
@@ -525,15 +537,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 2,
-      "SIANG": 2,
+      "PAGI": 1,
+      "SIANG": 3,
       "MALAM": 1
     },
     "location_distribution": {
       "Area ATM & Money Changer": 1,
+      "Zona Elektronik & Gadget": 2,
       "Area Parkir Basement": 1,
-      "Zona Elektronik & Gadget": 1,
-      "Zona Perhiasan & Luxury": 2
+      "Pintu Masuk Utama & Lobby": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -552,15 +564,15 @@
     "total_shifts": 5,
     "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 4,
-      "SIANG": 0,
-      "MALAM": 1
+      "PAGI": 0,
+      "SIANG": 3,
+      "MALAM": 2
     },
     "location_distribution": {
-      "Zona Perhiasan & Luxury": 2,
-      "Area Parkir Basement": 1,
       "Area ATM & Money Changer": 1,
-      "Pintu Masuk Utama & Lobby": 1
+      "Food Court Lt. 3": 2,
+      "Area Parkir Basement": 1,
+      "Zona Perhiasan & Luxury": 1
     },
     "working_days": 5,
     "days_off": 2,
@@ -575,19 +587,20 @@
   {
     "officer_id": "SEC-024",
     "name": "Aldi Cahyadi",
-    "total_shifts": 4,
-    "total_hours": 32,
+    "total_shifts": 5,
+    "total_hours": 40,
     "shift_distribution": {
-      "PAGI": 0,
-      "SIANG": 3,
-      "MALAM": 1
+      "PAGI": 2,
+      "SIANG": 0,
+      "MALAM": 3
     },
     "location_distribution": {
       "Pintu Masuk Utama & Lobby": 3,
-      "Food Court Lt. 3": 1
+      "Food Court Lt. 3": 1,
+      "Area Parkir Basement": 1
     },
-    "working_days": 4,
-    "days_off": 3,
+    "working_days": 5,
+    "days_off": 2,
     "performance_score": 0.68,
     "skills": [
       "patrol",
@@ -606,9 +619,11 @@
       "MALAM": 2
     },
     "location_distribution": {
-      "Area ATM & Money Changer": 1,
+      "Zona Elektronik & Gadget": 1,
       "Zona Perhiasan & Luxury": 1,
-      "Food Court Lt. 3": 3
+      "Area ATM & Money Changer": 1,
+      "Food Court Lt. 3": 1,
+      "Pintu Masuk Utama & Lobby": 1
     },
     "working_days": 5,
     "days_off": 2,

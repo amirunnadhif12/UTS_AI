@@ -42,6 +42,7 @@ function initDashboard() {
     renderConstraintChecksChart();
     renderPruningChart();
     renderConstraintTable();
+    renderComparisonTab();
     setupNavigation();
     setupShiftSelector();
 }
@@ -411,5 +412,147 @@ function renderConstraintTable() {
     }).join('');
 }
 
+function renderComparisonTab() {
+    const comparisons = DATA.comparisons || {};
+    const tbody = document.getElementById('comparisonTable').querySelector('tbody');
+    
+    const scenarioNames = {
+        'scenario_1': 'Skenario 1 (Kondisi Normal)',
+        'scenario_2': 'Skenario 2 (Kondisi Ketat)',
+        'scenario_3': 'Skenario 3 (Re-scheduling)'
+    };
+    
+    let html = '';
+    Object.entries(comparisons).forEach(([scenKey, methods]) => {
+        let isFirst = true;
+        const methodsCount = Object.keys(methods).length;
+        Object.entries(methods).forEach(([methodKey, stats]) => {
+            const timeVal = stats.solve_time !== null ? `${stats.solve_time.toFixed(4)}s` : 'N/A';
+            const backtracks = stats.backtracks !== null ? stats.backtracks.toLocaleString() : 'N/A';
+            const checks = stats.constraint_checks !== null ? stats.constraint_checks.toLocaleString() : 'N/A';
+            const coverage = `${((stats.coverage || 0) * 100).toFixed(0)}%`;
+            const fairness = `${((stats.fairness || 0) * 100).toFixed(0)}%`;
+            
+            let statusText = '❌ Gagal';
+            let statusStyle = 'rgba(239, 68, 68, 0.15); color: #ef4444;';
+            
+            if (stats.is_valid && stats.coverage === 1.0) {
+                statusText = '✅ Sukses';
+                statusStyle = 'rgba(16, 185, 129, 0.15); color: #10b981;';
+            } else if (stats.coverage > 0) {
+                statusText = '⚠️ Parsial';
+                statusStyle = 'rgba(245, 158, 11, 0.15); color: #f59e0b;';
+            }
+            
+            html += '<tr>';
+            if (isFirst) {
+                html += `<td rowspan="${methodsCount}" style="vertical-align: middle; font-weight: bold; background: rgba(99,102,241,0.02);">${scenarioNames[scenKey]}</td>`;
+                isFirst = false;
+            }
+            html += `
+                <td><strong>${methodKey}</strong></td>
+                <td>${timeVal}</td>
+                <td>${backtracks}</td>
+                <td>${checks}</td>
+                <td><span class="badge ${stats.coverage === 1.0 ? 'badge-success' : 'badge-danger'}" style="background: ${stats.coverage === 1.0 ? 'rgba(16,185,129,0.1)' : 'rgba(239,68,68,0.1)'}; color: ${stats.coverage === 1.0 ? '#10b981' : '#ef4444'};">${coverage}</span></td>
+                <td>${fairness}</td>
+                <td><span class="badge" style="padding: 0.2rem 0.5rem; border-radius: 4px; ${statusStyle}">${statusText}</span></td>
+            </tr>`;
+        });
+    });
+    tbody.innerHTML = html;
+    
+    // --- Chart 1: execution times ---
+    const s1Times = [
+        comparisons.scenario_1?.['Optimized CP']?.solve_time || 0,
+        comparisons.scenario_1?.['Simple Backtracking']?.solve_time || 0,
+        comparisons.scenario_1?.['Greedy']?.solve_time || 0
+    ];
+    const s2Times = [
+        comparisons.scenario_2?.['Optimized CP']?.solve_time || 0,
+        comparisons.scenario_2?.['Simple Backtracking']?.solve_time || 0,
+        comparisons.scenario_2?.['Greedy']?.solve_time || 0
+    ];
+    const s3Times = [
+        comparisons.scenario_3?.['Optimized CP']?.solve_time || 0,
+        comparisons.scenario_3?.['Simple Backtracking']?.solve_time || 0,
+        comparisons.scenario_3?.['Greedy']?.solve_time || 0
+    ];
+    
+    const ctxTime = document.getElementById('chartCompareTime');
+    if (charts.compareTime) charts.compareTime.destroy();
+    
+    charts.compareTime = new Chart(ctxTime, {
+        type: 'bar',
+        data: {
+            labels: ['Skenario 1 (25 Satpam)', 'Skenario 2 (22 Satpam)', 'Skenario 3 (Re-sched)'],
+            datasets: [
+                { label: 'Optimized CP', data: [s1Times[0], s2Times[0], s3Times[0]], backgroundColor: 'rgba(6, 182, 212, 0.7)', borderRadius: 4 },
+                { label: 'Simple Backtracking', data: [s1Times[1], s2Times[1], s3Times[1]], backgroundColor: 'rgba(239, 68, 68, 0.6)', borderRadius: 4 },
+                { label: 'Greedy', data: [s1Times[2], s2Times[2], s3Times[2]], backgroundColor: 'rgba(99, 102, 241, 0.7)', borderRadius: 4 }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { labels: { color: '#94a3b8' } } },
+            scales: {
+                x: { ticks: { color: '#64748b' }, grid: { display: false } },
+                y: { ticks: { color: '#64748b' }, grid: { color: 'rgba(99,102,241,0.05)' } }
+            }
+        }
+    });
+    
+    // --- Chart 2: metrics scores for Scenario 1 ---
+    const ctxScores = document.getElementById('chartCompareScores');
+    if (charts.compareScores) charts.compareScores.destroy();
+    
+    charts.compareScores = new Chart(ctxScores, {
+        type: 'bar',
+        data: {
+            labels: ['Coverage Rate', 'Fairness Score'],
+            datasets: [
+                {
+                    label: 'Optimized CP',
+                    data: [
+                        (comparisons.scenario_1?.['Optimized CP']?.coverage || 0) * 100,
+                        (comparisons.scenario_1?.['Optimized CP']?.fairness || 0) * 100
+                    ],
+                    backgroundColor: 'rgba(6, 182, 212, 0.7)',
+                    borderRadius: 4
+                },
+                {
+                    label: 'Simple Backtracking',
+                    data: [
+                        (comparisons.scenario_1?.['Simple Backtracking']?.coverage || 0) * 100,
+                        (comparisons.scenario_1?.['Simple Backtracking']?.fairness || 0) * 100
+                    ],
+                    backgroundColor: 'rgba(239, 68, 68, 0.6)',
+                    borderRadius: 4
+                },
+                {
+                    label: 'Greedy',
+                    data: [
+                        (comparisons.scenario_1?.['Greedy']?.coverage || 0) * 100,
+                        (comparisons.scenario_1?.['Greedy']?.fairness || 0) * 100
+                    ],
+                    backgroundColor: 'rgba(99, 102, 241, 0.7)',
+                    borderRadius: 4
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { labels: { color: '#94a3b8' } } },
+            scales: {
+                x: { ticks: { color: '#64748b' }, grid: { display: false } },
+                y: { min: 0, max: 100, ticks: { color: '#64748b', callback: function(value) { return value + '%'; } }, grid: { color: 'rgba(99,102,241,0.05)' } }
+            }
+        }
+    });
+}
+
 // ─── START ──────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', loadData);
+

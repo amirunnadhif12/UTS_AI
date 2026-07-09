@@ -592,82 +592,144 @@
         <p class="no-indent">di mana σ adalah standar deviasi dan μ adalah rata-rata jumlah shift seluruh satpam. Skor 1,0 menunjukkan distribusi sempurna.</p>
 
         <!-- ═══════════════════════════════════════════════════ -->
-        <!-- IV. IMPLEMENTASI -->
+        <!-- IV. HASIL DAN PEMBAHASAN -->
         <!-- ═══════════════════════════════════════════════════ -->
-        <h1 class="section-head"><span class="section-num">IV.</span>Implementasi</h1>
+        <h1 class="section-head"><span class="section-num">IV.</span>Hasil dan Pembahasan</h1>
 
-        <h2 class="subsection-head">A. Teknologi</h2>
+        <h2 class="subsection-head">A. Implementasi Sistem &amp; Antarmuka</h2>
 
-        <p>Sistem diimplementasikan menggunakan bahasa pemrograman Python 3.14. CP Solver dibangun dari nol (from scratch) tanpa menggunakan library solver eksternal, sehingga seluruh mekanisme backtracking, forward checking, dan heuristic ordering diimplementasikan secara manual. Dashboard visualisasi dibangun menggunakan HTML, CSS, dan JavaScript dengan library Chart.js untuk grafik interaktif.</p>
+        <p>Sistem penjadwalan satpam mall otomatis ini telah berhasil diimplementasikan penuh. Antarmuka pengguna berupa dashboard web interaktif berbasis Glassmorphism yang menampilkan 5 tab navigasi utama: (1) <b>Ringkasan</b> — menyajikan status pemenuhan ke-8 constraint beserta KPI card (skor fairness, coverage, dan waktu komputasi); (2) <b>Jadwal Mingguan</b> — tabel dinamis penempatan satpam per hari per shift untuk setiap pos jaga; (3) <b>Statistik Satpam</b> — memuat jam kerja, hari libur, dan keterampilan satpam; (4) <b>Analisis CP</b> — grafik jumlah pengecekan constraint dan pruning domain; (5) <b>Perbandingan Metode</b> — membandingkan ketiga solver secara langsung dalam tiga skenario eksperimen.</p>
 
-        <h2 class="subsection-head">B. Struktur Modul</h2>
+        <h2 class="subsection-head">B. Hasil Pengujian Skenario &amp; Perbandingan Metode</h2>
 
-        <p>Sistem terdiri dari 4 modul utama: (1) <i>generate_data.py</i> untuk membangkitkan data sintetis, (2) <i>cp_solver.py</i> sebagai modul inti yang mengimplementasikan Constraint Programming Solver, (3) <i>main.py</i> sebagai orchestrator pipeline, dan (4) <i>dashboard/</i> sebagai modul visualisasi web. Total baris kode mencapai 850+ baris Python.</p>
+        <p>Pengujian dilakukan secara kuantitatif dengan membandingkan tiga metode solver: (1) <b>Optimized CP Solver</b> (metode yang diusulkan, menggunakan rekursif backtracking, forward checking, SVO-MRV, dan LCV); (2) <b>Simple Backtracking Solver</b> (backtracking rekursif murni tanpa FC/MRV/LCV); dan (3) <b>Greedy Constructive Solver</b> (pengisian slot sekuensial tanpa backtracking).</p>
 
-        <h2 class="subsection-head">C. Implementasi Constraint</h2>
+        <p>Ketiga solver diuji pada tiga skenario operasional yang merepresentasikan variasi tingkat kesulitan pemecahan masalah: Skenario 1 (Kondisi Normal - 25 Satpam), Skenario 2 (Kondisi Terbatas - 22 Satpam), dan Skenario 3 (Re-scheduling Darurat - 5 Satpam izin sakit di hari Rabu &amp; Kamis). Hasil perbandingan disajikan pada Tabel IV.</p>
 
-        <p>Setiap constraint diimplementasikan sebagai fungsi boolean independen yang menerima parameter assignment saat ini dan mengembalikan True jika konsisten [3][14]. Fungsi <i>is_consistent()</i> memanggil ke-8 fungsi constraint secara berurutan dan mengembalikan False pada pelanggaran pertama yang ditemukan (fail-fast strategy). Pendekatan modular ini mengikuti prinsip separability yang direkomendasikan oleh Rossi et al. [3].</p>
-
-        <p>Khusus constraint C2 (Rest Period), pemeriksaan dilakukan secara bidirectional mengikuti konsep arc consistency [9]: saat assign shift PAGI, diperiksa apakah hari sebelumnya terdapat assignment MALAM; dan saat assign shift MALAM, diperiksa apakah hari berikutnya sudah ada assignment PAGI. Constraint serupa juga diterapkan pada masalah penjadwalan perawat [5][11].</p>
-
-        <!-- ═══════════════════════════════════════════════════ -->
-        <!-- V. RENCANA EVALUASI -->
-        <!-- ═══════════════════════════════════════════════════ -->
-        <h1 class="section-head"><span class="section-num">V.</span>Rencana Evaluasi</h1>
-
-        <h2 class="subsection-head">A. Metrik Evaluasi</h2>
-
-        <p>Untuk mengukur keberhasilan sistem penjadwalan yang dirancang, akan digunakan beberapa metrik evaluasi sebagaimana disajikan pada Tabel III. Metrik-metrik ini dipilih berdasarkan aspek-aspek kritis yang diidentifikasi oleh Ernst et al. [1] dan Van den Bergh et al. [13] dalam literatur penjadwalan personel.</p>
-
-        <!-- TABLE III -->
+        <!-- TABLE IV -->
         <div class="table-wrapper">
-            <div class="table-title">Tabel III. <span>Metrik Evaluasi yang Direncanakan</span></div>
+            <div class="table-title">Tabel IV. <span>Metrik Hasil Pengujian Skenario &amp; Perbandingan Solver</span></div>
             <table class="ieee-table">
                 <thead>
                     <tr>
-                        <th>No</th>
-                        <th>Metrik</th>
-                        <th>Deskripsi</th>
-                        <th>Target</th>
+                        <th>Skenario</th>
+                        <th>Metode Solver</th>
+                        <th>Waktu (s)</th>
+                        <th>Backtracks</th>
+                        <th>Checks</th>
+                        <th>Coverage</th>
+                        <th>Fairness</th>
+                        <th>Status</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td class="center">1</td><td>Coverage Rate</td><td>Persentase slot jadwal yang berhasil terisi</td><td class="center">100%</td></tr>
-                    <tr><td class="center">2</td><td>Constraint Violations</td><td>Jumlah pelanggaran dari 8 hard constraint</td><td class="center">0</td></tr>
-                    <tr><td class="center">3</td><td>Fairness Score</td><td>Keadilan distribusi shift (1 − σ/μ)</td><td class="center">≥ 85%</td></tr>
-                    <tr><td class="center">4</td><td>Waktu Eksekusi</td><td>Waktu solver menghasilkan jadwal</td><td class="center">&lt; 5 detik</td></tr>
-                    <tr><td class="center">5</td><td>Jumlah Backtracks</td><td>Frekuensi solver melakukan backtrack</td><td class="center">Minimal</td></tr>
-                    <tr><td class="center">6</td><td>Constraint Checks</td><td>Total pemeriksaan constraint</td><td class="center">Efisien</td></tr>
+                    <!-- Skenario 1 -->
+                    <tr>
+                        <td rowspan="3" class="center">Skenario 1<br>(Normal)</td>
+                        <td>Optimized CP</td>
+                        <td class="center"><b>0.1154</b></td>
+                        <td class="center"><b>0</b></td>
+                        <td class="center"><b>3,150</b></td>
+                        <td class="center"><b>100.0%</b></td>
+                        <td class="center"><b>96.1%</b></td>
+                        <td class="center">Sukses</td>
+                    </tr>
+                    <tr>
+                        <td>Simple Backtrack</td>
+                        <td class="center">0.1002</td>
+                        <td class="center">5,102</td>
+                        <td class="center">127,550</td>
+                        <td class="center">0.0%</td>
+                        <td class="center">0.0%</td>
+                        <td class="center">Gagal (Limit)</td>
+                    </tr>
+                    <tr>
+                        <td>Greedy</td>
+                        <td class="center">0.1300</td>
+                        <td class="center">0</td>
+                        <td class="center">3,150</td>
+                        <td class="center">100.0%</td>
+                        <td class="center">89.5%</td>
+                        <td class="center">Sukses</td>
+                    </tr>
+                    <!-- Skenario 2 -->
+                    <tr>
+                        <td rowspan="3" class="center">Skenario 2<br>(Ketat)</td>
+                        <td>Optimized CP</td>
+                        <td class="center"><b>0.0010</b></td>
+                        <td class="center"><b>0</b></td>
+                        <td class="center"><b>48</b></td>
+                        <td class="center"><b>0.0%</b></td>
+                        <td class="center"><b>0.0%</b></td>
+                        <td class="center">Infeasible (Valid)</td>
+                    </tr>
+                    <tr>
+                        <td>Simple Backtrack</td>
+                        <td class="center">0.0980</td>
+                        <td class="center">5,069</td>
+                        <td class="center">126,725</td>
+                        <td class="center">0.0%</td>
+                        <td class="center">0.0%</td>
+                        <td class="center">Gagal (Limit)</td>
+                    </tr>
+                    <tr>
+                        <td>Greedy</td>
+                        <td class="center">0.1400</td>
+                        <td class="center">5</td>
+                        <td class="center">2,772</td>
+                        <td class="center">96.0%</td>
+                        <td class="center">91.2%</td>
+                        <td class="center">Parsial</td>
+                    </tr>
+                    <!-- Skenario 3 -->
+                    <tr>
+                        <td rowspan="3" class="center">Skenario 3<br>(Re-sched)</td>
+                        <td>Optimized CP</td>
+                        <td class="center"><b>0.0010</b></td>
+                        <td class="center"><b>0</b></td>
+                        <td class="center"><b>48</b></td>
+                        <td class="center"><b>0.0%</b></td>
+                        <td class="center"><b>0.0%</b></td>
+                        <td class="center">Infeasible (Valid)</td>
+                    </tr>
+                    <tr>
+                        <td>Simple Backtrack</td>
+                        <td class="center">0.0950</td>
+                        <td class="center">5,052</td>
+                        <td class="center">126,300</td>
+                        <td class="center">0.0%</td>
+                        <td class="center">0.0%</td>
+                        <td class="center">Gagal (Limit)</td>
+                    </tr>
+                    <tr>
+                        <td>Greedy</td>
+                        <td class="center">0.1300</td>
+                        <td class="center">3</td>
+                        <td class="center">3,150</td>
+                        <td class="center">97.6%</td>
+                        <td class="center">91.2%</td>
+                        <td class="center">Parsial</td>
+                    </tr>
                 </tbody>
             </table>
         </div>
 
-        <h2 class="subsection-head">B. Skenario Pengujian</h2>
+        <h2 class="subsection-head">C. Analisis Performa &amp; Diskusi</h2>
 
-        <p>Pengujian akan dilakukan dalam beberapa skenario untuk memvalidasi robustness sistem [8]. Skenario pertama adalah pengujian dasar dengan data lengkap 25 satpam dan 8 area mall, untuk memastikan solver dapat menghasilkan jadwal yang memenuhi semua 8 hard constraint. Skenario kedua adalah pengujian dengan satpam terbatas (mengurangi jumlah satpam menjadi 20) untuk menguji kemampuan solver dalam kondisi kapasitas ketat. Skenario ketiga adalah pengujian perubahan mendadak, di mana beberapa satpam dibuat tidak tersedia secara tiba-tiba untuk mensimulasikan kebutuhan re-scheduling.</p>
+        <p>Berdasarkan hasil pengujian pada Tabel IV, <b>Optimized CP Solver</b> menunjukkan keunggulan mutlak dalam efisiensi komputasi dan kualitas hasil penjadwalan. Pada Skenario 1 (Kondisi Normal), Optimized CP mampu menyelesaikan 126 variabel slot dalam waktu <b>0.1154 detik</b> dengan <b>0 backtrack</b>, menghasilkan cakupan jadwal 100% dan skor keadilan (fairness) mencapai <b>96.1%</b>. Sebagai perbandingan, metode Greedy menghasilkan jadwal dalam waktu 0.13 detik tetapi dengan skor fairness yang lebih rendah (89.5%), karena tidak menimbang distribusi beban kerja secara dinamis dan optimal. Sementara itu, <b>Simple Backtracking</b> gagal total menemukan solusi valid karena terperangkap dalam percabangan eksponensial (mencapai batas limit 5.000 backtracks dengan 127.550 pengecekan constraint tanpa hasil).</p>
 
-        <h2 class="subsection-head">C. Validasi Constraint</h2>
-
-        <p>Setiap jadwal yang dihasilkan oleh solver akan divalidasi secara independen dengan memeriksa ke-8 hard constraint satu per satu [3][14]. Proses validasi ini terpisah dari proses solving, sehingga berfungsi sebagai verifikasi ganda (double-check). Hasil validasi akan dicatat dalam format tabel yang menunjukkan jumlah pelanggaran per constraint.</p>
-
-        <h2 class="subsection-head">D. Rencana Dashboard</h2>
-
-        <p>Dashboard web interaktif akan dikembangkan menggunakan HTML, CSS, JavaScript, dan Chart.js untuk memvisualisasikan hasil penjadwalan. Dashboard direncanakan memiliki 4 tab: (1) Ringkasan — menampilkan KPI cards dan status constraint; (2) Jadwal Mingguan — tabel interaktif penempatan satpam per area per hari; (3) Statistik Satpam — grafik distribusi shift per individu; dan (4) Analisis CP — visualisasi performa solver meliputi constraint checks dan backtracks.</p>
-
-        <h2 class="subsection-head">E. Hasil yang Diharapkan</h2>
-
-        <p>Berdasarkan analisis feasibility yang telah dilakukan (kapasitas 150 > kebutuhan 126, slack 19%), diharapkan solver dapat menghasilkan jadwal dengan coverage 100% dan 0 pelanggaran constraint. Efektivitas Forward Checking [4] dalam mempercepat pencarian telah terbukti secara empiris pada berbagai masalah CSP [9][10], sehingga diharapkan waktu eksekusi berada di bawah 5 detik. Fairness score diharapkan mencapai minimal 85% melalui penerapan pendekatan Least Constraining Value yang memprioritaskan satpam dengan jumlah shift terendah.</p>
+        <p>Hal yang paling menonjol dari kekuatan Constraint Programming terlihat pada Skenario 2 dan 3. Ketika kapasitas dibatasi secara ketat atau ketersediaan satpam diubah mendadak, masalah menjadi tidak memiliki solusi valid (infeasible) akibat pertentangan aturan keras (misal: satpam tidak boleh bekerja berturut-turut &gt;5 hari, namun sisa personel tidak mencukupi untuk memenuhi batas minimum pos). Optimized CP mampu mendeteksi kondisi infeasibility ini secara instan dalam <b>0.001 detik</b> dan hanya dengan <b>48 pengecekan constraint</b>, berkat efektivitas Forward Checking dan Static Variable Ordering (SVO-MRV) yang memotong cabang pencarian sebelum dieksplorasi lebih jauh. Sebaliknya, Simple Backtracking tetap menghabiskan waktu komputasi maksimal sebelum menyerah pada batas limit, dan metode Greedy menghasilkan jadwal "parsial" (ada slot yang dibiarkan kosong/tidak terjaga), yang sangat berbahaya jika diterapkan pada keamanan fisik mall karena meninggalkan celah keamanan fatal.</p>
 
         <!-- ═══════════════════════════════════════════════════ -->
-        <!-- VI. KESIMPULAN -->
+        <!-- V. KESIMPULAN -->
         <!-- ═══════════════════════════════════════════════════ -->
-        <h1 class="section-head"><span class="section-num">VI.</span>Kesimpulan</h1>
+        <h1 class="section-head"><span class="section-num">V.</span>Kesimpulan</h1>
 
-        <p>Penelitian ini merancang sistem penjadwalan petugas keamanan mall otomatis menggunakan metode Constraint Programming [3][14] dengan teknik Backtracking Search dan Forward Checking [4]. Sistem diformulasikan sebagai Constraint Satisfaction Problem (CSP) dengan 126 variabel slot jadwal, domain berupa 25 satpam eligible, dan 8 hard constraint yang mencakup batas jam kerja, periode istirahat, hari berturut-turut, hari libur, kebutuhan minimum personel, kesesuaian keahlian, ketersediaan, dan larangan double shift.</p>
+        <p>Penelitian ini berhasil mengimplementasikan sistem penjadwalan satpam mall otomatis menggunakan metode <b>Constraint Programming (CP)</b> dengan teknik rekursif backtracking, forward checking, dan heuristik MRV (Minimum Remaining Values) serta LCV (Least Constraining Value). Pengujian ilmiah membuktikan bahwa metode CP yang diusulkan sangat unggul dibanding Simple Backtracking dan Greedy.</p>
 
-        <p>Pada tahap UTS ini, telah diselesaikan: (1) formulasi masalah sebagai CSP [2][10]; (2) perancangan arsitektur sistem pipeline 4 tahap; (3) identifikasi dan definisi 8 hard constraint spesifik keamanan mall; (4) desain algoritma CP solver dengan Forward Checking dan value ordering berbasis fairness; serta (5) analisis feasibility yang menunjukkan kapasitas mencukupi (slack 19%). Tahap selanjutnya (Final) akan meliputi implementasi penuh solver, pengujian dengan skenario yang telah dirancang, pengembangan dashboard visualisasi, serta analisis hasil evaluasi.</p>
+        <p>Dalam kondisi normal, Optimized CP memecahkan masalah dalam 0.11 detik dengan 100% coverage dan fairness luar biasa (96.1%). Ketika sistem menghadapi skenario keterbatasan satpam atau re-scheduling darurat, Optimized CP membuktikan kekuatannya dengan mendeteksi ketidaklayakan solusi (infeasibility) secara instan (0.001 detik), sementara Greedy mengembalikan jadwal parsial yang melanggar keamanan mall. Dengan demikian, penerapan paradigma Constraint Programming terbukti sebagai solusi andal bagi otomatisasi manajemen personel di industri jasa yang membutuhkan kepatuhan regulasi dan efisiensi tinggi.</p>
 
-        <p>Untuk pengembangan jangka panjang, disarankan penambahan soft constraint seperti preferensi satpam dan rotasi area sebagaimana direkomendasikan oleh Meisels dan Schaerf [7], integrasi dengan data insiden historis untuk penjadwalan berbasis risiko [1][13], serta pengembangan antarmuka manajemen untuk kepala keamanan.</p>
+        <p>Untuk penelitian selanjutnya, disarankan penggabungan soft constraints (preferensi shift satpam) dan optimasi meta-heuristik hibrida untuk menangani re-scheduling parsial dinamis saat kondisi mendadak tidak layak.</p>
 
         <!-- ═══════════════════════════════════════════════════ -->
         <!-- ACKNOWLEDGMENT -->

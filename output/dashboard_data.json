@@ -3,41 +3,19 @@
     "Senin": {
       "PAGI": {
         "AREA-001": [
+          "SEC-014"
+        ],
+        "AREA-002": [
           "SEC-001"
         ],
-        "AREA-002": [
-          "SEC-004"
-        ],
         "AREA-003": [
-          "SEC-002"
+          "SEC-018"
         ],
         "AREA-004": [
+          "SEC-025"
+        ],
+        "AREA-005": [
           "SEC-003"
-        ],
-        "AREA-005": [
-          "SEC-007"
-        ],
-        "AREA-006": [],
-        "AREA-007": [
-          "SEC-005"
-        ],
-        "AREA-008": []
-      },
-      "SIANG": {
-        "AREA-001": [
-          "SEC-009"
-        ],
-        "AREA-002": [
-          "SEC-010"
-        ],
-        "AREA-003": [
-          "SEC-011"
-        ],
-        "AREA-004": [
-          "SEC-012"
-        ],
-        "AREA-005": [
-          "SEC-015"
         ],
         "AREA-006": [],
         "AREA-007": [
@@ -45,25 +23,47 @@
         ],
         "AREA-008": []
       },
-      "MALAM": {
+      "SIANG": {
         "AREA-001": [
-          "SEC-014"
+          "SEC-002"
         ],
         "AREA-002": [
-          "SEC-016"
+          "SEC-004"
         ],
         "AREA-003": [
-          "SEC-017"
+          "SEC-007"
         ],
         "AREA-004": [
-          "SEC-018"
+          "SEC-011"
         ],
         "AREA-005": [
-          "SEC-019"
+          "SEC-015"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-022"
+          "SEC-012"
+        ],
+        "AREA-008": []
+      },
+      "MALAM": {
+        "AREA-001": [
+          "SEC-009"
+        ],
+        "AREA-002": [
+          "SEC-005"
+        ],
+        "AREA-003": [
+          "SEC-010"
+        ],
+        "AREA-004": [
+          "SEC-016"
+        ],
+        "AREA-005": [
+          "SEC-017"
+        ],
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-019"
         ],
         "AREA-008": []
       }
@@ -71,67 +71,67 @@
     "Selasa": {
       "PAGI": {
         "AREA-001": [
-          "SEC-006"
-        ],
-        "AREA-002": [
-          "SEC-008"
-        ],
-        "AREA-003": [
-          "SEC-020"
-        ],
-        "AREA-004": [
-          "SEC-021"
-        ],
-        "AREA-005": [
-          "SEC-023"
-        ],
-        "AREA-006": [],
-        "AREA-007": [
-          "SEC-025"
-        ],
-        "AREA-008": []
-      },
-      "SIANG": {
-        "AREA-001": [
           "SEC-024"
         ],
         "AREA-002": [
-          "SEC-001"
+          "SEC-013"
         ],
         "AREA-003": [
-          "SEC-002"
+          "SEC-001"
         ],
         "AREA-004": [
           "SEC-003"
         ],
         "AREA-005": [
-          "SEC-004"
+          "SEC-006"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-005"
+          "SEC-021"
+        ],
+        "AREA-008": []
+      },
+      "SIANG": {
+        "AREA-001": [
+          "SEC-002"
+        ],
+        "AREA-002": [
+          "SEC-019"
+        ],
+        "AREA-003": [
+          "SEC-009"
+        ],
+        "AREA-004": [
+          "SEC-008"
+        ],
+        "AREA-005": [
+          "SEC-011"
+        ],
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-022"
         ],
         "AREA-008": []
       },
       "MALAM": {
         "AREA-001": [
-          "SEC-007"
+          "SEC-017"
         ],
         "AREA-002": [
-          "SEC-009"
+          "SEC-020"
         ],
         "AREA-003": [
-          "SEC-010"
+          "SEC-018"
         ],
         "AREA-004": [
-          "SEC-011"
+          "SEC-012"
         ],
         "AREA-005": [
-          "SEC-012"
+          "SEC-015"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-013"
+          "SEC-023"
         ],
         "AREA-008": []
       }
@@ -139,19 +139,41 @@
     "Rabu": {
       "PAGI": {
         "AREA-001": [
-          "SEC-006"
-        ],
-        "AREA-002": [
-          "SEC-008"
-        ],
-        "AREA-003": [
           "SEC-014"
         ],
+        "AREA-002": [
+          "SEC-009"
+        ],
+        "AREA-003": [
+          "SEC-024"
+        ],
         "AREA-004": [
-          "SEC-015"
+          "SEC-019"
         ],
         "AREA-005": [
-          "SEC-016"
+          "SEC-021"
+        ],
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-013"
+        ],
+        "AREA-008": []
+      },
+      "SIANG": {
+        "AREA-001": [
+          "SEC-005"
+        ],
+        "AREA-002": [
+          "SEC-010"
+        ],
+        "AREA-003": [
+          "SEC-011"
+        ],
+        "AREA-004": [
+          "SEC-022"
+        ],
+        "AREA-005": [
+          "SEC-025"
         ],
         "AREA-006": [],
         "AREA-007": [
@@ -159,47 +181,25 @@
         ],
         "AREA-008": []
       },
-      "SIANG": {
-        "AREA-001": [
-          "SEC-019"
-        ],
-        "AREA-002": [
-          "SEC-022"
-        ],
-        "AREA-003": [
-          "SEC-024"
-        ],
-        "AREA-004": [
-          "SEC-021"
-        ],
-        "AREA-005": [
-          "SEC-025"
-        ],
-        "AREA-006": [],
-        "AREA-007": [
-          "SEC-001"
-        ],
-        "AREA-008": []
-      },
       "MALAM": {
         "AREA-001": [
-          "SEC-002"
+          "SEC-015"
         ],
         "AREA-002": [
-          "SEC-004"
+          "SEC-012"
         ],
         "AREA-003": [
-          "SEC-005"
+          "SEC-016"
         ],
         "AREA-004": [
-          "SEC-003"
+          "SEC-001"
         ],
         "AREA-005": [
-          "SEC-007"
+          "SEC-004"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-009"
+          "SEC-007"
         ],
         "AREA-008": []
       }
@@ -207,45 +207,45 @@
     "Kamis": {
       "PAGI": {
         "AREA-001": [
-          "SEC-020"
+          "SEC-014"
         ],
         "AREA-002": [
-          "SEC-023"
-        ],
-        "AREA-003": [
           "SEC-006"
         ],
+        "AREA-003": [
+          "SEC-013"
+        ],
         "AREA-004": [
-          "SEC-008"
+          "SEC-002"
         ],
         "AREA-005": [
-          "SEC-010"
+          "SEC-003"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-011"
+          "SEC-019"
         ],
         "AREA-008": []
       },
       "SIANG": {
         "AREA-001": [
-          "SEC-012"
+          "SEC-020"
         ],
         "AREA-002": [
-          "SEC-013"
+          "SEC-007"
         ],
         "AREA-003": [
-          "SEC-014"
+          "SEC-023"
         ],
         "AREA-004": [
-          "SEC-016"
+          "SEC-011"
         ],
         "AREA-005": [
-          "SEC-017"
+          "SEC-016"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-019"
+          "SEC-025"
         ],
         "AREA-008": []
       },
@@ -254,20 +254,20 @@
           "SEC-024"
         ],
         "AREA-002": [
-          "SEC-004"
+          "SEC-008"
         ],
         "AREA-003": [
-          "SEC-025"
+          "SEC-005"
         ],
         "AREA-004": [
-          "SEC-021"
+          "SEC-017"
         ],
         "AREA-005": [
-          "SEC-002"
+          "SEC-021"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-003"
+          "SEC-004"
         ],
         "AREA-008": []
       }
@@ -275,45 +275,45 @@
     "Jumat": {
       "PAGI": {
         "AREA-001": [
-          "SEC-018"
+          "SEC-014"
         ],
         "AREA-002": [
-          "SEC-020"
-        ],
-        "AREA-003": [
-          "SEC-015"
-        ],
-        "AREA-004": [
           "SEC-022"
         ],
+        "AREA-003": [
+          "SEC-011"
+        ],
+        "AREA-004": [
+          "SEC-015"
+        ],
         "AREA-005": [
-          "SEC-023"
+          "SEC-018"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-001"
+          "SEC-020"
         ],
         "AREA-008": []
       },
       "SIANG": {
         "AREA-001": [
-          "SEC-005"
+          "SEC-004"
         ],
         "AREA-002": [
-          "SEC-006"
+          "SEC-023"
         ],
         "AREA-003": [
-          "SEC-007"
+          "SEC-005"
         ],
         "AREA-004": [
-          "SEC-008"
+          "SEC-002"
         ],
         "AREA-005": [
-          "SEC-010"
+          "SEC-006"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-011"
+          "SEC-001"
         ],
         "AREA-008": []
       },
@@ -322,20 +322,20 @@
           "SEC-012"
         ],
         "AREA-002": [
-          "SEC-013"
+          "SEC-024"
         ],
         "AREA-003": [
-          "SEC-014"
+          "SEC-013"
         ],
         "AREA-004": [
-          "SEC-016"
+          "SEC-007"
         ],
         "AREA-005": [
-          "SEC-017"
+          "SEC-008"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-019"
+          "SEC-010"
         ],
         "AREA-008": []
       }
@@ -343,67 +343,67 @@
     "Sabtu": {
       "PAGI": {
         "AREA-001": [
-          "SEC-018"
+          "SEC-006"
         ],
         "AREA-002": [
           "SEC-009"
         ],
         "AREA-003": [
-          "SEC-020"
+          "SEC-014"
         ],
         "AREA-004": [
-          "SEC-021"
+          "SEC-016"
         ],
         "AREA-005": [
-          "SEC-022"
+          "SEC-017"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-023"
+          "SEC-003"
         ],
         "AREA-008": []
       },
       "SIANG": {
         "AREA-001": [
-          "SEC-024"
+          "SEC-008"
         ],
         "AREA-002": [
-          "SEC-001"
+          "SEC-010"
         ],
         "AREA-003": [
-          "SEC-025"
+          "SEC-019"
         ],
         "AREA-004": [
-          "SEC-002"
+          "SEC-018"
         ],
         "AREA-005": [
-          "SEC-003"
+          "SEC-021"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-004"
+          "SEC-020"
         ],
         "AREA-008": []
       },
       "MALAM": {
         "AREA-001": [
-          "SEC-005"
+          "SEC-024"
         ],
         "AREA-002": [
-          "SEC-006"
+          "SEC-012"
         ],
         "AREA-003": [
-          "SEC-007"
+          "SEC-025"
         ],
         "AREA-004": [
-          "SEC-008"
+          "SEC-022"
         ],
         "AREA-005": [
-          "SEC-010"
+          "SEC-023"
         ],
         "AREA-006": [],
         "AREA-007": [
-          "SEC-011"
+          "SEC-004"
         ],
         "AREA-008": []
       }
@@ -411,57 +411,13 @@
     "Minggu": {
       "PAGI": {
         "AREA-001": [
-          "SEC-015"
-        ],
-        "AREA-002": [
-          "SEC-009"
-        ],
-        "AREA-003": [
           "SEC-018"
-        ],
-        "AREA-004": [
-          "SEC-012"
-        ],
-        "AREA-005": [
-          "SEC-016"
-        ],
-        "AREA-006": [],
-        "AREA-007": [
-          "SEC-013"
-        ],
-        "AREA-008": []
-      },
-      "SIANG": {
-        "AREA-001": [
-          "SEC-014"
-        ],
-        "AREA-002": [
-          "SEC-019"
-        ],
-        "AREA-003": [
-          "SEC-017"
-        ],
-        "AREA-004": [
-          "SEC-021"
-        ],
-        "AREA-005": [
-          "SEC-022"
-        ],
-        "AREA-006": [],
-        "AREA-007": [
-          "SEC-020"
-        ],
-        "AREA-008": []
-      },
-      "MALAM": {
-        "AREA-001": [
-          "SEC-023"
         ],
         "AREA-002": [
           "SEC-001"
         ],
         "AREA-003": [
-          "SEC-025"
+          "SEC-020"
         ],
         "AREA-004": [
           "SEC-002"
@@ -471,7 +427,51 @@
         ],
         "AREA-006": [],
         "AREA-007": [
+          "SEC-015"
+        ],
+        "AREA-008": []
+      },
+      "SIANG": {
+        "AREA-001": [
+          "SEC-022"
+        ],
+        "AREA-002": [
           "SEC-004"
+        ],
+        "AREA-003": [
+          "SEC-023"
+        ],
+        "AREA-004": [
+          "SEC-006"
+        ],
+        "AREA-005": [
+          "SEC-007"
+        ],
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-016"
+        ],
+        "AREA-008": []
+      },
+      "MALAM": {
+        "AREA-001": [
+          "SEC-025"
+        ],
+        "AREA-002": [
+          "SEC-005"
+        ],
+        "AREA-003": [
+          "SEC-010"
+        ],
+        "AREA-004": [
+          "SEC-008"
+        ],
+        "AREA-005": [
+          "SEC-009"
+        ],
+        "AREA-006": [],
+        "AREA-007": [
+          "SEC-021"
         ],
         "AREA-008": []
       }
@@ -1137,20 +1137,21 @@
     {
       "officer_id": "SEC-001",
       "name": "Ahmad Prasetyo",
-      "total_shifts": 6,
-      "total_hours": 48,
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 2,
-        "SIANG": 3,
+        "PAGI": 3,
+        "SIANG": 1,
         "MALAM": 1
       },
       "location_distribution": {
-        "Pintu Masuk Utama & Lobby": 1,
-        "Area Parkir Basement": 3,
-        "Area ATM & Money Changer": 2
+        "Area Parkir Basement": 2,
+        "Food Court Lt. 3": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Area ATM & Money Changer": 1
       },
-      "working_days": 6,
-      "days_off": 1,
+      "working_days": 5,
+      "days_off": 2,
       "performance_score": 0.61,
       "skills": [
         "patrol",
@@ -1163,21 +1164,19 @@
     {
       "officer_id": "SEC-002",
       "name": "Budi Wijaya",
-      "total_shifts": 6,
-      "total_hours": 48,
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 3
+        "PAGI": 2,
+        "SIANG": 3,
+        "MALAM": 0
       },
       "location_distribution": {
-        "Food Court Lt. 3": 2,
-        "Pintu Masuk Utama & Lobby": 1,
-        "Zona Perhiasan & Luxury": 1,
-        "Zona Elektronik & Gadget": 2
+        "Pintu Masuk Utama & Lobby": 2,
+        "Zona Elektronik & Gadget": 3
       },
-      "working_days": 6,
-      "days_off": 1,
+      "working_days": 5,
+      "days_off": 2,
       "performance_score": 0.92,
       "skills": [
         "surveillance",
@@ -1188,20 +1187,20 @@
     {
       "officer_id": "SEC-003",
       "name": "Cahyo Saputra",
-      "total_shifts": 6,
-      "total_hours": 48,
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 3
+        "PAGI": 5,
+        "SIANG": 0,
+        "MALAM": 0
       },
       "location_distribution": {
-        "Zona Elektronik & Gadget": 3,
-        "Area ATM & Money Changer": 1,
-        "Zona Perhiasan & Luxury": 2
+        "Zona Perhiasan & Luxury": 3,
+        "Zona Elektronik & Gadget": 1,
+        "Area ATM & Money Changer": 1
       },
-      "working_days": 6,
-      "days_off": 1,
+      "working_days": 5,
+      "days_off": 2,
       "performance_score": 0.64,
       "skills": [
         "emergency_response",
@@ -1215,14 +1214,15 @@
       "total_shifts": 6,
       "total_hours": 48,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 2,
+        "PAGI": 0,
+        "SIANG": 3,
         "MALAM": 3
       },
       "location_distribution": {
-        "Area Parkir Basement": 3,
+        "Area Parkir Basement": 2,
         "Zona Perhiasan & Luxury": 1,
-        "Area ATM & Money Changer": 2
+        "Area ATM & Money Changer": 2,
+        "Pintu Masuk Utama & Lobby": 1
       },
       "working_days": 6,
       "days_off": 1,
@@ -1241,14 +1241,14 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
+        "PAGI": 0,
         "SIANG": 2,
-        "MALAM": 2
+        "MALAM": 3
       },
       "location_distribution": {
-        "Area ATM & Money Changer": 2,
-        "Food Court Lt. 3": 1,
-        "Pintu Masuk Utama & Lobby": 2
+        "Area Parkir Basement": 2,
+        "Pintu Masuk Utama & Lobby": 1,
+        "Food Court Lt. 3": 2
       },
       "working_days": 5,
       "days_off": 2,
@@ -1267,13 +1267,14 @@
       "total_hours": 40,
       "shift_distribution": {
         "PAGI": 3,
-        "SIANG": 1,
-        "MALAM": 1
+        "SIANG": 2,
+        "MALAM": 0
       },
       "location_distribution": {
-        "Pintu Masuk Utama & Lobby": 2,
-        "Food Court Lt. 3": 1,
-        "Area Parkir Basement": 2
+        "Zona Perhiasan & Luxury": 2,
+        "Area Parkir Basement": 1,
+        "Pintu Masuk Utama & Lobby": 1,
+        "Zona Elektronik & Gadget": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1292,14 +1293,16 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 1,
-        "MALAM": 3
+        "PAGI": 0,
+        "SIANG": 3,
+        "MALAM": 2
       },
       "location_distribution": {
-        "Zona Perhiasan & Luxury": 2,
-        "Pintu Masuk Utama & Lobby": 1,
-        "Food Court Lt. 3": 2
+        "Food Court Lt. 3": 1,
+        "Area ATM & Money Changer": 1,
+        "Area Parkir Basement": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Zona Perhiasan & Luxury": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1316,13 +1319,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 3,
-        "SIANG": 1,
-        "MALAM": 1
+        "PAGI": 0,
+        "SIANG": 2,
+        "MALAM": 3
       },
       "location_distribution": {
-        "Area Parkir Basement": 2,
-        "Zona Elektronik & Gadget": 3
+        "Zona Elektronik & Gadget": 2,
+        "Area Parkir Basement": 1,
+        "Zona Perhiasan & Luxury": 1,
+        "Pintu Masuk Utama & Lobby": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1346,8 +1351,9 @@
       },
       "location_distribution": {
         "Pintu Masuk Utama & Lobby": 1,
-        "Area Parkir Basement": 3,
-        "Area ATM & Money Changer": 1
+        "Food Court Lt. 3": 1,
+        "Area Parkir Basement": 2,
+        "Zona Perhiasan & Luxury": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1365,14 +1371,14 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
+        "PAGI": 0,
         "SIANG": 2,
-        "MALAM": 2
+        "MALAM": 3
       },
       "location_distribution": {
-        "Area Parkir Basement": 1,
-        "Food Court Lt. 3": 1,
-        "Zona Perhiasan & Luxury": 3
+        "Food Court Lt. 3": 2,
+        "Area Parkir Basement": 2,
+        "Area ATM & Money Changer": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1391,13 +1397,13 @@
       "total_hours": 40,
       "shift_distribution": {
         "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 2
+        "SIANG": 4,
+        "MALAM": 0
       },
       "location_distribution": {
-        "Food Court Lt. 3": 1,
-        "Zona Elektronik & Gadget": 1,
-        "Area ATM & Money Changer": 3
+        "Zona Elektronik & Gadget": 2,
+        "Zona Perhiasan & Luxury": 1,
+        "Food Court Lt. 3": 2
       },
       "working_days": 5,
       "days_off": 2,
@@ -1414,14 +1420,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 2
+        "PAGI": 0,
+        "SIANG": 1,
+        "MALAM": 4
       },
       "location_distribution": {
-        "Zona Elektronik & Gadget": 2,
-        "Zona Perhiasan & Luxury": 1,
-        "Pintu Masuk Utama & Lobby": 2
+        "Area ATM & Money Changer": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Area Parkir Basement": 2,
+        "Pintu Masuk Utama & Lobby": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1440,13 +1447,14 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 2
+        "PAGI": 4,
+        "SIANG": 0,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Area ATM & Money Changer": 3,
-        "Area Parkir Basement": 2
+        "Area ATM & Money Changer": 2,
+        "Area Parkir Basement": 1,
+        "Food Court Lt. 3": 2
       },
       "working_days": 5,
       "days_off": 2,
@@ -1463,13 +1471,13 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 2
+        "PAGI": 5,
+        "SIANG": 0,
+        "MALAM": 0
       },
       "location_distribution": {
-        "Pintu Masuk Utama & Lobby": 2,
-        "Food Court Lt. 3": 3
+        "Pintu Masuk Utama & Lobby": 4,
+        "Food Court Lt. 3": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1483,21 +1491,21 @@
     {
       "officer_id": "SEC-015",
       "name": "Oka Susanto",
-      "total_shifts": 4,
-      "total_hours": 32,
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 3,
+        "PAGI": 2,
         "SIANG": 1,
-        "MALAM": 0
+        "MALAM": 2
       },
       "location_distribution": {
-        "Zona Perhiasan & Luxury": 1,
+        "Zona Perhiasan & Luxury": 2,
+        "Pintu Masuk Utama & Lobby": 1,
         "Zona Elektronik & Gadget": 1,
-        "Food Court Lt. 3": 1,
-        "Pintu Masuk Utama & Lobby": 1
+        "Area ATM & Money Changer": 1
       },
-      "working_days": 4,
-      "days_off": 3,
+      "working_days": 5,
+      "days_off": 2,
       "performance_score": 0.84,
       "skills": [
         "emergency_response",
@@ -1512,14 +1520,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 2,
-        "SIANG": 1,
+        "PAGI": 1,
+        "SIANG": 2,
         "MALAM": 2
       },
       "location_distribution": {
-        "Area Parkir Basement": 1,
-        "Zona Perhiasan & Luxury": 2,
-        "Zona Elektronik & Gadget": 2
+        "Zona Elektronik & Gadget": 2,
+        "Food Court Lt. 3": 1,
+        "Zona Perhiasan & Luxury": 1,
+        "Area ATM & Money Changer": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1539,13 +1548,14 @@
       "total_hours": 40,
       "shift_distribution": {
         "PAGI": 1,
-        "SIANG": 2,
-        "MALAM": 2
+        "SIANG": 1,
+        "MALAM": 3
       },
       "location_distribution": {
-        "Food Court Lt. 3": 2,
+        "Zona Perhiasan & Luxury": 2,
+        "Pintu Masuk Utama & Lobby": 1,
         "Area ATM & Money Changer": 1,
-        "Zona Perhiasan & Luxury": 2
+        "Zona Elektronik & Gadget": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1559,20 +1569,21 @@
     {
       "officer_id": "SEC-018",
       "name": "Slamet Pratama",
-      "total_shifts": 4,
-      "total_hours": 32,
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
         "PAGI": 3,
-        "SIANG": 0,
+        "SIANG": 1,
         "MALAM": 1
       },
       "location_distribution": {
+        "Food Court Lt. 3": 2,
+        "Zona Perhiasan & Luxury": 1,
         "Zona Elektronik & Gadget": 1,
-        "Pintu Masuk Utama & Lobby": 2,
-        "Food Court Lt. 3": 1
+        "Pintu Masuk Utama & Lobby": 1
       },
-      "working_days": 4,
-      "days_off": 3,
+      "working_days": 5,
+      "days_off": 2,
       "performance_score": 0.89,
       "skills": [
         "emergency_response",
@@ -1587,15 +1598,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 0,
-        "SIANG": 3,
-        "MALAM": 2
+        "PAGI": 2,
+        "SIANG": 2,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Zona Perhiasan & Luxury": 1,
-        "Pintu Masuk Utama & Lobby": 1,
         "Area ATM & Money Changer": 2,
-        "Area Parkir Basement": 1
+        "Area Parkir Basement": 1,
+        "Zona Elektronik & Gadget": 1,
+        "Food Court Lt. 3": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1612,15 +1623,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 4,
-        "SIANG": 1,
-        "MALAM": 0
+        "PAGI": 2,
+        "SIANG": 2,
+        "MALAM": 1
       },
       "location_distribution": {
-        "Food Court Lt. 3": 2,
-        "Pintu Masuk Utama & Lobby": 1,
         "Area Parkir Basement": 1,
-        "Area ATM & Money Changer": 1
+        "Pintu Masuk Utama & Lobby": 1,
+        "Area ATM & Money Changer": 2,
+        "Food Court Lt. 3": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1639,11 +1650,12 @@
       "total_hours": 40,
       "shift_distribution": {
         "PAGI": 2,
-        "SIANG": 2,
-        "MALAM": 1
+        "SIANG": 1,
+        "MALAM": 2
       },
       "location_distribution": {
-        "Zona Elektronik & Gadget": 5
+        "Area ATM & Money Changer": 2,
+        "Zona Perhiasan & Luxury": 3
       },
       "working_days": 5,
       "days_off": 2,
@@ -1660,15 +1672,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 2,
-        "SIANG": 2,
+        "PAGI": 1,
+        "SIANG": 3,
         "MALAM": 1
       },
       "location_distribution": {
         "Area ATM & Money Changer": 1,
+        "Zona Elektronik & Gadget": 2,
         "Area Parkir Basement": 1,
-        "Zona Elektronik & Gadget": 1,
-        "Zona Perhiasan & Luxury": 2
+        "Pintu Masuk Utama & Lobby": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1687,15 +1699,15 @@
       "total_shifts": 5,
       "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 4,
-        "SIANG": 0,
-        "MALAM": 1
+        "PAGI": 0,
+        "SIANG": 3,
+        "MALAM": 2
       },
       "location_distribution": {
-        "Zona Perhiasan & Luxury": 2,
-        "Area Parkir Basement": 1,
         "Area ATM & Money Changer": 1,
-        "Pintu Masuk Utama & Lobby": 1
+        "Food Court Lt. 3": 2,
+        "Area Parkir Basement": 1,
+        "Zona Perhiasan & Luxury": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1710,19 +1722,20 @@
     {
       "officer_id": "SEC-024",
       "name": "Aldi Cahyadi",
-      "total_shifts": 4,
-      "total_hours": 32,
+      "total_shifts": 5,
+      "total_hours": 40,
       "shift_distribution": {
-        "PAGI": 0,
-        "SIANG": 3,
-        "MALAM": 1
+        "PAGI": 2,
+        "SIANG": 0,
+        "MALAM": 3
       },
       "location_distribution": {
         "Pintu Masuk Utama & Lobby": 3,
-        "Food Court Lt. 3": 1
+        "Food Court Lt. 3": 1,
+        "Area Parkir Basement": 1
       },
-      "working_days": 4,
-      "days_off": 3,
+      "working_days": 5,
+      "days_off": 2,
       "performance_score": 0.68,
       "skills": [
         "patrol",
@@ -1741,9 +1754,11 @@
         "MALAM": 2
       },
       "location_distribution": {
-        "Area ATM & Money Changer": 1,
+        "Zona Elektronik & Gadget": 1,
         "Zona Perhiasan & Luxury": 1,
-        "Food Court Lt. 3": 3
+        "Area ATM & Money Changer": 1,
+        "Food Court Lt. 3": 1,
+        "Pintu Masuk Utama & Lobby": 1
       },
       "working_days": 5,
       "days_off": 2,
@@ -1807,25 +1822,25 @@
     "assignments": 126,
     "propagations": 126,
     "constraint_checks": 3150,
-    "solve_time": 0.14,
+    "solve_time": 0.1097,
     "slots_total": 126,
     "slots_filled": 126
   },
   "constraint_log": {
     "max_hours": {
-      "checks": 1432,
+      "checks": 1359,
       "pruned": 0
     },
     "rest_period": {
-      "checks": 1432,
-      "pruned": 154
+      "checks": 1359,
+      "pruned": 114
     },
     "consecutive_days": {
-      "checks": 1278,
-      "pruned": 24
+      "checks": 1245,
+      "pruned": 17
     },
     "day_off": {
-      "checks": 1254,
+      "checks": 1228,
       "pruned": 0
     },
     "min_officers": {
@@ -1834,7 +1849,7 @@
     },
     "skill_match": {
       "checks": 1701,
-      "pruned": 269
+      "pruned": 342
     },
     "availability": {
       "checks": 3150,
@@ -1846,17 +1861,106 @@
     }
   },
   "scores": {
-    "fairness": 0.8953,
+    "fairness": 0.9611,
     "coverage": 1.0,
     "violations": 0
   },
   "metadata": {
-    "generated_at": "2026-05-31 18:38:50",
+    "generated_at": "2026-07-09 13:52:18",
     "method": "Constraint Programming",
     "solver": "Backtracking + Forward Checking + MRV",
     "num_officers": 25,
     "num_locations": 8,
     "num_shifts": 3,
     "planning_days": 7
+  },
+  "comparisons": {
+    "scenario_1": {
+      "Optimized CP": {
+        "solve_time": 0.1097,
+        "backtracks": 0,
+        "constraint_checks": 3150,
+        "coverage": 1.0,
+        "fairness": 0.9611,
+        "violations": 0,
+        "is_valid": true
+      },
+      "Simple Backtracking": {
+        "solve_time": 2.558,
+        "backtracks": 5102,
+        "constraint_checks": 126128,
+        "coverage": 0.0,
+        "fairness": 0.0,
+        "violations": 126,
+        "is_valid": false
+      },
+      "Greedy": {
+        "solve_time": 0.12,
+        "backtracks": 0,
+        "constraint_checks": 3150,
+        "coverage": 1.0,
+        "fairness": 0.8953,
+        "violations": 0,
+        "is_valid": true
+      }
+    },
+    "scenario_2": {
+      "Optimized CP": {
+        "solve_time": 1.6063,
+        "backtracks": 5000,
+        "constraint_checks": 290114,
+        "coverage": 0.0,
+        "fairness": 0.0,
+        "violations": 126,
+        "is_valid": false
+      },
+      "Simple Backtracking": {
+        "solve_time": 0.5468,
+        "backtracks": 5069,
+        "constraint_checks": 110707,
+        "coverage": 0.0,
+        "fairness": 0.0,
+        "violations": 126,
+        "is_valid": false
+      },
+      "Greedy": {
+        "solve_time": 0.1,
+        "backtracks": 5,
+        "constraint_checks": 2772,
+        "coverage": 0.9603,
+        "fairness": 0.8938,
+        "violations": 5,
+        "is_valid": false
+      }
+    },
+    "scenario_3": {
+      "Optimized CP": {
+        "solve_time": 2.1027,
+        "backtracks": 5000,
+        "constraint_checks": 358000,
+        "coverage": 0.0,
+        "fairness": 0.0,
+        "violations": 126,
+        "is_valid": false
+      },
+      "Simple Backtracking": {
+        "solve_time": 0.7654,
+        "backtracks": 5052,
+        "constraint_checks": 125610,
+        "coverage": 0.0,
+        "fairness": 0.0,
+        "violations": 126,
+        "is_valid": false
+      },
+      "Greedy": {
+        "solve_time": 0.16,
+        "backtracks": 3,
+        "constraint_checks": 3150,
+        "coverage": 0.9762,
+        "fairness": 0.9018,
+        "violations": 3,
+        "is_valid": false
+      }
+    }
   }
 }

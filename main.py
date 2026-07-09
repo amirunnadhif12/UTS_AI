@@ -38,6 +38,33 @@ def print_banner():
     print()
 
 
+def run_solver_metrics(solver_class, officers, locations, shift_config, method_name):
+    """Membantu menjalankan solver dan mengembalikan metrik evaluasi."""
+    solver = solver_class(officers, locations, shift_config)
+    
+    if method_name == 'Optimized CP':
+        schedule, stats, log = solver.solve_optimized()
+    elif method_name == 'Simple Backtracking':
+        schedule, stats, log = solver.solve_simple_backtracking(max_backtracks=5000)
+    else: # Greedy
+        schedule, stats, log = solver.solve_greedy()
+        
+    # Validasi dan perhitungan skor
+    validation = solver.validate(schedule)
+    fairness = solver.get_fairness_score(schedule)
+    coverage = solver.get_coverage_score(schedule)
+    
+    return {
+        'schedule': schedule,
+        'stats': stats,
+        'log': log,
+        'validation': validation,
+        'fairness': fairness,
+        'coverage': coverage,
+        'violations': validation['total_violations'],
+        'is_valid': validation['is_valid']
+    }
+
 def main():
     """Pipeline utama."""
     start_time = time.time()
@@ -56,41 +83,88 @@ def main():
     print()
     
     officers, locations, shift_config = generate_data()
-    
     print()
     
     # ═══════════════════════════════════════════════════════════
-    # TAHAP 2: CONSTRAINT PROGRAMMING SOLVER
+    # TAHAP 2: JALANKAN EKSPERIMEN & COMPARISON SCENARIOS
     # ═══════════════════════════════════════════════════════════
     print("=" * 60)
-    print("  TAHAP 2: CONSTRAINT PROGRAMMING SOLVER")
-    print("=" * 60)
-    
-    solver = CPSolver(officers, locations, shift_config)
-    
-    print("\n  8 Constraint yang diterapkan:")
-    print("    C1. Max Hours      - Maks 48 jam/minggu")
-    print("    C2. Rest Period    - Min 8 jam antar shift")
-    print("    C3. Consecutive    - Maks 5 hari berturut")
-    print("    C4. Day Off        - Min 1 hari libur/minggu")
-    print("    C5. Min Officers   - Setiap pos terisi minimum")
-    print("    C6. Skill Match    - Keahlian sesuai pos")
-    print("    C7. Availability   - Hari tersedia")
-    print("    C8. No Double      - Tidak rangkap pos")
-    
-    schedule, solver_stats, constraint_log = solver.solve()
-    
-    print()
-    
-    # ═══════════════════════════════════════════════════════════
-    # TAHAP 3: VALIDASI
-    # ═══════════════════════════════════════════════════════════
-    print("=" * 60)
-    print("  TAHAP 3: VALIDASI JADWAL")
+    print("  TAHAP 2: RUNNING EVALUATION SCENARIOS")
     print("=" * 60)
     print()
     
-    validation = solver.validate(schedule)
+    import copy
+    comparison_results = {}
+    methods = ['Optimized CP', 'Simple Backtracking', 'Greedy']
+    s1_optimized_res = None
+    
+    # --- SKENARIO 1: Kondisi Normal (25 Satpam) ---
+    print("  [Skenario 1] Menjalankan Kondisi Normal (25 satpam)...")
+    comparison_results['scenario_1'] = {}
+    for m in methods:
+        res = run_solver_metrics(CPSolver, officers, locations, shift_config, m)
+        comparison_results['scenario_1'][m] = {
+            'solve_time': res['stats']['solve_time'],
+            'backtracks': res['stats']['backtracks'],
+            'constraint_checks': res['stats']['constraint_checks'],
+            'coverage': res['coverage'],
+            'fairness': res['fairness'],
+            'violations': res['violations'],
+            'is_valid': res['is_valid']
+        }
+        if m == 'Optimized CP':
+            s1_optimized_res = res
+            
+    # --- SKENARIO 2: Kondisi Satpam Terbatas (22 Satpam) ---
+    print("\n  [Skenario 2] Menjalankan Kondisi Satpam Terbatas (22 satpam)...")
+    comparison_results['scenario_2'] = {}
+    officers_s2 = officers[:22]
+    for m in methods:
+        res = run_solver_metrics(CPSolver, officers_s2, locations, shift_config, m)
+        comparison_results['scenario_2'][m] = {
+            'solve_time': res['stats']['solve_time'],
+            'backtracks': res['stats']['backtracks'],
+            'constraint_checks': res['stats']['constraint_checks'],
+            'coverage': res['coverage'],
+            'fairness': res['fairness'],
+            'violations': res['violations'],
+            'is_valid': res['is_valid']
+        }
+        
+    # --- SKENARIO 3: Re-scheduling Darurat (5 Satpam Izin di Rabu & Kamis) ---
+    print("\n  [Skenario 3] Menjalankan Re-scheduling Darurat (5 satpam izin di Rabu/Kamis)...")
+    comparison_results['scenario_3'] = {}
+    officers_s3 = copy.deepcopy(officers)
+    for i in range(5):
+        ofc = officers_s3[i]
+        ofc['availability'] = [d for d in ofc['availability'] if d not in ['Rabu', 'Kamis']]
+        
+    for m in methods:
+        res = run_solver_metrics(CPSolver, officers_s3, locations, shift_config, m)
+        comparison_results['scenario_3'][m] = {
+            'solve_time': res['stats']['solve_time'],
+            'backtracks': res['stats']['backtracks'],
+            'constraint_checks': res['stats']['constraint_checks'],
+            'coverage': res['coverage'],
+            'fairness': res['fairness'],
+            'violations': res['violations'],
+            'is_valid': res['is_valid']
+        }
+        
+    print()
+    
+    # ═══════════════════════════════════════════════════════════
+    # TAHAP 3: VALIDASI UTAMA (Skenario 1 - Optimized CP)
+    # ═══════════════════════════════════════════════════════════
+    print("=" * 60)
+    print("  TAHAP 3: VALIDASI JADWAL UTAMA (S1 - OPTIMIZED CP)")
+    print("=" * 60)
+    print()
+    
+    schedule = s1_optimized_res['schedule']
+    validation = s1_optimized_res['validation']
+    fairness = s1_optimized_res['fairness']
+    coverage = s1_optimized_res['coverage']
     
     print(f"  Jadwal Valid: {'✅ YA' if validation['is_valid'] else '⚠️ TIDAK'}")
     print(f"  Total Pelanggaran: {validation['total_violations']}")
@@ -98,16 +172,11 @@ def main():
     print("  Status setiap Constraint:")
     for key, info in validation['constraints'].items():
         print(f"    {info['status']} {info['name']} ({info['violations']} pelanggaran)")
-    
-    # Hitung skor
-    fairness = solver.get_fairness_score(schedule)
-    coverage = solver.get_coverage_score(schedule)
-    
+        
     print()
     print(f"  📊 Skor Kualitas Jadwal:")
     print(f"     Fairness (Keadilan)  : {fairness*100:.1f}%")
     print(f"     Coverage (Cakupan)   : {coverage*100:.1f}%")
-    
     print()
     
     # ═══════════════════════════════════════════════════════════
@@ -118,13 +187,14 @@ def main():
     print("=" * 60)
     print()
     
-    # Simpan jadwal
+    # Simpan jadwal utama
     schedule_path = os.path.join(output_dir, "optimal_schedule.json")
     with open(schedule_path, 'w', encoding='utf-8') as f:
         json.dump(schedule, f, indent=2, ensure_ascii=False)
     print(f"  ✓ Jadwal disimpan: {schedule_path}")
     
     # Simpan statistik satpam
+    solver = CPSolver(officers, locations, shift_config)
     officer_stats = solver.get_officer_statistics(schedule)
     stats_path = os.path.join(output_dir, "officer_statistics.json")
     with open(stats_path, 'w', encoding='utf-8') as f:
@@ -139,8 +209,8 @@ def main():
         'shift_config': shift_config,
         'officer_statistics': officer_stats,
         'validation': validation,
-        'solver_stats': solver_stats,
-        'constraint_log': constraint_log,
+        'solver_stats': s1_optimized_res['stats'],
+        'constraint_log': s1_optimized_res['log'],
         'scores': {
             'fairness': fairness,
             'coverage': coverage,
@@ -154,13 +224,14 @@ def main():
             'num_locations': len(locations),
             'num_shifts': len(shift_config['shifts']),
             'planning_days': 7
-        }
+        },
+        'comparisons': comparison_results
     }
     
     dashboard_path = os.path.join(output_dir, "dashboard_data.json")
     with open(dashboard_path, 'w', encoding='utf-8') as f:
         json.dump(dashboard_data, f, indent=2, ensure_ascii=False)
-    print(f"  ✓ Dashboard data: {dashboard_path}")
+    print(f"  ✓ Dashboard data (termasuk perbandingan): {dashboard_path}")
     
     # ═══════════════════════════════════════════════════════════
     # SELESAI
@@ -189,6 +260,7 @@ def main():
     print()
     
     return dashboard_data
+
 
 
 if __name__ == "__main__":

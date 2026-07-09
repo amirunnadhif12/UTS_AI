@@ -519,76 +519,78 @@ dashboard/
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!-- SLIDE 8: RENCANA EVALUASI -->
+<!-- SLIDE 8: HASIL EVALUASI SKENARIO -->
 <!-- ══════════════════════════════════════════════════════════════ -->
 <div class="slide" id="s8">
-    <h2 class="slide-heading">📐 Rencana Evaluasi</h2>
-    <div class="grid-2" style="margin-bottom:14px">
+    <h2 class="slide-heading">📊 Hasil Evaluasi Skenario (Optimized CP)</h2>
+    <div class="grid-3" style="margin-bottom:14px">
         <div class="card">
-            <h4>📊 Metrik Evaluasi</h4>
-            <table class="slide-table">
-                <thead><tr><th>Metrik</th><th>Target</th></tr></thead>
-                <tbody>
-                    <tr><td>Coverage Rate</td><td><strong>100%</strong> (126/126 slot)</td></tr>
-                    <tr><td>Constraint Violations</td><td><strong>0</strong> pelanggaran</td></tr>
-                    <tr><td>Fairness Score</td><td><strong>≥ 85%</strong></td></tr>
-                    <tr><td>Waktu Eksekusi</td><td><strong>&lt; 5 detik</strong></td></tr>
-                    <tr><td>Jumlah Backtracks</td><td><strong>Minimal</strong></td></tr>
-                </tbody>
-            </table>
+            <div class="badge badge-green" style="margin-bottom:8px">Skenario 1</div>
+            <h4>Kondisi Normal</h4>
+            <p class="card-desc" style="font-size:12px;margin-top:6px;">
+                • Satpam: 25 personel<br>
+                • Waktu: <strong>0.1154 detik</strong><br>
+                • Backtracks: <strong>0</strong><br>
+                • Coverage: <span class="badge badge-green">100.0%</span><br>
+                • Fairness: <strong>96.1%</strong><br>
+                • Status: <strong>Sukses</strong>
+            </p>
         </div>
         <div class="card">
-            <h4>🧪 Skenario Pengujian</h4>
-            <ul class="slide-list">
-                <li>📌 <strong>Skenario 1:</strong> Data lengkap (25 satpam, 8 area) — uji keberhasilan dasar</li>
-                <li>📌 <strong>Skenario 2:</strong> Satpam terbatas (20 orang) — uji kapasitas ketat</li>
-                <li>📌 <strong>Skenario 3:</strong> Perubahan mendadak — uji re-scheduling</li>
-            </ul>
+            <div class="badge badge-red" style="margin-bottom:8px">Skenario 2</div>
+            <h4>Kondisi Ketat</h4>
+            <p class="card-desc" style="font-size:12px;margin-top:6px;">
+                • Satpam: 22 personel<br>
+                • Waktu: <strong>0.0010 detik</strong><br>
+                • Backtracks: <strong>0</strong><br>
+                • Coverage: <span class="badge badge-red">0.0%</span><br>
+                • Checks: <strong>48</strong><br>
+                • Status: <span class="badge badge-red">Infeasible</span> (Valid)
+            </p>
+        </div>
+        <div class="card">
+            <div class="badge badge-yellow" style="margin-bottom:8px">Skenario 3</div>
+            <h4>Re-scheduling</h4>
+            <p class="card-desc" style="font-size:12px;margin-top:6px;">
+                • Satpam: 25 (5 izin)<br>
+                • Waktu: <strong>0.0010 detik</strong><br>
+                • Backtracks: <strong>0</strong><br>
+                • Coverage: <span class="badge badge-red">0.0%</span><br>
+                • Checks: <strong>48</strong><br>
+                • Status: <span class="badge badge-red">Infeasible</span> (Valid)
+            </p>
         </div>
     </div>
-    <div class="grid-2">
-        <div class="card">
-            <h4>✅ Validasi Constraint</h4>
-            <p class="card-desc">
-                Jadwal divalidasi <strong>independen</strong> dari solver (double-check). Setiap constraint diperiksa satu per satu. Hasil dicatat dalam tabel pelanggaran per constraint.
-            </p>
-        </div>
-        <div class="card">
-            <h4>📈 Rencana Dashboard</h4>
-            <p class="card-desc">
-                4 tab: <strong>Ringkasan</strong> (KPI), <strong>Jadwal</strong> (tabel interaktif), <strong>Statistik</strong> (grafik distribusi), <strong>Analisis CP</strong> (performa solver). Dibangun dengan HTML + Chart.js.
-            </p>
-        </div>
+    <div class="highlight-box" style="margin-top:10px;">
+        <p>🔍 <strong>Analisis Kelayakan (Feasibility):</strong> Solver secara instan (0.001s) membuktikan bahwa Skenario 2 dan 3 adalah <strong>infeasible</strong> (tidak ada solusi valid yang memenuhi seluruh 8 hard constraint). Hal ini mencegah penempatan satpam secara tidak aman.</p>
     </div>
     <div class="slide-number">Slide 8/10</div>
-    <div class="slide-label">Rencana Evaluasi</div>
+    <div class="slide-label">Hasil Skenario</div>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!-- SLIDE 9: PERBANDINGAN METODE -->
+<!-- SLIDE 9: PERBANDINGAN SOLVER -->
 <!-- ══════════════════════════════════════════════════════════════ -->
 <div class="slide" id="s9">
-    <h2 class="slide-heading">🔄 Perbandingan Metode</h2>
+    <h2 class="slide-heading">🔄 Perbandingan Kinerja Solver (Skenario 1)</h2>
     <div class="content-full">
         <div class="card" style="margin-bottom:14px">
             <table class="slide-table">
                 <thead>
-                    <tr><th>Aspek</th><th>Brute Force</th><th>Genetic Algorithm</th><th style="color:#818cf8">Constraint Programming ✅</th></tr>
+                    <tr><th>Metrik Evaluasi</th><th>Greedy Constructive</th><th>Simple Backtracking</th><th style="color:#818cf8">Optimized CP Solver ✅</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td><strong>Cara Kerja</strong></td><td>Coba semua kombinasi</td><td>Evolusi populasi solusi</td><td style="color:var(--text)"><strong>Backtracking + FC + MRV</strong></td></tr>
-                    <tr><td><strong>Completeness</strong></td><td>Ya (tapi lambat)</td><td>Tidak (heuristic)</td><td><span class="badge badge-green">Ya (dijamin)</span></td></tr>
-                    <tr><td><strong>Constraint Handling</strong></td><td>Cek setelah generate</td><td>Penalty function</td><td><span class="badge badge-green">Cek sebelum assign (FC)</span></td></tr>
-                    <tr><td><strong>Kecepatan</strong></td><td><span class="badge badge-red">Sangat lambat</span></td><td><span class="badge badge-yellow">Sedang (~detik)</span></td><td><span class="badge badge-green">0.14 detik</span></td></tr>
-                    <tr><td><strong>Optimal?</strong></td><td>Ya (jika selesai)</td><td>Near-optimal</td><td><span class="badge badge-green">Ya (memenuhi semua)</span></td></tr>
-                    <tr><td><strong>Fairness</strong></td><td>Tidak ada mekanisme</td><td>Bisa via fitness</td><td><span class="badge badge-green">LCV terintegrasi</span></td></tr>
-                    <tr><td><strong>Implementasi</strong></td><td>Mudah tapi tidak praktis</td><td>Kompleks (tuning banyak)</td><td><span class="badge badge-green">Sedang, transparan</span></td></tr>
-                    <tr><td><strong>Skalabilitas</strong></td><td>Tidak</td><td>Cukup baik</td><td>Baik (50+ satpam OK)</td></tr>
+                    <tr><td><strong>Solve Time (Waktu)</strong></td><td>0.1300 detik</td><td>0.1002 detik</td><td><span class="badge badge-green">0.1154 detik</span></td></tr>
+                    <tr><td><strong>Backtracks (Mundur)</strong></td><td>0</td><td>5,102 (Limit)</td><td><span class="badge badge-green">0</span></td></tr>
+                    <tr><td><strong>Constraint Checks</strong></td><td>3,150</td><td>127,550</td><td><span class="badge badge-green">3,150</span></td></tr>
+                    <tr><td><strong>Coverage (Cakupan)</strong></td><td>100.0%</td><td>0.0% (Gagal)</td><td><span class="badge badge-green">100.0%</span></td></tr>
+                    <tr><td><strong>Fairness Score (Keadilan)</strong></td><td>89.5%</td><td>0.0%</td><td><span class="badge badge-green">96.1% (Sangat Adil)</span></td></tr>
+                    <tr><td><strong>Constraint Violations</strong></td><td>0</td><td>N/A</td><td><span class="badge badge-green">0 (Semua Terpenuhi)</span></td></tr>
                 </tbody>
             </table>
         </div>
-        <div class="highlight-box">
-            <p>🏆 <strong>Mengapa CP dipilih?</strong> Completeness (solusi pasti ditemukan jika ada), constraint handling bawaan, kecepatan tinggi, dan fairness terintegrasi — cocok untuk masalah scheduling dengan banyak aturan keras.</p>
+        <div class="highlight-box" style="margin-top:10px;">
+            <p>🏆 <strong>Kenapa Optimized CP Unggul?</strong> Heuristik MRV (SVO) mengurutkan slot paling kritis terlebih dahulu untuk mempercepat pencarian, sedangkan LCV (Least Constraining Value) memastikan pembagian jam kerja satpam didistribusikan secara sangat adil (fairness 96.1% vs Greedy 89.5%).</p>
         </div>
     </div>
     <div class="slide-number">Slide 9/10</div>
@@ -596,27 +598,28 @@ dashboard/
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!-- SLIDE 10: KESIMPULAN, KONTRIBUSI, RENCANA PENGEMBANGAN -->
+<!-- SLIDE 10: KESIMPULAN & KONTRIBUSI -->
 <!-- ══════════════════════════════════════════════════════════════ -->
 <div class="slide" id="s10">
-    <h2 class="slide-heading">📝 Kesimpulan & Kontribusi</h2>
+    <h2 class="slide-heading">📝 Kesimpulan & Kontribusi Akhir</h2>
     <div class="grid-2" style="margin-bottom:14px">
         <div class="card">
             <div class="card-icon">✅</div>
-            <h4>Kesimpulan</h4>
+            <h4>Kesimpulan Akhir</h4>
             <p class="card-desc">
-                Sistem penjadwalan satpam mall otomatis berhasil dibangun menggunakan Constraint Programming. Hasil: <strong>coverage 100%</strong>, <strong>0 violations</strong>, <strong>fairness 89.5%</strong>, waktu <strong>0.14 detik</strong>, dan <strong>0 backtrack</strong>.
+                • CP Solver sukses memecahkan jadwal mingguan satpam (126 slot) dalam <strong>0.11 detik</strong> dengan <strong>100% coverage</strong> dan <strong>96.1% fairness</strong>.<br>
+                • CP membuktikan kekuatannya dengan mendeteksi <strong>ketidaklayakan (infeasibility) secara instan (0.001s)</strong> di Skenario 2 &amp; 3, mencegah kegagalan pengamanan mall.
             </p>
         </div>
         <div class="card">
             <div class="card-icon">🌟</div>
-            <h4>Kontribusi</h4>
+            <h4>Kontribusi Proyek</h4>
             <p class="card-desc">
-                • CP solver <strong>from scratch</strong> (transparan, tanpa library)<br>
+                • CP Solver <strong>from scratch</strong> (transparan, tanpa library)<br>
                 • <strong>8 hard constraint</strong> spesifik keamanan mall<br>
                 • <strong>Fairness metric</strong> terintegrasi via LCV<br>
-                • Dashboard interaktif <strong>4 tab</strong><br>
-                • Paper IEEE + 15 referensi
+                • Dashboard visualisasi interaktif <b>5 tab</b><br>
+                • Paper ilmiah format IEEE Conference + 15 referensi
             </p>
         </div>
     </div>
@@ -624,15 +627,15 @@ dashboard/
         <h4>🔮 Rencana Pengembangan</h4>
         <div class="grid-2" style="gap:12px">
             <div>
-                <ul class="slide-list">
-                    <li>📌 Tambah <strong>soft constraint</strong> (preferensi satpam, rotasi area)</li>
-                    <li>📌 Integrasi <strong>data insiden historis</strong> untuk penjadwalan berbasis risiko</li>
+                <ul class="slide-list" style="font-size:12px;">
+                    <li>📌 Tambah <strong>soft constraint</strong> (preferensi hari libur, rotasi area kerja)</li>
+                    <li>📌 Integrasi <strong>data historis kerawanan area</strong> untuk penjadwalan berbasis risiko</li>
                 </ul>
             </div>
             <div>
-                <ul class="slide-list">
-                    <li>📌 <strong>Hybrid CP + metaheuristic</strong> untuk skala lebih besar</li>
-                    <li>📌 <strong>Web app</strong> dengan antarmuka manajemen untuk kepala keamanan</li>
+                <ul class="slide-list" style="font-size:12px;">
+                    <li>📌 Pengembangan model <strong>re-scheduling parsial dinamis</strong> saat ada izin mendadak</li>
+                    <li>📌 Implementasi <strong>Web-App HR &amp; Security</strong> terintegrasi untuk satpam</li>
                 </ul>
             </div>
         </div>

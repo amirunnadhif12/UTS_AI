@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════
  *   DASHBOARD APP.JS
  *   Mall Security Scheduling — Constraint Programming
- *   Premium Interactive Dashboard with Animations
+ *   Clean Light Mode Dashboard Configuration
  * ═══════════════════════════════════════════════════════════
  */
 
@@ -13,11 +13,11 @@ const charts = {};
 
 // Tab title mapping
 const TAB_TITLES = {
-    'ringkasan': '📊 Ringkasan Sistem',
-    'jadwal': '📅 Jadwal Mingguan',
-    'satpam': '👮 Statistik Satpam',
-    'constraint': '⚙️ Analisis CP',
-    'perbandingan': '⚖️ Perbandingan Metode'
+    'ringkasan': 'Dashboard Ringkasan',
+    'jadwal': 'Jadwal Mingguan',
+    'satpam': 'Security Officers',
+    'constraint': 'Constraint Settings & Solver Analysis',
+    'perbandingan': 'Perbandingan Metode'
 };
 
 // ─── DATA LOADING ───────────────────────────────────────
@@ -36,11 +36,11 @@ async function loadData() {
     } catch (err) {
         console.error('Error loading data:', err);
         document.getElementById('loadingState').innerHTML = `
-            <div style="text-align:center;padding:4rem;color:#94a3b8;">
+            <div style="text-align:center;padding:4rem;color:#4b5563;">
                 <div style="font-size:3rem;margin-bottom:1rem;">⚠️</div>
                 <h2 style="margin-bottom:0.75rem;font-weight:700;">Data Belum Tersedia</h2>
-                <p style="margin-bottom:0.5rem;">Jalankan <code style="background:rgba(99,102,241,0.15);padding:0.2rem 0.5rem;border-radius:4px;color:#818cf8;">python main.py</code> terlebih dahulu</p>
-                <p style="margin-top:1rem;font-size:0.8rem;color:#64748b;">Error: ${err.message}</p>
+                <p style="margin-bottom:0.5rem;">Silakan jalankan <code style="background:#eef2ff;padding:0.25rem 0.5rem;border-radius:4px;color:#4f46e5;font-family:monospace;">python main.py</code> terlebih dahulu</p>
+                <p style="margin-top:1rem;font-size:0.8rem;color:#9ca3af;">Detail Error: ${err.message}</p>
             </div>`;
     }
 }
@@ -48,7 +48,7 @@ async function loadData() {
 // ─── INIT ───────────────────────────────────────────────
 function initDashboard() {
     renderKPI();
-    renderProgressRings();
+    renderScoreSummary();
     renderConstraintStatus();
     renderShiftDistChart();
     renderHoursBar();
@@ -132,53 +132,12 @@ function setupSearch() {
 function renderHeaderMeta() {
     const meta = DATA.metadata || {};
     const el = document.getElementById('headerMeta');
-    el.innerHTML = `🕐 ${meta.generated_at || 'N/A'} &nbsp;|&nbsp; ${meta.num_officers || 0} satpam &nbsp;|&nbsp; ${meta.num_locations || 0} area`;
+    el.innerHTML = `Terakhir Generate: <strong>${meta.generated_at || 'N/A'}</strong>`;
 }
 
 function renderFooter() {
     const meta = DATA.metadata || {};
-    document.getElementById('footerTimestamp').textContent = `Generated: ${meta.generated_at || 'N/A'}`;
-}
-
-// ─── ANIMATED COUNTER ───────────────────────────────────
-function animateCounter(element, target, duration = 1200, suffix = '') {
-    const isPercentage = typeof target === 'string' && target.includes('%');
-    const isTime = typeof target === 'string' && target.includes('s');
-    
-    if (isPercentage) {
-        const num = parseFloat(target);
-        animateNumber(element, 0, num, duration, '%');
-        return;
-    }
-    if (isTime) {
-        const num = parseFloat(target);
-        animateNumber(element, 0, num, duration, 's');
-        return;
-    }
-    if (typeof target === 'number') {
-        animateNumber(element, 0, target, duration, suffix);
-        return;
-    }
-    element.textContent = target;
-}
-
-function animateNumber(element, start, end, duration, suffix = '') {
-    const startTime = performance.now();
-    const isFloat = !Number.isInteger(end);
-    
-    function update(currentTime) {
-        const elapsed = currentTime - startTime;
-        const progress = Math.min(elapsed / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
-        const current = start + (end - start) * eased;
-        
-        element.textContent = (isFloat ? current.toFixed(end < 1 ? 4 : 1) : Math.round(current)) + suffix;
-        
-        if (progress < 1) {
-            requestAnimationFrame(update);
-        }
-    }
-    requestAnimationFrame(update);
+    document.getElementById('footerTimestamp').textContent = `System Version: 2.0.0 (Constraint Programming)`;
 }
 
 // ─── TAB 1: RINGKASAN ──────────────────────────────────
@@ -188,84 +147,41 @@ function renderKPI() {
     const stats = DATA.solver_stats || {};
     
     const kpis = [
-        { label: 'Satpam', value: meta.num_officers || 0, sub: 'Total personel aktif', icon: '👮' },
-        { label: 'Area Mall', value: meta.num_locations || 0, sub: `${meta.num_shifts || 3} shift per hari`, icon: '📍' },
-        { label: 'Coverage', value: `${((scores.coverage || 0) * 100).toFixed(0)}%`, sub: 'Slot jadwal terisi', icon: '📋' },
-        { label: 'Fairness', value: `${((scores.fairness || 0) * 100).toFixed(0)}%`, sub: 'Keadilan distribusi', icon: '⚖️' },
-        { label: 'Violations', value: scores.violations || 0, sub: scores.violations === 0 ? '✅ Semua constraint valid' : '⚠️ Ada pelanggaran', icon: '🔒' },
-        { label: 'Waktu Solve', value: `${stats.solve_time || 0}s`, sub: `${(stats.constraint_checks || 0).toLocaleString()} checks`, icon: '⚡' }
+        { label: 'Total Officers', value: meta.num_officers || 0, sub: 'Personnel active in roster', icon: '👥' },
+        { label: 'Active Areas', value: meta.num_locations || 0, sub: 'Assigned guard positions', icon: '📍' },
+        { label: 'System Violations', value: scores.violations || 0, sub: scores.violations === 0 ? 'Optimal & valid' : 'Violations found', icon: '⚠️' },
+        { label: 'Solve Duration', value: `${(stats.solve_time || 0).toFixed(3)}s`, sub: 'Execution duration', icon: '⏱️' }
     ];
     
     const grid = document.getElementById('kpiGrid');
-    grid.innerHTML = kpis.map((k, i) => `
-        <div class="kpi-card animate-in" style="animation-delay: ${i * 0.06}s">
-            <div class="kpi-label">${k.icon} ${k.label}</div>
-            <div class="kpi-value" data-target="${k.value}">${typeof k.value === 'number' ? '0' : k.value}</div>
-            <div class="kpi-sub">${k.sub}</div>
+    grid.innerHTML = kpis.map(k => `
+        <div class="kpi-card">
+            <div class="kpi-info">
+                <div class="kpi-label">${k.label}</div>
+                <div class="kpi-value">${k.value}</div>
+                <div class="kpi-sub ${k.label === 'System Violations' && k.value === 0 ? 'positive' : ''}">${k.sub}</div>
+            </div>
+            <div class="kpi-icon">${k.icon}</div>
         </div>
     `).join('');
-    
-    // Animate number counters
-    setTimeout(() => {
-        grid.querySelectorAll('.kpi-value').forEach(el => {
-            const target = el.dataset.target;
-            const num = parseFloat(target);
-            if (!isNaN(num)) {
-                animateCounter(el, target);
-            }
-        });
-    }, 300);
 }
 
-function renderProgressRings() {
+function renderScoreSummary() {
     const scores = DATA.scores || {};
-    const coverage = (scores.coverage || 0) * 100;
-    const fairness = (scores.fairness || 0) * 100;
+    const coverage = ((scores.coverage || 0) * 100).toFixed(1);
+    const fairness = ((scores.fairness || 0) * 100).toFixed(1);
     
-    const circumference = 2 * Math.PI * 50; // r=50
-    
-    const container = document.getElementById('progressRings');
-    // Keep the SVG defs that are already there
-    const svgDefs = container.querySelector('svg');
-    
-    container.innerHTML = '';
-    if (svgDefs) container.appendChild(svgDefs);
-    
-    const rings = [
-        { label: 'Coverage', value: coverage, cssClass: 'coverage' },
-        { label: 'Fairness', value: fairness, cssClass: 'fairness' }
-    ];
-    
-    rings.forEach(ring => {
-        const offset = circumference - (ring.value / 100) * circumference;
-        const el = document.createElement('div');
-        el.className = 'progress-ring-item animate-in';
-        el.innerHTML = `
-            <div class="progress-ring-wrapper">
-                <svg width="120" height="120" viewBox="0 0 120 120">
-                    <circle class="progress-ring-bg" cx="60" cy="60" r="50" />
-                    <circle class="progress-ring-fill ${ring.cssClass}" cx="60" cy="60" r="50"
-                        stroke-dasharray="${circumference}"
-                        stroke-dashoffset="${circumference}"
-                        data-target-offset="${offset}" />
-                </svg>
-                <span class="progress-ring-value" data-target="${ring.value}">0%</span>
-            </div>
-            <span class="progress-ring-label">${ring.label}</span>
-        `;
-        container.appendChild(el);
-    });
-    
-    // Animate rings after a delay
-    setTimeout(() => {
-        container.querySelectorAll('.progress-ring-fill').forEach(circle => {
-            circle.style.strokeDashoffset = circle.dataset.targetOffset;
-        });
-        container.querySelectorAll('.progress-ring-value').forEach(el => {
-            const target = parseFloat(el.dataset.target);
-            animateNumber(el, 0, target, 1500, '%');
-        });
-    }, 500);
+    const container = document.getElementById('scoreSummary');
+    container.innerHTML = `
+        <div class="score-block">
+            <div class="score-value accent">${coverage}%</div>
+            <div class="score-label">Coverage Rate</div>
+        </div>
+        <div class="score-block">
+            <div class="score-value success">${fairness}%</div>
+            <div class="score-label">Fairness Score</div>
+        </div>
+    `;
 }
 
 function renderConstraintStatus() {
@@ -273,56 +189,59 @@ function renderConstraintStatus() {
     const constraints = validation.constraints || {};
     
     const el = document.getElementById('constraintStatus');
-    el.innerHTML = Object.entries(constraints).map(([key, info], i) => `
-        <div class="constraint-item animate-in" style="animation-delay: ${i * 0.04}s">
-            <span class="constraint-name">
-                <span>${info.status}</span>
-                <span>${info.name}</span>
-            </span>
-            <span class="constraint-status-badge ${info.violations === 0 ? 'valid' : 'invalid'}">
-                ${info.violations === 0 ? 'Terpenuhi' : `${info.violations} pelanggaran`}
-            </span>
-        </div>
-    `).join('');
+    el.innerHTML = Object.entries(constraints).map(([key, info]) => {
+        const isValid = info.violations === 0;
+        return `
+            <div class="constraint-item">
+                <span class="constraint-name">
+                    <span>${isValid ? '✅' : '❌'}</span>
+                    <span>${info.name}</span>
+                </span>
+                <span class="constraint-status-badge ${isValid ? 'valid' : 'invalid'}">
+                    ${isValid ? 'Terpenuhi' : `${info.violations} Pelanggaran`}
+                </span>
+            </div>
+        `;
+    }).join('');
 }
 
-// ─── CHART DEFAULTS ─────────────────────────────────────
+// ─── CHART DEFAULTS (Light Mode Theme) ──────────────────
 const CHART_DEFAULTS = {
     plugins: {
         legend: {
             labels: {
-                color: '#94a3b8',
-                font: { family: "'Inter', sans-serif", size: 12 },
-                padding: 16,
+                color: '#4b5563',
+                font: { family: "'Inter', sans-serif", size: 11, weight: '500' },
+                padding: 12,
                 usePointStyle: true,
-                pointStyleWidth: 10
+                pointStyleWidth: 8
             }
         },
         tooltip: {
-            backgroundColor: 'rgba(15, 23, 42, 0.95)',
-            titleColor: '#f1f5f9',
-            bodyColor: '#94a3b8',
-            borderColor: 'rgba(99, 102, 241, 0.2)',
+            backgroundColor: '#ffffff',
+            titleColor: '#1f2937',
+            bodyColor: '#4b5563',
+            borderColor: '#e5e7eb',
             borderWidth: 1,
-            cornerRadius: 10,
-            padding: 12,
-            titleFont: { family: "'Inter', sans-serif", weight: '600' },
-            bodyFont: { family: "'Inter', sans-serif" },
-            displayColors: true
+            cornerRadius: 6,
+            padding: 10,
+            titleFont: { family: "'Inter', sans-serif", weight: '600', size: 12 },
+            bodyFont: { family: "'Inter', sans-serif", size: 11 },
+            displayColors: true,
+            boxWidth: 8,
+            boxHeight: 8,
+            boxPadding: 4,
+            usePointStyle: true
         }
-    },
-    animation: {
-        duration: 1000,
-        easing: 'easeOutQuart'
     },
     scales: {
         x: {
-            ticks: { color: '#64748b', font: { family: "'Inter', sans-serif", size: 10 } },
-            grid: { color: 'rgba(99,102,241,0.04)', drawBorder: false }
+            ticks: { color: '#6b7280', font: { family: "'Inter', sans-serif", size: 9 } },
+            grid: { color: '#f3f4f6', drawBorder: false }
         },
         y: {
-            ticks: { color: '#64748b', font: { family: "'Inter', sans-serif" } },
-            grid: { color: 'rgba(99,102,241,0.04)', drawBorder: false }
+            ticks: { color: '#6b7280', font: { family: "'Inter', sans-serif", size: 9 } },
+            grid: { color: '#f3f4f6', drawBorder: false }
         }
     }
 };
@@ -330,9 +249,9 @@ const CHART_DEFAULTS = {
 function mergeDefaults(options) {
     return {
         responsive: true,
+        maintainAspectRatio: false,
         ...options,
         plugins: { ...CHART_DEFAULTS.plugins, ...(options.plugins || {}) },
-        animation: { ...CHART_DEFAULTS.animation, ...(options.animation || {}) },
         scales: options.scales ? Object.fromEntries(
             Object.entries(options.scales).map(([k, v]) => [
                 k, { ...(CHART_DEFAULTS.scales[k] || {}), ...v }
@@ -353,15 +272,15 @@ function renderShiftDistChart() {
         data: {
             labels,
             datasets: [
-                { label: 'Pagi', data: stats.map(s => s.shift_distribution?.PAGI || 0), backgroundColor: 'rgba(251, 191, 36, 0.75)', borderRadius: 4, borderSkipped: false },
-                { label: 'Siang', data: stats.map(s => s.shift_distribution?.SIANG || 0), backgroundColor: 'rgba(99, 102, 241, 0.75)', borderRadius: 4, borderSkipped: false },
-                { label: 'Malam', data: stats.map(s => s.shift_distribution?.MALAM || 0), backgroundColor: 'rgba(139, 92, 246, 0.75)', borderRadius: 4, borderSkipped: false }
+                { label: 'Pagi', data: stats.map(s => s.shift_distribution?.PAGI || 0), backgroundColor: '#fbbf24', borderRadius: 2 },
+                { label: 'Siang', data: stats.map(s => s.shift_distribution?.SIANG || 0), backgroundColor: '#4f46e5', borderRadius: 2 },
+                { label: 'Malam', data: stats.map(s => s.shift_distribution?.MALAM || 0), backgroundColor: '#8b5cf6', borderRadius: 2 }
             ]
         },
         options: mergeDefaults({
             scales: {
-                x: { stacked: true, ticks: { color: '#64748b', font: { size: 10 } } },
-                y: { stacked: true, ticks: { color: '#64748b' } }
+                x: { stacked: true },
+                y: { stacked: true }
             }
         })
     });
@@ -384,26 +303,24 @@ function renderHoursBar() {
                 {
                     label: 'Jam Kerja',
                     data: hours,
-                    backgroundColor: hours.map((h, i) => h > maxH[i] ? 'rgba(239,68,68,0.7)' : 'rgba(6,182,212,0.6)'),
-                    borderRadius: 6,
-                    borderSkipped: false
+                    backgroundColor: hours.map((h, i) => h > maxH[i] ? '#dc2626' : '#2563eb'),
+                    borderRadius: 4
                 },
                 {
                     label: 'Batas Max (48 jam)',
                     data: maxH,
                     type: 'line',
-                    borderColor: 'rgba(239,68,68,0.45)',
-                    borderDash: [6, 4],
+                    borderColor: '#ea580c',
+                    borderWidth: 1.5,
+                    borderDash: [5, 5],
                     pointRadius: 0,
-                    fill: false,
-                    borderWidth: 2
+                    fill: false
                 }
             ]
         },
         options: mergeDefaults({
             scales: {
-                x: { ticks: { color: '#64748b', font: { size: 10 } } },
-                y: { ticks: { color: '#64748b' }, suggestedMax: 56 }
+                y: { suggestedMax: 56 }
             }
         })
     });
@@ -429,23 +346,28 @@ function renderScheduleTable() {
     // Body
     let tbody = '';
     locations.forEach(loc => {
-        tbody += `<tr><td><strong>${loc.name}</strong><br><small style="color:#64748b">Min: ${loc.min_officers}</small></td>`;
+        tbody += `<tr><td><strong>${loc.name}</strong><br><small style="color:#6b7280">Min: ${loc.min_officers}</small></td>`;
         days.forEach(day => {
             const assigned = schedule[day]?.[currentShift]?.[loc.id] || [];
             const minReq = loc.min_officers;
             const isFilled = assigned.length >= minReq;
             
             if (assigned.length === 0 && minReq === 0) {
-                tbody += '<td><span style="color:#475569;font-size:0.75rem">—</span></td>';
+                tbody += '<td><span style="color:#9ca3af;font-size:0.75rem">—</span></td>';
             } else {
-                const cellColor = isFilled ? '' : 'border-left: 3px solid #ef4444;';
-                tbody += `<td style="${cellColor}"><div class="officer-cell">`;
+                const borderStyle = isFilled ? '' : 'border-left: 3px solid #dc2626;';
+                tbody += `<td style="${borderStyle}"><div class="officer-cell">`;
                 assigned.forEach(oid => {
                     const name = officerMap[oid]?.name?.split(' ')[0] || oid;
-                    tbody += `<span class="officer-tag">${name}</span>`;
+                    const initial = name.slice(0, 2).toUpperCase();
+                    tbody += `
+                        <span class="officer-tag" title="${officerMap[oid]?.name || oid}">
+                            <span class="officer-avatar">${initial}</span>
+                            <span>${name}</span>
+                        </span>`;
                 });
                 if (assigned.length === 0 && minReq > 0) {
-                    tbody += '<span style="color:#ef4444;font-size:0.72rem;font-weight:600">kosong!</span>';
+                    tbody += '<span style="color:#dc2626;font-size:0.72rem;font-weight:600">Kosong</span>';
                 }
                 tbody += '</div></td>';
             }
@@ -462,7 +384,7 @@ function renderOfficerStats() {
     
     tbody.innerHTML = stats.map(s => `
         <tr>
-            <td><span class="badge badge-info">${s.officer_id}</span></td>
+            <td><span class="badge badge-neutral">${s.officer_id}</span></td>
             <td><strong>${s.name}</strong></td>
             <td>${s.total_shifts}</td>
             <td>${s.total_hours} jam</td>
@@ -491,21 +413,19 @@ function renderShiftPie() {
             labels: ['Pagi', 'Siang', 'Malam'],
             datasets: [{
                 data: [pagi, siang, malam],
-                backgroundColor: ['rgba(251,191,36,0.85)', 'rgba(99,102,241,0.85)', 'rgba(139,92,246,0.85)'],
-                borderWidth: 0,
-                hoverOffset: 12,
-                borderRadius: 4
+                backgroundColor: ['#fbbf24', '#4f46e5', '#8b5cf6'],
+                borderWidth: 2,
+                borderColor: '#ffffff'
             }]
         },
         options: {
             responsive: true,
-            cutout: '65%',
-            animation: { animateRotate: true, duration: 1200, easing: 'easeOutQuart' },
+            maintainAspectRatio: false,
+            cutout: '70%',
             plugins: {
-                ...CHART_DEFAULTS.plugins,
                 legend: {
                     position: 'bottom',
-                    labels: { color: '#94a3b8', padding: 20, font: { family: "'Inter', sans-serif" }, usePointStyle: true }
+                    labels: { color: '#4b5563', boxWidth: 10, usePointStyle: true }
                 }
             }
         }
@@ -526,14 +446,14 @@ function renderHoursCompare() {
         data: {
             labels,
             datasets: [
-                { label: 'Jam Kerja', data: hours, backgroundColor: 'rgba(6,182,212,0.55)', borderRadius: 6, borderSkipped: false },
-                { label: `Rata-rata (${avg.toFixed(0)} jam)`, data: Array(labels.length).fill(avg), type: 'line', borderColor: '#f59e0b', borderDash: [6, 4], pointRadius: 0, fill: false, borderWidth: 2 }
+                { label: 'Jam Kerja', data: hours, backgroundColor: '#3b82f6', borderRadius: 2 },
+                { label: 'Rata-rata', data: Array(labels.length).fill(avg), type: 'line', borderColor: '#ea580c', borderWidth: 1.5, pointRadius: 0, fill: false }
             ]
         },
         options: mergeDefaults({
+            plugins: { legend: { display: false } },
             scales: {
-                x: { ticks: { color: '#64748b', font: { size: 10 } }, grid: { display: false } },
-                y: { ticks: { color: '#64748b' } }
+                x: { grid: { display: false } }
             }
         })
     });
@@ -544,34 +464,23 @@ function renderCPStats() {
     const stats = DATA.solver_stats || {};
     
     const items = [
-        { label: 'Total Assignments', value: stats.assignments || 0, sub: 'Variabel di-assign', icon: '📌' },
-        { label: 'Backtracks', value: stats.backtracks || 0, sub: 'Mundur & coba lain', icon: '↩️' },
-        { label: 'Constraint Checks', value: stats.constraint_checks || 0, sub: 'Forward checking', icon: '🔍' },
-        { label: 'Propagations', value: stats.propagations || 0, sub: 'Domain pruning', icon: '🌐' }
+        { label: 'Total Assignments', value: stats.assignments || 0, sub: 'Roster variables assigned', icon: '📌' },
+        { label: 'Backtracks Counter', value: stats.backtracks || 0, sub: 'Dead-ends encountered', icon: '↩️' },
+        { label: 'Constraint Checks', value: stats.constraint_checks || 0, sub: 'Rules validated', icon: '🔍' },
+        { label: 'Domain Propagations', value: stats.propagations || 0, sub: 'Search space pruned', icon: '✂️' }
     ];
     
     const grid = document.getElementById('cpStatsGrid');
-    grid.innerHTML = items.map((k, i) => `
-        <div class="kpi-card animate-in" style="animation-delay: ${i * 0.06}s">
-            <div class="kpi-label">${k.icon} ${k.label}</div>
-            <div class="kpi-value" data-target="${k.value}">0</div>
-            <div class="kpi-sub">${k.sub}</div>
+    grid.innerHTML = items.map(k => `
+        <div class="kpi-card">
+            <div class="kpi-info">
+                <div class="kpi-label">${k.label}</div>
+                <div class="kpi-value">${typeof k.value === 'number' ? k.value.toLocaleString() : k.value}</div>
+                <div class="kpi-sub">${k.sub}</div>
+            </div>
+            <div class="kpi-icon">${k.icon}</div>
         </div>
     `).join('');
-    
-    // Animate when visible
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                grid.querySelectorAll('.kpi-value').forEach(el => {
-                    const target = parseInt(el.dataset.target);
-                    if (!isNaN(target)) animateNumber(el, 0, target, 1200);
-                });
-                observer.disconnect();
-            }
-        });
-    });
-    observer.observe(grid);
 }
 
 function renderConstraintChecksChart() {
@@ -587,19 +496,17 @@ function renderConstraintChecksChart() {
         data: {
             labels,
             datasets: [{
-                label: 'Jumlah Checks',
+                label: 'Pengecekan',
                 data: checks,
-                backgroundColor: 'rgba(99,102,241,0.55)',
-                borderRadius: 8,
-                borderSkipped: false
+                backgroundColor: '#4f46e5',
+                borderRadius: 4
             }]
         },
         options: mergeDefaults({
             indexAxis: 'y',
             plugins: { legend: { display: false } },
             scales: {
-                x: { ticks: { color: '#64748b' } },
-                y: { ticks: { color: '#94a3b8', font: { size: 11 } }, grid: { display: false } }
+                y: { grid: { display: false } }
             }
         })
     });
@@ -618,19 +525,17 @@ function renderPruningChart() {
         data: {
             labels,
             datasets: [{
-                label: 'Domain Pruned',
+                label: 'Domain Dipangkas',
                 data: pruned,
-                backgroundColor: 'rgba(239,68,68,0.45)',
-                borderRadius: 8,
-                borderSkipped: false
+                backgroundColor: '#dc2626',
+                borderRadius: 4
             }]
         },
         options: mergeDefaults({
             indexAxis: 'y',
             plugins: { legend: { display: false } },
             scales: {
-                x: { ticks: { color: '#64748b' } },
-                y: { ticks: { color: '#94a3b8', font: { size: 11 } }, grid: { display: false } }
+                y: { grid: { display: false } }
             }
         })
     });
@@ -658,12 +563,12 @@ function renderConstraintTable() {
         const isValid = valEntry.violations === 0;
         return `
             <tr>
-                <td><span class="badge badge-info">C${info.num}</span></td>
+                <td><span class="badge badge-neutral">C${info.num}</span></td>
                 <td><strong style="text-transform: capitalize;">${key.replace(/_/g, ' ')}</strong></td>
-                <td style="color: var(--text-secondary)">${info.desc}</td>
+                <td>${info.desc}</td>
                 <td>${logEntry.checks.toLocaleString()}</td>
                 <td>${logEntry.pruned.toLocaleString()}</td>
-                <td><span class="constraint-status-badge ${isValid ? 'valid' : 'invalid'}">${valEntry.status} ${isValid ? 'Valid' : `${valEntry.violations} violasi`}</span></td>
+                <td><span class="constraint-status-badge ${isValid ? 'valid' : 'invalid'}">${isValid ? 'Valid' : 'Gagal'}</span></td>
             </tr>
         `;
     }).join('');
@@ -691,27 +596,27 @@ function renderComparisonTab() {
             const coverage = `${((stats.coverage || 0) * 100).toFixed(0)}%`;
             const fairness = `${((stats.fairness || 0) * 100).toFixed(0)}%`;
             
-            let statusText = '❌ Gagal';
+            let statusText = 'Gagal';
             let statusClass = 'badge-danger';
             
             if (stats.is_valid && stats.coverage === 1.0) {
-                statusText = '✅ Sukses';
+                statusText = 'Sukses';
                 statusClass = 'badge-success';
             } else if (stats.coverage > 0) {
-                statusText = '⚠️ Parsial';
+                statusText = 'Parsial';
                 statusClass = 'badge-warning';
             }
             
             html += '<tr>';
             if (isFirst) {
-                html += `<td rowspan="${methodsCount}" style="vertical-align: middle; font-weight: 700; background: rgba(99,102,241,0.03); border-right: 1px solid var(--border);">${scenarioNames[scenKey]}</td>`;
+                html += `<td rowspan="${methodsCount}" style="vertical-align: middle; font-weight: 700; background: #f9fafb; border-right: 1px solid var(--border);">${scenarioNames[scenKey]}</td>`;
                 isFirst = false;
             }
             html += `
                 <td><strong>${methodKey}</strong></td>
-                <td style="font-family: monospace;">${timeVal}</td>
-                <td style="font-family: monospace;">${backtracks}</td>
-                <td style="font-family: monospace;">${checks}</td>
+                <td>${timeVal}</td>
+                <td>${backtracks}</td>
+                <td>${checks}</td>
                 <td><span class="badge ${stats.coverage === 1.0 ? 'badge-success' : 'badge-danger'}">${coverage}</span></td>
                 <td>${fairness}</td>
                 <td><span class="badge ${statusClass}">${statusText}</span></td>
@@ -745,16 +650,14 @@ function renderComparisonTab() {
         data: {
             labels: ['S1 (25 Satpam)', 'S2 (22 Satpam)', 'S3 (Re-sched)'],
             datasets: [
-                { label: 'Optimized CP', data: [s1Times[0], s2Times[0], s3Times[0]], backgroundColor: 'rgba(6, 182, 212, 0.7)', borderRadius: 6, borderSkipped: false },
-                { label: 'Simple Backtracking', data: [s1Times[1], s2Times[1], s3Times[1]], backgroundColor: 'rgba(239, 68, 68, 0.55)', borderRadius: 6, borderSkipped: false },
-                { label: 'Greedy', data: [s1Times[2], s2Times[2], s3Times[2]], backgroundColor: 'rgba(99, 102, 241, 0.7)', borderRadius: 6, borderSkipped: false }
+                { label: 'Optimized CP', data: [s1Times[0], s2Times[0], s3Times[0]], backgroundColor: '#06b6d4', borderRadius: 2 },
+                { label: 'Simple Backtracking', data: [s1Times[1], s2Times[1], s3Times[1]], backgroundColor: '#ef4444', borderRadius: 2 },
+                { label: 'Greedy', data: [s1Times[2], s2Times[2], s3Times[2]], backgroundColor: '#4f46e5', borderRadius: 2 }
             ]
         },
         options: mergeDefaults({
-            maintainAspectRatio: false,
             scales: {
-                x: { ticks: { color: '#64748b' }, grid: { display: false } },
-                y: { ticks: { color: '#64748b' } }
+                x: { grid: { display: false } }
             }
         })
     });
@@ -774,9 +677,8 @@ function renderComparisonTab() {
                         (comparisons.scenario_1?.['Optimized CP']?.coverage || 0) * 100,
                         (comparisons.scenario_1?.['Optimized CP']?.fairness || 0) * 100
                     ],
-                    backgroundColor: 'rgba(6, 182, 212, 0.7)',
-                    borderRadius: 6,
-                    borderSkipped: false
+                    backgroundColor: '#06b6d4',
+                    borderRadius: 2
                 },
                 {
                     label: 'Simple Backtracking',
@@ -784,9 +686,8 @@ function renderComparisonTab() {
                         (comparisons.scenario_1?.['Simple Backtracking']?.coverage || 0) * 100,
                         (comparisons.scenario_1?.['Simple Backtracking']?.fairness || 0) * 100
                     ],
-                    backgroundColor: 'rgba(239, 68, 68, 0.55)',
-                    borderRadius: 6,
-                    borderSkipped: false
+                    backgroundColor: '#ef4444',
+                    borderRadius: 2
                 },
                 {
                     label: 'Greedy',
@@ -794,17 +695,15 @@ function renderComparisonTab() {
                         (comparisons.scenario_1?.['Greedy']?.coverage || 0) * 100,
                         (comparisons.scenario_1?.['Greedy']?.fairness || 0) * 100
                     ],
-                    backgroundColor: 'rgba(99, 102, 241, 0.7)',
-                    borderRadius: 6,
-                    borderSkipped: false
+                    backgroundColor: '#4f46e5',
+                    borderRadius: 2
                 }
             ]
         },
         options: mergeDefaults({
-            maintainAspectRatio: false,
             scales: {
-                x: { ticks: { color: '#64748b' }, grid: { display: false } },
-                y: { min: 0, max: 100, ticks: { color: '#64748b', callback: v => v + '%' } }
+                x: { grid: { display: false } },
+                y: { min: 0, max: 100, ticks: { callback: v => v + '%' } }
             }
         })
     });

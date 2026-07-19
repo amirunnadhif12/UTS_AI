@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mall Security Scheduling — Dashboard</title>
-    <meta name="description" content="Dashboard Sistem Penjadwalan Satpam Mall Otomatis menggunakan Constraint Programming — Backtracking + Forward Checking + MRV.">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏬</text></svg>">
+    <meta name="description" content="Dashboard Sistem Penjadwalan Satpam Mall Otomatis menggunakan Constraint Programming.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,17 +19,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- ═══ FLOATING PARTICLES ═══ -->
-    <div class="particles">
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-    </div>
 
     <!-- ═══ SIDEBAR OVERLAY (mobile) ═══ -->
     <div class="sidebar-overlay" id="sidebarOverlay"></div>
@@ -38,16 +27,18 @@
     <nav class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <div class="logo">
-                <span class="logo-icon">🏬</span>
-                <span class="logo-text">Mall Security</span>
+                <div class="logo-icon">🛡️</div>
+                <div class="logo-text">
+                    <span>Mall Security</span>
+                    <small class="logo-sub">Vigilant Operations</small>
+                </div>
             </div>
-            <small class="logo-sub">Scheduling System</small>
         </div>
         
         <ul class="nav-menu">
             <li class="nav-item active" data-tab="ringkasan">
                 <span class="nav-icon">📊</span>
-                <span class="nav-label">Ringkasan</span>
+                <span class="nav-label">Dashboard</span>
             </li>
             <li class="nav-item" data-tab="jadwal">
                 <span class="nav-icon">📅</span>
@@ -55,11 +46,11 @@
             </li>
             <li class="nav-item" data-tab="satpam">
                 <span class="nav-icon">👮</span>
-                <span class="nav-label">Statistik Satpam</span>
+                <span class="nav-label">Security Officers</span>
             </li>
             <li class="nav-item" data-tab="constraint">
                 <span class="nav-icon">⚙️</span>
-                <span class="nav-label">Analisis CP</span>
+                <span class="nav-label">Constraint Settings</span>
             </li>
             <li class="nav-item" data-tab="perbandingan">
                 <span class="nav-icon">⚖️</span>
@@ -80,15 +71,15 @@
         <div class="header-bar">
             <div class="header-left">
                 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-                <span class="header-title" id="headerTitle">📊 Ringkasan Sistem</span>
+                <span class="header-title" id="headerTitle">Dashboard Ringkasan</span>
             </div>
             <div class="header-right">
                 <span class="header-meta" id="headerMeta">
                     <!-- Diisi JS -->
                 </span>
                 <span class="header-badge" id="headerBadge">
-                    <span class="footer-dot"></span>
-                    <span>System Ready</span>
+                    <span class="status-dot"></span>
+                    <span>System Active</span>
                 </span>
             </div>
         </div>
@@ -96,239 +87,203 @@
         <!-- ─── LOADING STATE ─── -->
         <div id="loadingState" class="loading-overlay">
             <div class="loading-spinner"></div>
-            <span class="loading-text">Memuat data dashboard...</span>
-            <span class="loading-sub">Mengambil hasil solver dari output/dashboard_data.json</span>
+            <span class="loading-text">Memuat data operasional...</span>
+            <span class="loading-sub">Membaca output/dashboard_data.json</span>
         </div>
 
-        <!-- ─── CONTENT WRAPPER (hidden until data loads) ─── -->
+        <!-- ─── CONTENT WRAPPER ─── -->
         <div id="contentWrapper" style="display:none;">
 
-        <!-- ─── TAB 1: RINGKASAN ─── -->
-        <section class="tab-content active" id="tab-ringkasan">
-            <h1 class="page-title">📊 Ringkasan Sistem</h1>
-            <p class="page-subtitle">Overview performa penjadwalan satpam mall — metrik utama dan status constraint.</p>
-            
-            <div class="kpi-grid" id="kpiGrid">
-                <!-- KPI Cards diisi oleh JS -->
-            </div>
-
-            <!-- Progress Rings -->
-            <div class="card">
-                <h3 class="card-title">📈 Skor Kualitas Jadwal</h3>
-                <div class="progress-ring-container" id="progressRings">
-                    <!-- SVG Gradient Definitions -->
-                    <svg width="0" height="0" style="position:absolute;">
-                        <defs>
-                            <linearGradient id="gradientCoverage" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#06b6d4" />
-                                <stop offset="100%" stop-color="#6366f1" />
-                            </linearGradient>
-                            <linearGradient id="gradientFairness" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#8b5cf6" />
-                                <stop offset="100%" stop-color="#f59e0b" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
-                    <!-- Rings diisi oleh JS -->
+            <!-- ─── TAB 1: RINGKASAN ─── -->
+            <section class="tab-content active" id="tab-ringkasan">
+                <div class="page-header">
+                    <h1 class="page-title">Ringkasan Operasional</h1>
+                    <p class="page-subtitle">Metrik utama dan performa penjadwalan satpam berdasarkan pemenuhan batasan (constraints).</p>
                 </div>
-            </div>
-            
-            <div class="grid-2col">
-                <div class="card">
-                    <h3 class="card-title">🔒 Status 8 Constraint</h3>
-                    <div id="constraintStatus"></div>
-                </div>
-                <div class="card">
-                    <h3 class="card-title">📊 Distribusi Shift per Satpam</h3>
-                    <canvas id="chartShiftDist"></canvas>
-                </div>
-            </div>
-            
-            <div class="card">
-                <h3 class="card-title">⏱️ Jam Kerja per Satpam (jam/minggu)</h3>
-                <canvas id="chartHoursBar"></canvas>
-            </div>
-        </section>
-        
-        <!-- ─── TAB 2: JADWAL ─── -->
-        <section class="tab-content" id="tab-jadwal">
-            <h1 class="page-title">📅 Jadwal Mingguan</h1>
-            <p class="page-subtitle">Tabel alokasi satpam ke setiap pos jaga per hari dan shift. Klik tab shift untuk berpindah.</p>
-            
-            <div class="shift-selector">
-                <button class="shift-btn active" data-shift="PAGI"><span>🌅 Pagi (06-14)</span></button>
-                <button class="shift-btn" data-shift="SIANG"><span>☀️ Siang (14-22)</span></button>
-                <button class="shift-btn" data-shift="MALAM"><span>🌙 Malam (22-06)</span></button>
-            </div>
-            
-            <div class="card">
-                <div class="table-container">
-                    <table class="schedule-table" id="scheduleTable">
-                        <thead><tr><th>Area Mall</th></tr></thead>
-                        <tbody></tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-        
-        <!-- ─── TAB 3: STATISTIK SATPAM ─── -->
-        <section class="tab-content" id="tab-satpam">
-            <h1 class="page-title">👮 Statistik Satpam</h1>
-            <p class="page-subtitle">Detail alokasi kerja, distribusi shift, dan keahlian setiap petugas keamanan.</p>
-            
-            <div class="grid-2col">
-                <div class="card">
-                    <h3 class="card-title">🍩 Distribusi Tipe Shift</h3>
-                    <canvas id="chartShiftPie"></canvas>
-                </div>
-                <div class="card">
-                    <h3 class="card-title">📊 Perbandingan Jam Kerja</h3>
-                    <canvas id="chartHoursCompare"></canvas>
-                </div>
-            </div>
-            
-            <div class="card">
-                <h3 class="card-title">📋 Detail per Satpam</h3>
-                <div class="search-container">
-                    <span class="search-icon">🔍</span>
-                    <input type="text" class="search-input" id="officerSearch" placeholder="Cari nama satpam...">
-                </div>
-                <div class="table-container">
-                    <table class="data-table" id="officerTable">
-                        <thead>
-                            <tr>
-                                <th>ID</th>
-                                <th>Nama</th>
-                                <th>Total Shift</th>
-                                <th>Jam Kerja</th>
-                                <th>Hari Kerja</th>
-                                <th>Libur</th>
-                                <th>Keahlian</th>
-                            </tr>
-                        </thead>
-                        <tbody></tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-        
-        <!-- ─── TAB 4: ANALISIS CP ─── -->
-        <section class="tab-content" id="tab-constraint">
-            <h1 class="page-title">⚙️ Analisis Constraint Programming</h1>
-            <p class="page-subtitle">Metrik performa solver — jumlah assignments, backtracks, constraint checks, dan domain pruning.</p>
-            
-            <div class="card">
-                <h3 class="card-title">🧠 Tentang Metode CP</h3>
-                <div class="cp-info">
-                    <p><strong>Constraint Programming (CP)</strong> adalah metode AI yang menyelesaikan masalah kombinatorial dengan:</p>
-                    <ol>
-                        <li><strong>Definisi Variabel</strong> — Setiap slot jadwal (hari × shift × lokasi) adalah variabel</li>
-                        <li><strong>Definisi Domain</strong> — Satpam yang eligible untuk setiap slot</li>
-                        <li><strong>Definisi Constraint</strong> — 8 aturan keras yang harus dipenuhi</li>
-                        <li><strong>Backtracking Search</strong> — Mencoba assign, jika gagal → mundur dan coba lain</li>
-                    </ol>
-                    <p><strong>Teknik optimasi yang digunakan:</strong></p>
-                    <ul>
-                        <li><strong>Forward Checking</strong> — Cek constraint SEBELUM assign (cegah dead-end)</li>
-                        <li><strong>MRV Heuristic</strong> — Prioritaskan slot dengan domain terkecil</li>
-                        <li><strong>Least Constraining Value</strong> — Pilih satpam yang paling sedikit shift-nya (fairness)</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="kpi-grid kpi-grid-4" id="cpStatsGrid">
-                <!-- Diisi JS -->
-            </div>
-            
-            <div class="grid-2col">
-                <div class="card">
-                    <h3 class="card-title">📊 Constraint Check per Jenis</h3>
-                    <canvas id="chartConstraintChecks"></canvas>
-                </div>
-                <div class="card">
-                    <h3 class="card-title">✂️ Domain Pruning per Constraint</h3>
-                    <canvas id="chartPruning"></canvas>
-                </div>
-            </div>
-            
-            <div class="card">
-                <h3 class="card-title">📋 Detail 8 Constraint</h3>
-                <div class="table-container">
-                    <table class="data-table" id="constraintTable">
-                        <thead>
-                            <tr>
-                                <th>#</th>
-                                <th>Constraint</th>
-                                <th>Deskripsi</th>
-                                <th>Checks</th>
-                                <th>Pruned</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-                        <tbody></tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-        
-        <!-- ─── TAB 5: PERBANDINGAN METODE ─── -->
-        <section class="tab-content" id="tab-perbandingan">
-            <h1 class="page-title">⚖️ Perbandingan Metode &amp; Skenario</h1>
-            <p class="page-subtitle">Evaluasi kinerja 3 solver (Optimized CP, Simple Backtracking, Greedy) pada 3 skenario operasional.</p>
-            
-            <div class="card">
-                <h3 class="card-title">📊 Analisis Perbandingan Kinerja Solver</h3>
-                <p style="color:#94a3b8;font-size:0.85rem;margin-bottom:1.5rem;line-height:1.7;">
-                    Tabel di bawah menyajikan metrik performa masing-masing solver di bawah tiga skenario pengujian:<br>
-                    • <strong>Skenario 1 (Kondisi Normal):</strong> 25 satpam (kapasitas longgar, slack 19%).<br>
-                    • <strong>Skenario 2 (Kondisi Ketat):</strong> 22 satpam (kapasitas sangat ketat).<br>
-                    • <strong>Skenario 3 (Re-scheduling Darurat):</strong> 25 satpam, namun 5 satpam izin mendadak di hari Rabu &amp; Kamis.
-                </p>
                 
-                <div class="table-container">
-                    <table class="data-table" id="comparisonTable">
-                        <thead>
-                            <tr>
-                                <th>Skenario</th>
-                                <th>Metode Solver</th>
-                                <th>Solve Time</th>
-                                <th>Backtracks</th>
-                                <th>Constraint Checks</th>
-                                <th>Coverage</th>
-                                <th>Fairness</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <!-- Diisi JS -->
-                        </tbody>
-                    </table>
+                <div class="kpi-grid" id="kpiGrid">
+                    <!-- KPI Cards diisi oleh JS -->
                 </div>
-            </div>
-            
-            <div class="grid-2col">
-                <div class="card">
-                    <h3 class="card-title">⏱️ Waktu Eksekusi (Solve Time - Detik)</h3>
-                    <div style="height: 300px; position: relative;">
-                        <canvas id="chartCompareTime"></canvas>
-                    </div>
-                </div>
-                <div class="card">
-                    <h3 class="card-title">📈 Metrik Kualitas Jadwal (Skenario 1)</h3>
-                    <div style="height: 300px; position: relative;">
-                        <canvas id="chartCompareScores"></canvas>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        </div><!-- end contentWrapper -->
+                <div class="grid-2col">
+                    <div class="card">
+                        <h3 class="card-title">📈 Skor Kualitas &amp; Kinerja Jadwal</h3>
+                        <div class="score-summary" id="scoreSummary">
+                            <!-- Diisi oleh JS -->
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">🔒 Status Pemenuhan Constraint</h3>
+                        <div id="constraintStatus"></div>
+                    </div>
+                </div>
+                
+                <div class="grid-2col">
+                    <div class="card">
+                        <h3 class="card-title">📊 Distribusi Shift per Satpam</h3>
+                        <canvas id="chartShiftDist" style="max-height: 280px;"></canvas>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">⏱️ Jam Kerja Mingguan per Satpam</h3>
+                        <canvas id="chartHoursBar" style="max-height: 280px;"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ─── TAB 2: JADWAL ─── -->
+            <section class="tab-content" id="tab-jadwal">
+                <div class="page-header">
+                    <h1 class="page-title">Jadwal Mingguan</h1>
+                    <p class="page-subtitle">Penugasan satpam ke pos jaga mall per hari berdasarkan shift yang dipilih.</p>
+                </div>
+                
+                <div class="shift-selector">
+                    <button class="shift-btn active" data-shift="PAGI"><span>🌅 Pagi (06:00 - 14:00)</span></button>
+                    <button class="shift-btn" data-shift="SIANG"><span>☀️ Siang (14:00 - 22:00)</span></button>
+                    <button class="shift-btn" data-shift="MALAM"><span>🌙 Malam (22:00 - 06:00)</span></button>
+                </div>
+                
+                <div class="card">
+                    <div class="table-container">
+                        <table class="schedule-table" id="scheduleTable">
+                            <thead><tr><th>Area Mall</th></tr></thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ─── TAB 3: STATISTIK SATPAM ─── -->
+            <section class="tab-content" id="tab-satpam">
+                <div class="page-header">
+                    <h1 class="page-title">Security Officers</h1>
+                    <p class="page-subtitle">Daftar lengkap satpam beserta total jam kerja, hari bertugas, dan kompetensi keahlian.</p>
+                </div>
+                
+                <div class="grid-7-3">
+                    <div class="card">
+                        <h3 class="card-title">📋 Profil &amp; Beban Kerja Satpam</h3>
+                        <div class="search-container">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" class="search-input" id="officerSearch" placeholder="Cari nama satpam atau ID...">
+                        </div>
+                        <div class="table-container">
+                            <table class="data-table" id="officerTable">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Nama Satpam</th>
+                                        <th>Total Shift</th>
+                                        <th>Jam Kerja</th>
+                                        <th>Hari Kerja</th>
+                                        <th>Libur</th>
+                                        <th>Keahlian</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">🍩 Distribusi Beban Shift</h3>
+                        <canvas id="chartShiftPie" style="max-height: 240px; margin-bottom: 1.5rem;"></canvas>
+                        <h3 class="card-title">📊 Rata-rata Jam Kerja</h3>
+                        <canvas id="chartHoursCompare" style="max-height: 200px;"></canvas>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ─── TAB 4: ANALISIS CP ─── -->
+            <section class="tab-content" id="tab-constraint">
+                <div class="page-header">
+                    <h1 class="page-title">Constraint Settings &amp; Solver Analysis</h1>
+                    <p class="page-subtitle">Metrik internal jalannya algoritma Constraint Programming solver saat pencarian solusi.</p>
+                </div>
+                
+                <div class="kpi-grid kpi-grid-4" id="cpStatsGrid">
+                    <!-- Diisi JS -->
+                </div>
+                
+                <div class="grid-2col">
+                    <div class="card">
+                        <h3 class="card-title">📊 Frekuensi Pengecekan Batasan (Checks)</h3>
+                        <canvas id="chartConstraintChecks" style="max-height: 280px;"></canvas>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">✂️ Jumlah Domain yang Dipangkas (Pruning)</h3>
+                        <canvas id="chartPruning" style="max-height: 280px;"></canvas>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">📋 Parameter &amp; Evaluasi 8 Aturan Batasan</h3>
+                    <div class="table-container">
+                        <table class="data-table" id="constraintTable">
+                            <thead>
+                                <tr>
+                                    <th>Kode</th>
+                                    <th>Batasan (Constraint)</th>
+                                    <th>Deskripsi Batasan Operasional</th>
+                                    <th>Checks</th>
+                                    <th>Pruning</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- ─── TAB 5: PERBANDINGAN METODE ─── -->
+            <section class="tab-content" id="tab-perbandingan">
+                <div class="page-header">
+                    <h1 class="page-title">Perbandingan Metode &amp; Skenario</h1>
+                    <p class="page-subtitle">Komparasi efisiensi waktu solve, backtracks, serta kualitas hasil di 3 skenario berbeda.</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">📊 Tabel Matrik Kinerja Solver</h3>
+                    <div class="table-container">
+                        <table class="data-table" id="comparisonTable">
+                            <thead>
+                                <tr>
+                                    <th>Skenario</th>
+                                    <th>Metode Solver</th>
+                                    <th>Solve Time</th>
+                                    <th>Backtracks</th>
+                                    <th>Checks</th>
+                                    <th>Coverage</th>
+                                    <th>Fairness</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Diisi JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="grid-2col">
+                    <div class="card">
+                        <h3 class="card-title">⏱️ Kecepatan Eksekusi (Solve Time - Detik)</h3>
+                        <canvas id="chartCompareTime" style="max-height: 280px;"></canvas>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-title">📈 Tingkat Cakupan &amp; Keadilan (Skenario 1)</h3>
+                        <canvas id="chartCompareScores" style="max-height: 280px;"></canvas>
+                    </div>
+                </div>
+            </section>
+
+        </div>
 
         <!-- ─── FOOTER ─── -->
         <div class="dashboard-footer" id="dashboardFooter" style="display:none;">
             <div class="footer-left">
-                <span class="footer-dot"></span>
-                <span>Mall Security Scheduling System — Constraint Programming</span>
+                <span class="status-dot"></span>
+                <span>Sistem Penjadwalan Satpam Mall — Constraint Programming (Light Mode)</span>
             </div>
             <span id="footerTimestamp"></span>
         </div>

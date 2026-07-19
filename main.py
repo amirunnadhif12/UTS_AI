@@ -48,7 +48,24 @@ def run_solver_metrics(solver_class, officers, locations, shift_config, method_n
         schedule, stats, log = solver.solve_simple_backtracking(max_backtracks=5000)
     else: # Greedy
         schedule, stats, log = solver.solve_greedy()
-        
+    
+    # Handle None schedule (solver gagal)
+    if schedule is None:
+        stats = stats or {'solve_time': 0, 'backtracks': 0, 'constraint_checks': 0,
+                          'propagations': 0, 'assignments': 0, 'slots_total': 0, 'slots_filled': 0}
+        log = log or {}
+        validation = solver.validate(None)
+        return {
+            'schedule': None,
+            'stats': stats,
+            'log': log,
+            'validation': validation,
+            'fairness': 0.0,
+            'coverage': 0.0,
+            'violations': validation['total_violations'],
+            'is_valid': False
+        }
+    
     # Validasi dan perhitungan skor
     validation = solver.validate(schedule)
     fairness = solver.get_fairness_score(schedule)
@@ -153,6 +170,25 @@ def main():
         
     print()
     
+    # ─── Comparison Summary ───
+    print("  ┌─────────────────────┬──────────────────────┬──────────┬──────────┬──────────┐")
+    print("  │ Skenario            │ Metode               │ Coverage │ Fairness │ Status   │")
+    print("  ├─────────────────────┼──────────────────────┼──────────┼──────────┼──────────┤")
+    scenario_labels = {
+        'scenario_1': 'S1 Normal (25)',
+        'scenario_2': 'S2 Ketat  (22)',
+        'scenario_3': 'S3 Darurat    '
+    }
+    for skey, slabel in scenario_labels.items():
+        scen = comparison_results.get(skey, {})
+        for mkey, mdata in scen.items():
+            cov = f"{mdata.get('coverage', 0)*100:.0f}%"
+            fair = f"{mdata.get('fairness', 0)*100:.0f}%"
+            status = '✅ Valid' if mdata.get('is_valid') else '❌ Gagal'
+            print(f"  │ {slabel:19s} │ {mkey:20s} │ {cov:>8s} │ {fair:>8s} │ {status:>8s} │")
+    print("  └─────────────────────┴──────────────────────┴──────────┴──────────┴──────────┘")
+    print()
+    
     # ═══════════════════════════════════════════════════════════
     # TAHAP 3: VALIDASI UTAMA (Skenario 1 - Optimized CP)
     # ═══════════════════════════════════════════════════════════
@@ -161,10 +197,19 @@ def main():
     print("=" * 60)
     print()
     
-    schedule = s1_optimized_res['schedule']
-    validation = s1_optimized_res['validation']
-    fairness = s1_optimized_res['fairness']
-    coverage = s1_optimized_res['coverage']
+    if s1_optimized_res is None or s1_optimized_res.get('schedule') is None:
+        print("  ⚠️ Solver Optimized CP gagal menemukan solusi!")
+        print("  Melanjutkan dengan data kosong...")
+        print()
+        schedule = None
+        validation = {'is_valid': False, 'total_violations': 0, 'constraints': {}}
+        fairness = 0.0
+        coverage = 0.0
+    else:
+        schedule = s1_optimized_res['schedule']
+        validation = s1_optimized_res['validation']
+        fairness = s1_optimized_res['fairness']
+        coverage = s1_optimized_res['coverage']
     
     print(f"  Jadwal Valid: {'✅ YA' if validation['is_valid'] else '⚠️ TIDAK'}")
     print(f"  Total Pelanggaran: {validation['total_violations']}")
@@ -209,8 +254,8 @@ def main():
         'shift_config': shift_config,
         'officer_statistics': officer_stats,
         'validation': validation,
-        'solver_stats': s1_optimized_res['stats'],
-        'constraint_log': s1_optimized_res['log'],
+        'solver_stats': s1_optimized_res['stats'] if s1_optimized_res else {},
+        'constraint_log': s1_optimized_res['log'] if s1_optimized_res else {},
         'scores': {
             'fairness': fairness,
             'coverage': coverage,

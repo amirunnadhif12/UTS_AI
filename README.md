@@ -1,22 +1,22 @@
-# 🗓️ Sistem Penjadwalan Satpam Mall Otomatis (Constraint Programming)
+# 🗓️ Sistem Penjadwalan Satpam Mall Otomatis
+
+**Constraint Programming — Backtracking + Forward Checking + MRV Heuristic**
 
 Sistem penjadwalan satpam otomatis untuk area mall berbasis **Constraint Programming** menggunakan kombinasi **Backtracking Search, Forward Checking, dan Heuristic MRV (Minimum Remaining Values)**. Projek ini membandingkan kinerja algoritma **Optimized CP**, **Simple Backtracking**, dan **Greedy Algorithm** dalam menyelesaikan penjadwalan kompleks berdasarkan 8 batasan (*constraints*) operasional riil.
 
-Aplikasi ini dilengkapi dengan simulasi 3 skenario operasional dan visualisasi hasil interaktif berbasis web (**Dashboard**).
+Aplikasi ini dilengkapi dengan simulasi 3 skenario operasional dan visualisasi hasil interaktif berbasis web (**Dashboard**) dengan desain premium dark mode.
 
 ---
 
 ## 📂 Struktur Direktori Projek
-
-Berikut adalah struktur file utama di dalam projek ini:
 
 ```text
 📁 Projek akhir/
 │
 ├── 📁 dashboard/               # Interface Dashboard Web (HTML, CSS, JS)
 │   ├── index.html              # Halaman utama visualisasi dashboard
-│   ├── style.css               # Desain antarmuka dashboard (dark mode, layout)
-│   └── app.js                  # Logika interaktif & visualisasi grafik (Chart.js)
+│   ├── style.css               # Desain premium dark mode + glassmorphism
+│   └── app.js                  # Logika interaktif, animasi, & visualisasi (Chart.js)
 │
 ├── 📁 data/                    # Data input sistem (JSON)
 │   ├── officers.json           # Data profil, ketersediaan, dan keahlian satpam
@@ -46,76 +46,98 @@ Berikut adalah struktur file utama di dalam projek ini:
 ## ⚡ Persyaratan Sistem & Instalasi
 
 ### 1. Prasyarat
-Pastikan Anda sudah menginstal **Python 3.8** atau versi yang lebih baru di sistem Anda.
+- **Python 3.8** atau lebih baru
+- Koneksi internet (untuk memuat Google Fonts & Chart.js CDN di dashboard)
 
 ### 2. Instalasi Library Dependensi
-Instal pustaka Python yang dibutuhkan dengan menjalankan perintah berikut di terminal/command prompt Anda:
-
 ```bash
 pip install -r requirements.txt
 ```
 
-*Catatan: Dependensi utama meliputi `numpy`, `pandas`, `scikit-learn`, `joblib`, dan `python-docx` (untuk ekspor dokumen).*
+Dependensi utama:
+| Library | Kegunaan |
+|---------|----------|
+| `numpy` | Komputasi numerik |
+| `pandas` | Manipulasi data |
+| `scikit-learn` | Model machine learning prediksi risiko |
+| `joblib` | Serialisasi model ML |
+| `python-docx` | Ekspor dokumen Word (makalah IEEE) |
+| `lxml` | Parser XML untuk pembuatan dokumen |
 
 ---
 
 ## 🚀 Panduan Menjalankan Projek
 
-Ikuti langkah-langkah di bawah ini untuk menjalankan keseluruhan alur projek dari pemrosesan data hingga visualisasi:
-
-### Langkah 1: Jalankan Pipeline Penjadwalan & Solver
-Jalankan file `main.py` untuk menjalankan pipeline utama. Proses ini akan otomatis:
-1. Menghasilkan/memperbarui data satpam dan area.
-2. Menyelesaikan penjadwalan menggunakan 3 algoritma pembanding untuk 3 skenario yang berbeda (Normal, Satpam Terbatas, dan Rescheduling Darurat).
-3. Melakukan evaluasi metrik (kecepatan solver, jumlah pelanggaran constraint, keadilan distribusi shift, tingkat cakupan area).
-4. Menyimpan seluruh hasil kalkulasi ke dalam folder `output/`.
-
-Perintah eksekusi:
+### Langkah 1: Jalankan Pipeline Utama
 ```bash
 python main.py
 ```
 
-### Langkah 2: Jalankan Dashboard Interaktif Web
-Karena halaman Dashboard menggunakan mekanisme `fetch` untuk memuat data hasil solver dari `output/dashboard_data.json`, membuka file HTML secara langsung di browser (`file://`) akan diblokir oleh kebijakan keamanan CORS browser.
+Pipeline ini akan otomatis:
+1. ✅ Menghasilkan data sintetis satpam (25 orang) dan 8 area mall
+2. ✅ Menjalankan 3 algoritma solver pada 3 skenario berbeda (9 eksperimen)
+3. ✅ Menampilkan ringkasan tabel perbandingan di console
+4. ✅ Memvalidasi jadwal terhadap 8 constraint
+5. ✅ Menyimpan hasil ke folder `output/`
 
-Oleh karena itu, Anda **harus** menjalankan server lokal. Cara paling mudah adalah dengan menggunakan modul server bawaan Python:
+### Langkah 2: Buka Dashboard Interaktif
+Dashboard membutuhkan **server lokal** (karena fetch API/CORS):
 
-1. Buka terminal baru di direktori root projek ini (`Projek akhir`).
-2. Jalankan perintah server berikut:
-   ```bash
-   python -m http.server 8000
-   ```
-3. Buka browser Anda dan akses alamat berikut:
-   ```text
-   http://localhost:8000/dashboard/
-   ```
+```bash
+python -m http.server 8000
+```
 
-Di dashboard ini, Anda dapat melihat visualisasi grafik perbandingan algoritma, status pemenuhan 8 constraint, tabel jadwal mingguan interaktif per shift, serta performa dan statistik kerja masing-masing satpam.
+Lalu buka browser di:
+```
+http://localhost:8000/dashboard/
+```
 
-### Langkah 3: Ekspor Laporan Makalah IEEE (Opsional)
-Jika Anda ingin menghasilkan dokumen makalah IEEE formal (`paper.docx`) yang mencakup analisis metode ini secara akademis, jalankan skrip berikut:
+### Fitur Dashboard:
+| Tab | Konten |
+|-----|--------|
+| 📊 **Ringkasan** | KPI cards animasi, progress rings coverage/fairness, status 8 constraint, grafik distribusi shift & jam kerja |
+| 📅 **Jadwal Mingguan** | Tabel alokasi satpam per hari, shift pagi/siang/malam |
+| 👮 **Statistik Satpam** | Tabel detail per satpam dengan search/filter, chart distribusi shift & jam kerja |
+| ⚙️ **Analisis CP** | Metrik solver (assignments, backtracks, constraint checks), chart constraint checks & pruning |
+| ⚖️ **Perbandingan Metode** | Tabel & grafik perbandingan 3 solver × 3 skenario |
 
+### Langkah 3: Ekspor Makalah IEEE (Opsional)
 ```bash
 python generate_docx.py
 ```
-Hasil file `paper.docx` akan tersimpan langsung di direktori utama projek.
+Menghasilkan file `paper.docx` dalam format IEEE.
 
 ---
 
-## 🧠 Skenario & Constraint yang Diselesaikan
+## 🧠 Skenario & Constraint
 
-### 3 Skenario Pengujian:
-1. **Skenario 1 (Kondisi Normal):** Penjadwalan dengan kapasitas penuh (25 Satpam) untuk memenuhi seluruh area pos jaga.
-2. **Skenario 2 (Kondisi Terbatas):** Menguji ketahanan solver hanya dengan menggunakan 22 Satpam aktif.
-3. **Skenario 3 (Emergency Rescheduling):** Simulasi darurat di mana 5 satpam mengajukan izin absen di hari Rabu dan Kamis secara bersamaan.
+### 3 Skenario Pengujian
+| Skenario | Deskripsi | Satpam |
+|----------|-----------|--------|
+| **S1 Normal** | Kapasitas penuh, slack ~19% | 25 |
+| **S2 Ketat** | Sumber daya terbatas | 22 |
+| **S3 Darurat** | 5 satpam izin di Rabu & Kamis | 25 (efektif ~20) |
 
-### 8 Constraint Utama (C1 - C8):
-Sistem solver dirancang untuk mematuhi aturan berikut demi kenyamanan dan efisiensi penjadwalan:
-- **C1 (Ketersediaan Hari):** Satpam hanya dijadwalkan pada hari-hari ketersediaan mereka.
-- **C2 (Kesesuaian Keahlian):** Satpam harus memiliki sertifikasi/keahlian khusus yang diminta pos jaga (misal: *Surveillance* untuk area ATM).
-- **C3 (Batas Minimum Petugas):** Setiap pos wajib diisi oleh jumlah personil minimum yang ditentukan.
-- **C4 (Maksimum Shift Harian):** Satpam maksimal bekerja 1 shift saja per hari.
-- **C5 (Batas Jam Kerja Mingguan):** Maksimal 48 jam kerja per minggu per satpam demi menghindari kelelahan.
-- **C6 (Maksimum Hari Kerja Berturut-turut):** Satpam tidak boleh bekerja lebih dari 5 hari berturut-turut tanpa libur.
-- **C7 (Waktu Istirahat Pasca-Shift Malam):** Satpam yang mendapat shift malam dilarang ditempatkan di shift pagi atau shift malam berikutnya pada hari berikutnya untuk memastikan waktu istirahat yang cukup.
-- **C8 (Keadilan Distribusi Shift / Fairness):** Deviasi alokasi total jam kerja antar-satpam diminimalisir agar adil dan merata.
+### 8 Constraint Utama
+| Kode | Nama | Deskripsi |
+|------|------|-----------|
+| C1 | Max Hours | Maks 48 jam/minggu per satpam |
+| C2 | Rest Period | Min 8 jam istirahat (no MALAM→PAGI) |
+| C3 | Consecutive Days | Maks 5 hari kerja berturut-turut |
+| C4 | Day Off | Min 1 hari libur per minggu |
+| C5 | Min Officers | Setiap pos terisi sesuai kebutuhan minimum |
+| C6 | Skill Match | Satpam punya keahlian yang dibutuhkan pos |
+| C7 | Availability | Hanya dijadwalkan di hari tersedia |
+| C8 | No Double Shift | Tidak di 2 pos bersamaan dalam 1 shift |
+
+---
+
+## 📊 Hasil Terakhir (Skenario 1 — Normal)
+
+| Metrik | Nilai |
+|--------|-------|
+| Coverage | **100%** |
+| Fairness | **96.1%** |
+| Violations | **0** |
+| Waktu Solve | **~0.08 detik** |
+| Metode | Optimized CP (Backtracking + FC + MRV + LCV) |

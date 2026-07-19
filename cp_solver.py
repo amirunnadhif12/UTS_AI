@@ -27,6 +27,7 @@ import sys
 import time
 import random
 import copy
+import math
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -58,6 +59,9 @@ class CPSolver:
         self.shift_config = shift_config
         self.days = shift_config['days']
         self.shifts = [s['id'] for s in shift_config['shifts']]
+        
+        # Incremental tracking for performance optimization
+        self.officer_shift_count = {o['id']: 0 for o in officers}
         
         # Statistik solver
         self.stats = {
@@ -362,17 +366,9 @@ class CPSolver:
         Urutkan domain berdasarkan Least Constraining Value:
         - Satpam dengan jam kerja paling sedikit dipilih duluan
         - Ini mendorong distribusi yang adil (fairness)
+        - Menggunakan cached officer_shift_count untuk performa O(1) per officer
         """
-        def shift_count(oid):
-            count = 0
-            for day in self.days:
-                for shift in self.shifts:
-                    for loc in assignments.get(day, {}).get(shift, {}):
-                        if oid in assignments[day][shift][loc]:
-                            count += 1
-            return count
-        
-        return sorted(domain, key=lambda oid: shift_count(oid))
+        return sorted(domain, key=lambda oid: self.officer_shift_count.get(oid, 0))
     
     # ═══════════════════════════════════════════════════════════
     # SOLVERS (CP, Simple, Greedy)
@@ -396,9 +392,10 @@ class CPSolver:
             'slots_filled': 0
         }
         
-        # Reset logs
+        # Reset logs and counters
         for k in self.constraint_log:
             self.constraint_log[k] = {'checks': 0, 'pruned': 0}
+        self.officer_shift_count = {oid: 0 for oid in self.officer_ids}
             
         # Inisialisasi jadwal kosong
         schedule = {}
@@ -468,6 +465,7 @@ class CPSolver:
                     return None
                 # Assign
                 schedule[day][shift][loc_id].append(officer_id)
+                self.officer_shift_count[officer_id] += 1
                 self.stats['assignments'] += 1
                 
                 # Recurse
@@ -477,6 +475,7 @@ class CPSolver:
                     
                 # Backtrack
                 schedule[day][shift][loc_id].remove(officer_id)
+                self.officer_shift_count[officer_id] -= 1
                 
             return None
             
@@ -512,9 +511,10 @@ class CPSolver:
             'slots_filled': 0
         }
         
-        # Reset logs
+        # Reset logs and counters
         for k in self.constraint_log:
             self.constraint_log[k] = {'checks': 0, 'pruned': 0}
+        self.officer_shift_count = {oid: 0 for oid in self.officer_ids}
             
         # Inisialisasi jadwal kosong
         schedule = {}
@@ -557,6 +557,7 @@ class CPSolver:
                 if valid:
                     # Assign
                     schedule[day][shift][loc_id].append(officer_id)
+                    self.officer_shift_count[officer_id] += 1
                     self.stats['assignments'] += 1
                     
                     # Recurse
@@ -566,6 +567,7 @@ class CPSolver:
                         
                     # Backtrack
                     schedule[day][shift][loc_id].remove(officer_id)
+                    self.officer_shift_count[officer_id] -= 1
                     self.stats['backtracks'] += 1
                     
             return None
@@ -598,9 +600,10 @@ class CPSolver:
             'slots_filled': 0
         }
         
-        # Reset logs
+        # Reset logs and counters
         for k in self.constraint_log:
             self.constraint_log[k] = {'checks': 0, 'pruned': 0}
+        self.officer_shift_count = {oid: 0 for oid in self.officer_ids}
             
         total_slots = 0
         for loc in self.locations:
@@ -639,6 +642,7 @@ class CPSolver:
                         # Assign satpam pertama (paling sedikit shift = paling adil)
                         chosen = ordered_domain[0]
                         schedule[day][shift][loc_id].append(chosen)
+                        self.officer_shift_count[chosen] += 1
                         self.stats['assignments'] += 1
                         filled += 1
             
@@ -908,8 +912,6 @@ class CPSolver:
         """Hitung skor keadilan (0-1). Std rendah = skor tinggi."""
         if not schedule:
             return 0.0
-            
-        import math
         counts = []
         for oid in self.officer_ids:
             count = sum(

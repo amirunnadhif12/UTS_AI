@@ -1822,7 +1822,7 @@
     "assignments": 126,
     "propagations": 126,
     "constraint_checks": 3150,
-    "solve_time": 0.1097,
+    "solve_time": 0.0846,
     "slots_total": 126,
     "slots_filled": 126
   },
@@ -1866,7 +1866,7 @@
     "violations": 0
   },
   "metadata": {
-    "generated_at": "2026-07-09 13:52:18",
+    "generated_at": "2026-07-19 15:22:14",
     "method": "Constraint Programming",
     "solver": "Backtracking + Forward Checking + MRV",
     "num_officers": 25,
@@ -1877,7 +1877,7 @@
   "comparisons": {
     "scenario_1": {
       "Optimized CP": {
-        "solve_time": 0.1097,
+        "solve_time": 0.0846,
         "backtracks": 0,
         "constraint_checks": 3150,
         "coverage": 1.0,
@@ -1886,7 +1886,7 @@
         "is_valid": true
       },
       "Simple Backtracking": {
-        "solve_time": 2.558,
+        "solve_time": 2.5616,
         "backtracks": 5102,
         "constraint_checks": 126128,
         "coverage": 0.0,
@@ -1895,7 +1895,7 @@
         "is_valid": false
       },
       "Greedy": {
-        "solve_time": 0.12,
+        "solve_time": 0.08,
         "backtracks": 0,
         "constraint_checks": 3150,
         "coverage": 1.0,
@@ -1906,7 +1906,7 @@
     },
     "scenario_2": {
       "Optimized CP": {
-        "solve_time": 1.6063,
+        "solve_time": 1.44,
         "backtracks": 5000,
         "constraint_checks": 290114,
         "coverage": 0.0,
@@ -1915,7 +1915,7 @@
         "is_valid": false
       },
       "Simple Backtracking": {
-        "solve_time": 0.5468,
+        "solve_time": 0.5403,
         "backtracks": 5069,
         "constraint_checks": 110707,
         "coverage": 0.0,
@@ -1924,7 +1924,7 @@
         "is_valid": false
       },
       "Greedy": {
-        "solve_time": 0.1,
+        "solve_time": 0.07,
         "backtracks": 5,
         "constraint_checks": 2772,
         "coverage": 0.9603,
@@ -1935,7 +1935,7 @@
     },
     "scenario_3": {
       "Optimized CP": {
-        "solve_time": 2.1027,
+        "solve_time": 1.4527,
         "backtracks": 5000,
         "constraint_checks": 358000,
         "coverage": 0.0,
@@ -1944,7 +1944,7 @@
         "is_valid": false
       },
       "Simple Backtracking": {
-        "solve_time": 0.7654,
+        "solve_time": 0.5158,
         "backtracks": 5052,
         "constraint_checks": 125610,
         "coverage": 0.0,
@@ -1953,7 +1953,7 @@
         "is_valid": false
       },
       "Greedy": {
-        "solve_time": 0.16,
+        "solve_time": 0.08,
         "backtracks": 3,
         "constraint_checks": 3150,
         "coverage": 0.9762,

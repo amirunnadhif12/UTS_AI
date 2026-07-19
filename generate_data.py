@@ -56,16 +56,21 @@ def generate_officers(num_officers=25):
     used_names = set()
     
     for i in range(num_officers):
-        # Buat nama unik
-        while True:
-            name = f"{first_names[i % len(first_names)]} {last_names[i % len(last_names)]}"
-            if name not in used_names:
+        # Buat nama unik dengan fallback untuk menghindari infinite loop
+        name = None
+        for attempt in range(50):
+            if attempt == 0:
+                candidate = f"{first_names[i % len(first_names)]} {last_names[i % len(last_names)]}"
+            else:
+                candidate = f"{random.choice(first_names)} {random.choice(last_names)}"
+            if candidate not in used_names:
+                name = candidate
                 used_names.add(name)
                 break
-            name = f"{random.choice(first_names)} {random.choice(last_names)}"
-            if name not in used_names:
-                used_names.add(name)
-                break
+        # Fallback: gunakan suffix angka jika semua kombinasi sudah terpakai
+        if name is None:
+            name = f"{first_names[i % len(first_names)]} {last_names[i % len(last_names)]} {i+1}"
+            used_names.add(name)
         
         # Setiap satpam punya 2-4 keahlian
         num_skills = random.randint(2, 4)

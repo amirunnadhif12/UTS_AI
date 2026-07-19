@@ -81,25 +81,31 @@ Pipeline ini akan otomatis:
 5. ✅ Menyimpan hasil ke folder `output/`
 
 ### Langkah 2: Buka Dashboard Interaktif
-Dashboard membutuhkan **server lokal** (karena fetch API/CORS):
+Dashboard membutuhkan **server lokal** agar browser dapat membaca data hasil penjadwalan secara dinamis (mengatasi isu CORS). 
 
-```bash
-python -m http.server 8000
-```
+*Catatan: Sangat direkomendasikan menggunakan port `8001` untuk menghindari konflik dengan aplikasi lain yang sering menggunakan port `8000`.*
 
-Lalu buka browser di:
-```
-http://localhost:8000/dashboard/
-```
+1. Jalankan server lokal Python di terminal:
+   ```bash
+   python -m http.server 8001
+   ```
+   *(Biarkan terminal ini tetap terbuka selama Anda membuka dashboard)*
 
-### Fitur Dashboard:
+2. Buka browser Anda dan akses alamat berikut:
+   ```text
+   http://localhost:8001/dashboard/
+   ```
+
+*Tip: Sistem dasbor ini sepenuhnya berjalan secara offline karena pustaka grafik `Chart.js` sudah diunduh secara lokal (`dashboard/chart.umd.min.js`), menjamin pemuatan instan.*
+
+### Fitur Dashboard (Clean Light Mode):
 | Tab | Konten |
 |-----|--------|
-| 📊 **Ringkasan** | KPI cards animasi, progress rings coverage/fairness, status 8 constraint, grafik distribusi shift & jam kerja |
-| 📅 **Jadwal Mingguan** | Tabel alokasi satpam per hari, shift pagi/siang/malam |
-| 👮 **Statistik Satpam** | Tabel detail per satpam dengan search/filter, chart distribusi shift & jam kerja |
-| ⚙️ **Analisis CP** | Metrik solver (assignments, backtracks, constraint checks), chart constraint checks & pruning |
-| ⚖️ **Perbandingan Metode** | Tabel & grafik perbandingan 3 solver × 3 skenario |
+| 📊 **Dashboard** | KPI cards, Score Summary (Coverage Rate & Fairness Score), status 8 constraint, grafik sebaran shift & jam kerja satpam. |
+| 📅 **Jadwal Mingguan** | Tabel alokasi penugasan satpam lengkap dengan avatar inisial per hari & shift (Pagi/Siang/Malam). |
+| 👮 **Security Officers** | Profil & beban kerja satpam, search bar interaktif, serta doughnut chart distribusi tipe shift. |
+| ⚙️ **Constraint Settings** | Analisis performa CP solver (Total assignments, backtracks, checks, domain pruning, dan parameter 8 constraint). |
+| ⚖️ **Perbandingan Metode** | Tabel & grafik perbandingan kinerja 3 solver × 3 skenario secara riil. |
 
 ### Langkah 3: Ekspor Makalah IEEE (Opsional)
 ```bash

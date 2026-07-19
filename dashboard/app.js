@@ -23,6 +23,17 @@ const TAB_TITLES = {
 // ─── DATA LOADING ───────────────────────────────────────
 async function loadData() {
     try {
+        // Coba baca dari variabel global jika dimuat via script tag (file:// bypass CORS)
+        if (typeof DASHBOARD_DATA !== 'undefined') {
+            DATA = DASHBOARD_DATA;
+            document.getElementById('loadingState').style.display = 'none';
+            document.getElementById('contentWrapper').style.display = 'block';
+            document.getElementById('dashboardFooter').style.display = 'flex';
+            initDashboard();
+            return;
+        }
+
+        // Fallback fetch jika dibuka via server HTTP
         const res = await fetch('../output/dashboard_data.json');
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         DATA = await res.json();

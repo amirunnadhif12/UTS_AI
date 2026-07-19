@@ -278,6 +278,14 @@ def main():
         json.dump(dashboard_data, f, indent=2, ensure_ascii=False)
     print(f"  ✓ Dashboard data (termasuk perbandingan): {dashboard_path}")
     
+    # Simpan sebagai file JS agar bisa langsung diakses tanpa CORS server (file://)
+    dashboard_js_path = os.path.join(output_dir, "dashboard_data.js")
+    with open(dashboard_js_path, 'w', encoding='utf-8') as f:
+        f.write("const DASHBOARD_DATA = ")
+        json.dump(dashboard_data, f, indent=2, ensure_ascii=False)
+        f.write(";")
+    print(f"  ✓ Dashboard JS data (bebas CORS): {dashboard_js_path}")
+    
     # ═══════════════════════════════════════════════════════════
     # SELESAI
     # ═══════════════════════════════════════════════════════════
